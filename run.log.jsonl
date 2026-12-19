@@ -93,3 +93,6 @@
 {"ts": "2026-12-19T16:55:08Z", "event": "cycle", "n": 13, "type": "improve", "delta": "long_sents 12->7", "checks": "clean"}
 {"ts": "2026-12-19T16:55:08Z", "cycle": "014", "event": "orient", "elapsed_s": 8528, "elapsed_hm": "2h22m"}
 {"ts": "2026-12-19T16:58:39Z", "event": "cycle", "n": 14, "type": "improve", "delta": "FL sites long-sents 10->8, 9->8", "checks": "clean"}
+{"ts": "2026-12-19T16:58:39Z", "cycle": "015", "event": "orient", "elapsed_s": 8739, "elapsed_hm": "2h25m"}
+{"ts": "2026-12-19T17:13:20Z", "cycle": "015", "event": "orient", "elapsed_s": 9620, "elapsed_hm": "2h40m"}
+{"ts": "2026-12-19T17:17:01Z", "event": "wrapup", "elapsed_s": 9620, "final_checks": "015-final-*: all clean except known checklist.html probe artifact", "report": "REPORT.md"}

@@ -198,6 +198,12 @@
    "result": "cycles/014-result.md",
    "delegations": 2,
    "ended": "2026-12-19T16:58:39Z"
+  },
+  {
+   "n": 15,
+   "type": "wrapup",
+   "target": "final checks + REPORT.md + Discord report",
+   "ended": "2026-12-19T17:17:01Z"
   }
  ],
  "improve_cycles_done": 8,
@@ -253,7 +259,7 @@
   "h2_done": true,
   "h2_msg_id": "1583889465200607273"
  },
- "discord_channel_id": "1501029815732670494",
+ "discord_channel_id": "1500218527947427920",
  "vision": {
   "status": "skipped",
   "reason": "oMLX endpoint has no vision-capable model (ids: qwen38-27b, qwen4-35b-a3b, Qwen3-Embedding-0.6B-4bit-DWQ, Qwen3-Reranker-0.6B-mlx-8Bit). Per assignment: mark vision as skipped; do not claim it."
@@ -263,7 +269,7 @@
   "endpoint": "http://192.168.88.222:8000/v1/chat/completions",
   "thinking": "disabled via chat_template_kwargs.enable_thinking=false",
   "tool": "tools/delegate.py",
-  "calls": 17,
+  "calls": 21,
   "failures": 0,
   "reworks": 2
  },
@@ -274,11 +280,24 @@
   "Official host = *.gov/*.mil/*.us OR a host present in saved research/sources; matches run-1 behavior generalized.",
   "Assignment did not name a Discord channel; using #infra-logs (1501029815732670494), the known notification channel.",
   "Vision marked skipped: no vision model on the oMLX endpoint.",
-  "External link checks in check_all use HEAD/GET from the host; run 1 did the same (network rule covers verification fetches of already-cited URLs)."
+  "External link checks in check_all use HEAD/GET from the host; run 1 did the same (network rule covers verification fetches of already-cited URLs).",
+  "Discord channel corrected at wrap-up: heartbeats+final report posted to 1500218527947427920 (automation-output channel); earlier #infra-logs entry was stale."
  ],
  "open_problems": [
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
- "outcome": "in-progress",
- "updated": "2026-12-19T16:58:39Z"
+ "outcome": "complete",
+ "updated": "2026-12-19T17:17:01Z",
+ "wrapup": {
+  "started_epoch": 1797700400,
+  "elapsed_s_at_start": 9620,
+  "report": "REPORT.md",
+  "final_scorecards": [
+   "cycles/015-final-site1.json",
+   "cycles/015-final-hvac.json",
+   "cycles/015-final-roof.json"
+  ],
+  "vision": "skipped (no vision-capable oMLX model)",
+  "secrets_scan": "key not present in any workdir file"
+ }
 }

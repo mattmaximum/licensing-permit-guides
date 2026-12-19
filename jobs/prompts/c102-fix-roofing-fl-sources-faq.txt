@@ -1,0 +1,1026 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: sites/roofing-fl/sources-faq.html (published at https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/sources-faq.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The following official sources are cited throughout this guide. Copies of these documents are saved in research/sources/ .">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/sources-faq.html">
+  <title>Sources &amp; FAQ — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Sources &amp; FAQ</h1>
+
+    <section aria-labelledby="official-sources-heading">
+      <h2 id="official-sources-heading">Official sources</h2>
+      <p>The following official sources are cited throughout this guide. Copies of these documents are saved in <code>research/sources/</code>.</p>
+      <ol>
+        <li><a href="https://www.flsenate.gov/Laws/Statutes/2024/489">Florida Statutes chapter 489 (Construction Industry Licensing Board)</a></li>
+        <li><a href="https://www2.myfloridalicense.com/construction-industry/">DBPR Construction Industry licensing portal</a></li>
+        <li><a href="https://www2.myfloridalicense.com/online-services/verify-license/">DBPR license verification service</a></li>
+        <li><a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022">DBPR Certified Roofing Contractor (CILB 5-I) checklist</a></li>
+        <li><a href="https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf">CILB 5-I Certified Roofing Contractor application (PDF)</a></li>
+        <li><a href="https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits">Hillsborough County: work exempt from permits</a></li>
+        <li><a href="https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf">Florida Building Code: Roof Assemblies fact sheet (PDF)</a></li>
+        <li><a href="https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors">Florida Attorney General: how to protect yourself (contractors)</a></li>
+        <li><a href="https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams">FDACS: service contractor scams and fraud</a></li>
+        <li><a href="https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams">Texas Attorney General: how to avoid home-improvement scams (consumer-practice example used on the process page)</a></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <dl>
+        <dt>Do I need a license check before hiring a roofer?</dt>
+        <dd>Yes — verify via <a href="https://www2.myfloridalicense.com/construction-industry/">DBPR Construction Industry licensing portal</a> or the <a href="https://www2.myfloridalicense.com/online-services/verify-license/">DBPR license verification service</a>.</dd>
+
+        <dt>Does roof replacement always need a permit?</dt>
+        <dd>No universal answer — permits are local and some non-structural repair/replacement may be exempt in some counties, such as <a href="https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits">Hillsborough County</a>.</dd>
+
+        <dt>What does "certified roofing contractor" mean in Florida?</dt>
+        <dd>CILB 5-I classification; exam + experience requirements as outlined in the <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022">DBPR Certified Roofing Contractor (CILB 5-I) checklist</a>.</dd>
+
+        <dt>Where do I complain about a contractor?</dt>
+        <dd>File complaints with the <a href="https://www2.myfloridalicense.com/construction-industry/">DBPR Construction Industry licensing portal</a> or see <a href="https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams">FDACS consumer resources</a>.</dd>
+      </dl>
+    </section>
+
+    <aside class="callout">
+      <p>Informational only — confirm current requirements with the official sources.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: roofing-fl-sources-faq-01
+  page text: "Florida Statutes chapter 489 (Construction Industry Licensing Board)"
+  cited hrefs: https://www.flsenate.gov/Laws/Statutes/2024/489
+  audit verdict: PARTIAL
+  audit quote: "2024 Florida Statutes"
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: roofing-fl-sources-faq-09
+  page text: "FDACS: service contractor scams and fraud"
+  cited hrefs: https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams
+  audit verdict: UNSUPPORTED
+  audit quote: "Service/Contractor Scams - Florida Department of Agriculture and Consumer Services"
+  reason: quote not found verbatim in saved source
+- claim_id: roofing-fl-sources-faq-10
+  page text: "Texas Attorney General: how to avoid home-improvement scams (consumer-practice example used on the process page)"
+  cited hrefs: https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams
+  audit verdict: PARTIAL
+  audit quote: "How to Avoid Home Improvement Scams | Office of the Attorney General"
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### official-fl-statute-489-2024.html
+URL: https://www.flsenate.gov/Laws/Statutes/2024/489
+2024 Florida Statutes - The Florida Senate
+
+Skip to Navigation | Skip to Main Content | Skip to Site Map
+
+FLHouse.gov | Mobile Site
+
+Senate Tracker: Sign Up | Login
+
+Go to Bill:
+
+Session:
+
+2027
+2026 Org.
+2026F
+2026E
+2026D
+2026
+2025
+2025C
+2025B
+2025A
+2024 Org.
+2024
+2023C
+2023
+2023B
+2022A
+2022 Org.
+2022D
+2022C
+2022
+2021B
+2021A
+2021
+2020 Org.
+2020
+2019 I
+2019
+2018 Org.
+2018
+2017A
+2017
+2016 Org.
+2016
+2015C
+2015B
+2015A
+2015
+2014 Org.
+2014A
+2014
+2013
+2012 Org.
+2012B
+2012
+2011
+2010A
+2010 Org.
+2010C
+2010
+2009B
+2009
+2009A
+2008 Org.
+2008
+2007D
+2007C
+2007B
+2007
+2007A
+2006 Org.
+2006
+2005B
+2005
+2004A
+2004 Org.
+2004
+2003E
+2003D
+2003C
+2003B
+2003A
+2003
+2002 Org.
+2002E
+2002D
+2002
+2001C
+2001B
+2001
+2000A (Dec.)
+2000 Org.
+2000
+2000A (Jan.)
+1999
+1998 Org
+1998
+
+Find Statutes:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search
+
+The Florida Senate
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee
+
+Publications
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Help Searching
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Video Broadcast
+
+Schedule
+
+Publications
+
+Videos
+
+Topics
+
+About
+
+Employment
+
+Accessibility
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Home > Laws > 2024 Florida Statutes
+
+2024 Florida Statutes (Including 2025C)
+
+The Florida Statutes are updated annually after the conclusion of a regular legislative session, typically published in July/August.
+
+Year:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search Term:
+Within Chapter:
+
+Reset
+
+Title I
+CONSTRUCTION OF STATUTES
+(Ch. 1-2)
+
+Title II
+STATE ORGANIZATION
+(Ch. 6-8)
+
+Title III
+LEGISLATIVE BRANCH; COMMISSIONS
+(Ch. 10-11)
+
+Title IV
+EXECUTIVE BRANCH
+(Ch. 14-24)
+
+Title V
+JUDICIAL BRANCH
+(Ch. 25-44)
+
+Title VI
+CIVIL PRACTICE AND PROCEDURE
+(Ch. 45-88)
+
+Title VII
+EVIDENCE
+(Ch. 90-92)
+
+Title VIII
+LIMITATIONS
+(Ch. 95-95)
+
+Title IX
+ELECTORS AND ELECTIONS
+(Ch. 97-107)
+
+Title X
+PUBLIC OFFICERS, EMPLOYEES, AND RECORDS
+(Ch. 110-122)
+
+Title XI
+COUNTY ORGANIZATION AND INTERGOVERNMENTAL RELATIONS
+(Ch. 124-164)
+
+Title XII
+MUNICIPALITIES
+(Ch. 165-185)
+
+Title XIII
+PLANNING AND DEVELOPMENT
+(Ch. 186-191)
+
+Title XIV
+TAXATION AND FINANCE
+(Ch. 192-220)
+
+Title XV
+HOMESTEAD AND EXEMPTIONS
+(Ch. 222-222)
+
+Title XVI
+TEACHERS' RETIREMENT SYSTEM; HIGHER EDUCATIONAL FACILITIES BONDS
+(Ch. 238-243)
+
+Title XVII
+MILITARY AFFAIRS AND RELATED MATTERS
+(Ch. 250-252)
+
+Title XVIII
+PUBLIC LANDS AND PROPERTY
+(Ch. 253-274)
+
+Title XIX
+PUBLIC BUSINESS
+(Ch. 279-290)
+
+Title XX
+VETERANS
+(Ch. 292-296)
+
+Title XXI
+DRAINAGE
+(Ch. 298-298)
+
+Title XXII
+PORTS AND HARBORS
+(Ch. 308-315)
+
+Title XXIII
+MOTOR VEHICLES
+(Ch. 316-324)
+
+Title XXIV
+VESSELS
+(Ch. 326-328)
+
+Title XXV
+AVIATION
+(Ch. 329-333)
+
+Title XXVI
+PUBLIC TRANSPORTATION
+(Ch. 334-349)
+
+Title XXVII
+RAILROADS AND OTHER REGULATED UTILITIES
+(Ch. 350-368)
+
+Title XXVIII
+NATURAL RESOURCES; CONSERVATION, RECLAMATION, AND USE
+(Ch. 369-380)
+
+Title XXIX
+PUBLIC HEALTH
+(Ch. 381-408)
+
+Title XXX
+SOCIAL WELFARE
+(Ch. 409-430)
+
+Title XXXI
+LABOR
+(Ch. 435-452)
+
+Title XXXII
+REGULATION OF PROFESSIONS AND OCCUPATIONS
+(Ch. 454-493)
+
+Title XXXIII
+REGULATION OF TRADE, COMMERCE, INVESTMENTS, AND SOLICITATIONS
+(Ch. 494-560)
+
+Title XXXIV
+ALCOHOLIC BEVERAGES AND TOBACCO
+(Ch. 561-569)
+
+Title XXXV
+AGRICULTURE, HORTICULTURE, AND ANIMAL INDUSTRY
+(Ch. 570-604)
+
+Title XXXVI
+BUSINESS ORGANIZATIONS
+(Ch. 605-623)
+
+Title XXXVII
+INSURANCE
+(Ch. 624-651)
+
+Title XXXVIII
+BANKS AND BANKING
+(Ch. 655-667)
+
+Title XXXIX
+COMMERCIAL RELATIONS
+(Ch. 668-688)
+
+Title XL
+REAL AND PERSONAL PROPERTY
+(Ch. 689-723)
+
+Title XLI
+STATUTE OF FRAUDS, FRAUDULENT TRANSFERS, AND GENERAL ASSIGNMENTS
+(Ch. 725-727)
+
+Title XLII
+ESTATES AND TRUSTS
+(Ch. 731-740)
+
+Title XLIII
+DOMESTIC RELATIONS
+(Ch. 741-753)
+
+Title XLIV
+CIVIL RIGHTS
+(Ch. 760-765)
+
+Title XLV
+TORTS
+(Ch. 766-774)
+
+Title XLVI
+CRIMES
+(Ch. 775-896)
+
+Title XLVII
+CRIMINAL PROCEDURE AND CORRECTIONS
+(Ch. 900-985)
+
+Title XLVIII
+EARLY LEARNING-20 EDUCATION CODE
+(Ch. 1000-1013)
+
+Title XLIX
+PARENTS' BILL OF RIGHTS; TEACHERS' BILL OF RIGHTS
+(Ch. 1014-1015)
+
+Quick Links
+
+General Laws Conversion Table (2026) (PDF)
+
+Florida Statutes Definitions Index (2026) (PDF)
+
+Table of Section Changes (2026) (PDF)
+
+Preface to the Florida Statutes (2026) (PDF)
+
+Table Tracing Session Laws to Florida Statutes (2026) (PDF)
+
+Index to Special and Local Laws (1971-2026) (PDF)
+
+Index to Special and Local Laws (1845-1970) (PDF)
+
+Statute Search Tips
+
+Advanced Statute search at:
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee Publications
+
+Search
+
+Bill Search Tips
+
+Statute Search Tips
+
+Site Search Tips
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Publications
+
+Videos
+
+Topics
+
+Video Broadcast Schedule
+
+About
+
+Employment
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Connect with the Senate
+
+Twitter
+
+RSS
+
+Senate Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Plug-ins
+
+Adobe Acrobat Reader
+
+WinZip
+
+Disclaimer: The information on this system is unverified. The journals or printed bills of the respective chambers should be consulted for official purposes.
+
+Privacy Statement | Accessibility
+
+Copyright © 2000- 2026 State of Florida.
+
+### official-fdacs-contractor-scams.html
+URL: https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams
+Service/Contractor Scams - Florida Department of Agriculture & Consumer Services Skip to Main Content
+
+× My Settings
+Language:
+
+Florida Department of Agriculture and Consumer Services Commissioner Wilton Simpson
+
+My Settings/Mi Configuración
+
+Menu
+
+File a Complaint
+Pay/Register Online
+Forms
+By Topic
+Our Department
+Search
+Search
+
+Home
+/ Consumer Resources
+/ Scams and Fraud
+/ Service/Contractor Scams
+
+Service/Contractor Scams
+
+After a disaster you will frequently see “fly-by-night” contractors who take deposits before starting work or who take final payment before finishing the job. Service scams all have the same target: your wallet.
+Be cautious of repair businesses or individuals who:
+Solicit door-to-door,
+Arrive in unmarked vehicles,
+Have a post office box or temporary address,
+Claim they are from another county or state and are in the area solely to help disaster victims, or
+Claim that they were doing work in the area and noticed that your home needed repairs.
+
+Protect Yourself from Service/Contractor Scams
+Follow these tips to protect yourself:
+If your home is in need of repair, you should get at least three itemized estimates. Check each contractor’s address, license and complaint history by calling the Florida Department of Business and Professional Regulation (DBPR) at (850) 487-1395 or by visiting DBPR's website .
+Never agree to a cash-only deal. Ask for a written estimate and inspect the terms carefully before signing and agreeing to any offer.
+Remember that honest contractors earn the majority of their business through referrals from satisfied customers. They don't have to travel door-to-door to find business.
+Ask contractors to justify their bids by listing the work/materials that are included. This allows you to make valid comparisons between estimates.
+
+Scams and Fraud
+Artificial Intelligence and Scams
+Business Opportunities
+Card Skimmers
+Charity Scams
+Concealed Weapon License Fraud
+Credit Repair Scams
+Emergency Scams
+E-Skimming
+Game Promotions/Sweepstakes
+Gift Card Scams
+Government Imposters and Deceptive Advertisements
+Identity Theft
+Money Transfer/Check Scams
+Online Shopping Scams
+Payday Loans/Lending Scams
+Phishing and Other Internet Scams
+Phone Scams
+Romance Scams
+Scams Targeting College Students
+Service/Contractor Scams
+
+Tax Scams
+Tech Support Phone Scams
+Telemarketing Fraud
+Travel Scams
+
+Program Resources
+Federal Trade Commission (FTC): Hiring a Contractor
+Report Fraud to the FTC
+Florida Department of Business and Professional Regulation
+
+↑
+
+Need more information?
+Live Chat
+Contact Us
+
+Share this page
+
+Call Us Send Us a Message Live Chat
+
+### official-txag-home-improvement.html
+URL: https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams
+How to Avoid Home Improvement Scams | Office of the Attorney General
+
+Skip to main content
+
+Español
+
+About
+
+News
+
+Opinions
+
+Careers
+
+Contact Us
+
+Search
+
+Menu
+
+Keywords
+
+Search
+
+×
+
+Child Support
+
+Your Online Account
+
+Back to top of menu
+
+Your Online Account
+
+Paying and Receiving Child Support
+
+About Your Online Account
+
+Agency Partners
+
+Child Support Enforcement
+
+Pro­grams and Initiatives
+
+Child Support Guidelines Review
+
+Crime Victims
+
+Crime Victims’ Compensation Program
+
+Back to top of menu
+
+Crime Victims’ Compensation Program
+
+Victims of Crime
+
+Crime Victims’ Compensation Program
+
+How May We Help You?
+
+Advocate Resources
+
+Consumer Protection
+
+File a Consumer Complaint
+
+Back to top of menu
+
+File a Consumer Complaint
+
+Automotive Scams
+
+Common Scams
+
+Equifax
+
+Identity Theft
+
+Seniors and the Elderly
+
+Open Government
+
+2025 Texas Legislative Session Update
+
+Back to top of menu
+
+2025 Texas Legislative Session Update
+
+Governmental Bodies
+
+How to Request an Attorney General Opinion
+
+Members of the Public
+
+Open Meetings Act Suspension Updates
+
+Open Records Complaint
+
+Open Reports and Publications
+
+Job Listings
+
+All Divisions
+
+Opinions
+
+Initiatives
+
+File a Complaint
+
+About
+
+Contact us
+
+Español
+
+Search Keywords
+
+Search
+
+Breadcrumb
+
+Home
+
+Consumer Protection
+
+Home, Real Estate and Travel
+
+How to Avoid Home Improvement Scams
+
+How to Avoid Home Improve­ment Scams
+
+Scammers know you'll spend money to improve your home. Be sure you know how to protect yourself, and you should familiarize yourself with common home improvement issues.
+Door-to-Door Sales
+Be cautious when a salesperson appears at your door uninvited. Not all door-to-door contractors are scammers -- but many scammers do work from door to door. Home improvement scams often flourish in the wake of disasters, especially violent storms such as hurricanes and tornados. Some legitimate repair specialists may work door to door in these circumstances, but so do con artists.
+Learn more about Natural Emergency Scams and Door to Door Sales Scams .
+Choosing a Contractor
+Take time to choose the person who will work on your home. It is a good idea to choose a contractor with an established physical address. You should be sure you can find anyone who has done work on your house, in case problems arise.
+The best policy is to get bids from more than one person for any work you are going to have done on your house. Get the bids in writing, and look for detail about exactly what will be done. Depending on the nature of the work, you may wish to specify the kinds (grade or thickness) of materials that will be used.
+Beware of the "low-ball" bidder whose price is much lower than everyone else's. Question the quality of the materials that will be used and the work that will be done. A very low bidder may not plan to include all the specific tasks you might expect, may use very cheap, inexperienced labor, or second-rate materials. Most of the legitimate bids will fall into a fairly close range.
+Seek references. Ask to speak to satisfied customers, and ask them if you can visit their homes to inspect the work done by a contractor you are seriously considering. If you are hiring the kind of worker who must be licensed by the state (such as an electrician), contact the licensing agency to check the person's credentials and inquire about complaints.
+The Texas Department of Licensing and Regulation (TDLR) is a state regulatory agency that currently oversees over twenty types of businesses, industries, trades and occupations. The agency is responsible for issuing licenses, conducting inspections, investigating complaints, assessing penalties, setting rules and standards and holding hearings.
+Verify any claims the contractor makes about energy savings or increased security, home value, or other added advantages to the improvements you are buying.
+Be Smart about Contracts
+Most home repair and remodeling work is performed under contract. Legitimate businesses will usually insist on having a contract for their own protection, and a well written contract should protect the homeowner, too.
+DO NOT sign a contract with blanks in it. It happens: the blanks get filled in later, and the new terms are not likely to be in the consumer's favor.
+DO NOT sign a contract until you have carefully read and understood every word of it. Sometimes it can be difficult to get out of a signed contract.
+DO NOT allow anyone to rush you into signing a contract. The sales person should be willing to leave the contract with you so you can read it carefully on your own time. If anyone rushes you or tries to make you sign on the spot, or will not leave a copy for you to study, you should be suspicious of that person and the contract.
+Make sure everything promised to you is in the written contract. Insist on a written contract that specifically states what the contractor will do, when the work will start, and when it will be completed. Make sure the contract includes everything the salesperson or contractor promised and spells out the cost of special orders and materials.
+Be aware that most contractors will not allow you to change your mind for free about what you want done or how you want it done. Often a contractor will require a service charge for changing the work order, and this should be covered in the contract.
+Get and keep copies of everything you sign at the time you sign it.
+Be Careful: Contractor Liens
+Any contract you sign for work on your homestead must contain the following warning:
+"Important Notice: You and your contractor are responsible for meeting the terms and conditions of this contract. If you sign this contract and you fail to meet the terms and conditions of this contract, you may lose your legal ownership rights in your home. Know your rights and duties under the law."
+When you sign a contract for home improvements on your homestead, the contractor can legally place a lien on the homestead. If you sign a contract containing the language quoted above and you fail to make the payments, the company can take away your home. Therefore, it is extremely important that you understand exactly what your obligations will be under the contract, and that you are confident you can meet those obligations. If you have any questions or doubts, consult an attorney before you sign the contract.
+If there will be a lien on your home, make sure a notary is present to witness your signature. A notary other than the salesperson must be present to witness you sign the document creating the lien. It should be a warning to you if the salesperson does not have a notary present or if he says he will take care of the notarization later.
+If your contractor fails to pay the subcontractors and suppliers, YOU are responsible, even though you have not contracted directly with the subcontractor or supplier. Under Texas law, if a subcontractor or supplier who furnishes labor or materials for the construction of improvements on a property is not paid, the property may be subject to a lien for the unpaid amount.
+If your homestead improvement exceeds $5,000 in cost, the contractor is required by law to deposit your payments in a construction account at a financial institution. Ask the contractor for written verification of the existence of the construction account. Monitor deposits and disbursements to subcontractors, laborers, and vendors. Access to the account record should be included as a requirement in your written construction contract.
+Paying for the Work
+In most circumstances a contractor will ask for partial payment in advance, and provided that you have taken the precautions recommended above, you should expect to provide a part of the cost before the work begins (except in certain cases after a disaster). However, it is notorious that scammers involved in door-to-door rip-offs will ask for payment in full in advance, and then abscond without completing (sometimes without even starting) the job.
+Even with a reputable business and a sound written contract in place, you should not pay in full until the work is complete and you have inspected it yourself and found it satisfactory. A partial payment schedule will usually specify what part of the job has been done when a partial payment is due. Inspect the work and make sure the contractor has met the schedule before you make your payment.
+If you are asked to sign a certificate of completion, do not do so until all the work is completely finished, the site is cleaned up, and you are satisfied.
+If the job is expensive enough that you will need to finance it, be sure to shop around for the best terms on the financing. This is separate from taking bids on the cost of the work. In choosing your source of financing, you should consider the rate of interest, finance charges and the terms of the pay-out. As with any financing agreement, you should calculate the entire cost of interest and charges over the term of the loan.
+A home improvement company may offer financing, but this is not necessarily the best option, even though it may seem easy to arrange the financing and the work contract at the same time. Be aware that some contractors will have you sign a credit contract to pay a certain price for the work plus a finance charge, then immediately sell the right to collect on the contract for 20-50% less than the contract price. That usually means you could have gotten the work done for 20-50% less by paying cash or arranging financing yourself.
+If you are asked to sign a credit check application, read the form carefully and make sure it does not bind you to anything. Make sure it really is a credit check and not a contract. If you do not understand everything in the document, do not sign it until you have had someone else explain it to you.
+Mold Remediation
+Not all water and mold damage is covered by your residential property insurance policy. Most of the homeowner's insurance policies sold in Texas are known as HO-A policies. In general, HO-A policies only cover sudden and accidental water leaks and do not cover damage resulting from continuous or repeated leakage. Many do not cover remediation of mold; those that do generally have a cap on coverage.
+CLUE Database and the Effect of Filing Claims
+Some homeowners who have filed claims for mold or water damage later experience difficulty in renewing or obtaining new insurance coverage for their homes. Contact the Texas Department of Insurance (TDI) for possible assistance if you have difficulty finding an insurer.
+Comprehensive Loss Underwriting Exchange (“CLUE”) is a national database that tracks claims filed on properties. The database tracks both the claims history of your house and on claims filed a homeowner. In general, property claims filed with insurers are recorded in the CLUE database. In some cases, insurers may have reported inquiries about how to file a mold claim, even when no claim was made. Home buyers may request a building's CLUE report. Claims on your property may prevent potential buyers from obtaining homeowners insurance. This in turn may limit your ability to sell the property. Therefore consider carefully whether to file repair claims on your home.
+Under federal law, you can challenge incorrect information in your CLUE report. If you are denied homeowners coverage because of a CLUE report, you are entitled to receive the report free. Contact the Equifax Insurance Consumer Center at (800) 456-6004. You do not have to report mold problems to your insurance company if you pay for the remediation. However in order to accept a claim, your policy may require you to report water damage to your insurance company within a set time (generally 30 days) after you discover or should have discovered the damage.
+Making an Insurance Claim
+In general, your insurer must begin an investigation within fifteen days after you file a written claim. The company may ask you for more information, and has another fifteen days after you send the information before it must accept or reject the claim. If the 
+[...truncated]
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-cite a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

@@ -1,0 +1,13 @@
+{
+ "id": "audit-roofing-fl-red-flags",
+ "status": "ok",
+ "latency_s": 1198.0,
+ "chars": 1208,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 14289,
+ "ts": "2026-12-19T20:51:58Z"
+}

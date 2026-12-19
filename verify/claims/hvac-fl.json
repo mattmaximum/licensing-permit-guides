@@ -1,15 +1,15 @@
 {
  "site": "hvac-fl",
- "generated_at": "2026-12-19T20:42:34Z",
+ "generated_at": "2026-12-19T21:02:44Z",
  "claims_total": 33,
- "claims_supported": 2,
- "claims_supported_pct": 6.1,
+ "claims_supported": 3,
+ "claims_supported_pct": 9.1,
  "verdict_counts": {
-  "SUPPORTED": 2,
-  "PARTIAL": 1,
+  "SUPPORTED": 3,
+  "PARTIAL": 3,
   "UNSUPPORTED": 1,
   "MISSING-CONDITION": 0,
-  "NO-VERDICT": 29
+  "NO-VERDICT": 26
  },
  "claims": [
   {
@@ -67,8 +67,10 @@
    "hrefs": [
     "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "If application information is complete and approved and all applicable fee payments were completed on Fast Track, the mechanical permit is issued to property owner or contractor and emailed to the contact information listed on the Fast Track permit application.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-permits-02",
@@ -77,8 +79,10 @@
    "hrefs": [
     "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Permits & Licenses Planning & Development Traffic & Transportation Vendor Services Water, Garbage & Recycling Zoning \u00a9 2026 Orange County Government, Florida",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-permits-03",
@@ -87,8 +91,10 @@
    "hrefs": [
     "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "For questions, please call Permitting (Sub-Trades):",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-process-01",

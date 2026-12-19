@@ -1,15 +1,15 @@
 {
  "site": "roofing-fl",
- "generated_at": "2026-12-19T20:42:34Z",
+ "generated_at": "2026-12-19T21:02:44Z",
  "claims_total": 40,
- "claims_supported": 8,
- "claims_supported_pct": 20.0,
+ "claims_supported": 19,
+ "claims_supported_pct": 47.5,
  "verdict_counts": {
-  "SUPPORTED": 8,
-  "PARTIAL": 7,
-  "UNSUPPORTED": 3,
-  "MISSING-CONDITION": 2,
-  "NO-VERDICT": 20
+  "SUPPORTED": 19,
+  "PARTIAL": 11,
+  "UNSUPPORTED": 4,
+  "MISSING-CONDITION": 3,
+  "NO-VERDICT": 3
  },
  "claims": [
   {
@@ -181,8 +181,10 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Verify the contractor is licensed and insured.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-02",
@@ -191,8 +193,10 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Read and understand the contract.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-03",
@@ -201,8 +205,10 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Additionally, consider it a warning sign if a contractor uses high pressure sales tactics.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-04",
@@ -212,8 +218,10 @@
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "MISSING-CONDITION",
+   "quote": "After a disaster you will frequently see \u201cfly-by-night\u201d contractors who take deposits before starting work or who take final payment before finishing the job.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-05",
@@ -222,8 +230,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Be cautious of repair businesses or individuals who: Solicit door-to-door, Arrive in unmarked vehicles, Have a post office box or temporary address, Claim they are from another county or state and are in the area solely to help disaster victims, or Claim that they were doing work in the area and noticed that your home needed repairs.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-06",
@@ -233,8 +243,10 @@
     "https://www.flsenate.gov/Laws/Statutes/2024/489",
     "https://www2.myfloridalicense.com/construction-industry/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-07",
@@ -243,8 +255,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Protect Yourself from Service/Contractor Scams",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-01",
@@ -253,8 +267,10 @@
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "2024 Florida Statutes",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-02",
@@ -263,8 +279,10 @@
    "hrefs": [
     "https://www2.myfloridalicense.com/construction-industry/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-03",
@@ -273,8 +291,10 @@
    "hrefs": [
     "https://www2.myfloridalicense.com/online-services/verify-license/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Search DBPR records for businesses and professionals licensed by the department. Users can verify licenses by name or license number.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-04",
@@ -283,8 +303,10 @@
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "CILB 5-I - Certified Roofing Contractor as an Individual",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-05",
@@ -293,8 +315,10 @@
    "hrefs": [
     "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "DBPR CILB 5-I Application for Certified Roofing Contractor as an Individual",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-06",
@@ -303,8 +327,10 @@
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Work Exempt from Permits | Hillsborough County, FL",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-07",
@@ -313,8 +339,10 @@
    "hrefs": [
     "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "SIGNIFICANT CHANGES TO ROOFING REQUIREMENTS IN THE 7TH EDITION (2020) FLORIDA BUILDING CODE \u2013 BUILDING, RESIDENTIAL, AND EXISTING BUILDING",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-08",
@@ -323,8 +351,10 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "How to Protect Yourself: Contractors",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-sources-faq-09",
@@ -333,8 +363,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "UNSUPPORTED",
+   "quote": "Service/Contractor Scams - Florida Department of Agriculture and Consumer Services",
+   "quote_verbatim": false,
+   "note": "quote not found verbatim in saved source"
   },
   {
    "claim_id": "roofing-fl-sources-faq-10",
@@ -343,8 +375,10 @@
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "How to Avoid Home Improvement Scams | Office of the Attorney General",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-01",

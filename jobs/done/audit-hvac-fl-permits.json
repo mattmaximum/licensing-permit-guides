@@ -1,0 +1,13 @@
+{
+ "id": "audit-hvac-fl-permits",
+ "status": "ok",
+ "latency_s": 754.1,
+ "chars": 614,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 9420,
+ "ts": "2026-12-19T21:00:36Z"
+}

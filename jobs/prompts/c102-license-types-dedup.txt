@@ -1,0 +1,70 @@
+You are rewriting one section of a public educational page about Texas plumbing licenses. The page currently repeats the same sentence four times (padding). Rewrite the section so every fact is stated once, clearly, with citations. Do not invent details the source does not state.
+
+CURRENT SECTION (site/verify-license.html lines 41-71):
+<section>
+  <h2>What the License Types Mean</h2>
+  <p>TSBPE issues four main license types, plus an apprentice registration and three endorsements. Details on <a href="https://tsbpe.texas.gov/license-types/">license types</a> are available from the board.</p>
+
+  <dl>
+    <dt>Tradesman Plumber-Limited</dt>
+    <dd>One of the four license types issued by TSBPE. To obtain it, an individual must meet eligibility requirements, pass an exam, and pay a fee, as described on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+
+    <dt>Journeyman Plumber</dt>
+    <dd>One of the four license types issued by TSBPE. To obtain it, an individual must meet eligibility requirements, pass an exam, and pay a fee, as described on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+
+    <dt>Master Plumber</dt>
+    <dd>One of the four license types issued by TSBPE. To obtain it, an individual must meet eligibility requirements, pass an exam, and pay a fee, as described on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+
+    <dt>Plumbing Inspector</dt>
+    <dd>One of the four license types issued by TSBPE. To obtain it, an individual must meet eligibility requirements, pass an exam, and pay a fee, as described on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+
+    <dt>Plumber's Apprentice Registration</dt>
+    <dd>A registration type issued by TSBPE. If a license has expired for more than two years, it cannot be renewed; instead, it must be reinstated by registering as a Plumber's Apprentice and passing all applicable exams again, per the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+
+    <dt>Endorsements</dt>
+    <dd>Three endorsements can attach to Journeyman, Master, or Inspector licenses: Medical Gas Piping Installation, Multipurpose Residential Fire Protection Sprinkler Specialist, and Water Supply Protection Specialist. These endorsements renew every three years, as noted on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</dd>
+  </dl>
+
+  <h3>Renewal and Expiration Rules</h3>
+  <ul>
+    <li>Licenses renew annually, per the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</li>
+    <li>Renewal requires six hours of continuing professional education, per the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</li>
+    <li>The first expiration date is a random date 6–18 months after passing the exam (except for Plumbing Inspector licenses), per the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</li>
+    <li>A license expired more than two years cannot be renewed; it must be reinstated by registering as a Plumber's Apprentice and passing all applicable exams again, per the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</li>
+  </ul>
+</section>
+
+VERBATIM SOURCE EXCERPTS (saved copy of https://tsbpe.texas.gov/license-types/ — the only facts you may use):
+
+Paragraph 1: "There are four types of plumbing licenses: Tradesman Plumber-Limited , Journeyman Plumber , Master Plumber , and Plumbing Inspector . To obtain a license, you must meet all eligibility requirements, take and pass an examination, and pay a fee. Licenses renew annually. When you are issued your license for the first time, you will be assigned a random expiration date anywhere from 6-18 months from the date you passed your licensure exam…unless you are a Plumbing Inspector. All licensees must complete six hours of continuing professional education to be eligible to renew."
+
+Paragraph 2: "IMPORTANT: You cannot renew a license, registration, or endorsement that has been expired for more than two years . Instead, you must reinstate it. When your license or registration goes into reinstate, it is like you never held that license or registration at all. Therefore, reinstating your license requires registering as a Plumber's Apprentice and applying for and passing all applicable exams. To take an exam, you must meet all CURRENT eligibility requirements even if those requirements were not in effect the first time you obtained your license. For example, if you received your Journeyman Plumber License prior to February 1, 2010, and did not complete an Apprenticeship program, you would be required to take the 48-hour training program in order to be eligible to take the Journeyman Plumber Examination."
+
+Paragraph 3: "There are three types of endorsements : Medical Gas Piping Installation, Multipurpose Residential Fire Protection Sprinkler Specialist, and Water Supply Protection Specialist. An endorsement is a certification that you can add to a Journeyman, Master, or Plumbing Inspector License. To obtain an endorsement, you must meet all eligibility requirements, take and pass an examination, and pay a fee. Endorsements renew once every three years. When you obtain an endorsement for the first time, it is automatically assigned an expiration date that matches the expiration date of the license you added the endorsement to."
+
+Paragraph 4: "Individuals who hold the Medical Gas Piping Installation Endorsement must complete at least two hours of continuing professional education to be eligible to renew."
+
+Paragraph 5: "There are four types of registrations: Plumber's Apprentice , Drain Cleaner-Restricted, Drain Cleaner, and Residential Utilities Installer . The Drain Cleaner-Restricted, Drain Cleaner, and Residential Utilities Installer Registrations function just like an endorsement because they are certifications that you can add to a Plumber's Apprentice Registration. To obtain a registration, you must meet all eligibility requirements, fill out an application, and pay a fee. Registrations renew annually. When you are issued your Apprentice Registration for the first time, you will be assigned a random expiration date anywhere from 6-18 months from the date your application was approved. When you obtain an additional registration for the first time, it is automatically assigned an expiration date that matches the expiration date of your Apprentice Registration. Individuals who hold the Drain Cleaner-Restricted, Drain Cleaner, or Residential Utilities Installer Registration must complete six hours of continuing education to be eligible to renew."
+
+TASK:
+Rewrite the section so that:
+1. The shared license facts (eligibility + exam + fee, annual renewal, random 6-18 month first expiration except Plumbing Inspector, six hours CPE) are stated ONCE for all four license types, not repeated per type.
+2. Keep a <dl> that names the four license types (Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, Plumbing Inspector) — the source does NOT give per-type duties, so do not invent any; a short factual note per type is fine ONLY if it is in the source excerpts above.
+3. Add the registration types fact (paragraph 5): four registration types, the three add-on registrations function like endorsements, annual renewal, six hours CE for the add-ons.
+4. Keep the endorsements facts (paragraphs 3-4), including the Medical Gas two-hour CPE detail.
+5. Keep the reinstatement rule (paragraph 2), including the "like you never held that license" point and the CURRENT-eligibility-at-exam point.
+6. Every factual sentence must map to one of the five source paragraphs. Keep the citation link https://tsbpe.texas.gov/license-types/ on the section's claims (at least one <a> per fact group).
+7. Keep the same HTML style: <section>, <h2>, <h3>, <dl>/<dt>/<dd>, <ul>/<li>. No new sections, no footer changes.
+8. Do not state fees, prices, or dollar amounts (the source states none for these items).
+
+OUTPUT FORMAT: output ONLY the replacement <section>...</section> block. No commentary, no markdown fences.
+
+ACCEPTANCE CHECKS (will be verified deterministically):
+- Output is a single <section> element starting with <section> and ending with </section>.
+- The identical sentence "One of the four license types issued by TSBPE" appears ZERO times.
+- All four license type names appear.
+- "Drain Cleaner" appears (new registration fact).
+- "two hours" appears (Medical Gas CPE detail).
+- "CURRENT" or "current eligibility" appears (reinstatement exam point).
+- No dollar amounts.
+- The href https://tsbpe.texas.gov/license-types/ appears at least 3 times.

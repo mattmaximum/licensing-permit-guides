@@ -1,0 +1,1289 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: sites/roofing-fl/index.html (published at https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/index.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="This guide helps Florida homeowners verify a roofing contractor, understand roof permits, follow the licensing process, and spot consumer red flags. It is…">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/index.html">
+  <title>Verify a roofing license — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Florida Roofing Licensing &amp; Permit Guide</h1>
+    <p>This guide helps Florida homeowners verify a roofing contractor, understand roof permits, follow the licensing process, and spot consumer red flags. It is informational only and does not constitute legal advice.</p>
+
+    <section aria-labelledby="start-here">
+      <h2 id="start-here">Start here</h2>
+      <ul>
+        <li><a href="verify-license.html">Verify a license</a> — Check if a contractor is currently licensed.</li>
+        <li><a href="permits.html">Permits</a> — Understand when a roof permit is required.</li>
+        <li><a href="process.html">The process</a> — Overview of the licensing and permitting workflow.</li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a> — Common warning signs and how to file a complaint.</li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a> — Official links and answers to common questions.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="short-version">
+      <h2 id="short-version">The short version</h2>
+      <ul>
+        <li>Roofing contractors who work for hire in Florida are generally licensed under chapter 489 of the Florida Statutes, administered by DBPR through the Construction Industry Licensing Board. <a href="https://www.flsenate.gov/Laws/Statutes/2024/489">Source</a></li>
+        <li>DBPR's Construction Industry portal describes the licensing system and says licensees can be verified by name or license number. <a href="https://www2.myfloridalicense.com/construction-industry/">Source</a></li>
+        <li>Roofing permits are issued by local building departments; some non-structural roof repair/replacement may be exempt in some counties (conditional — confirm locally). <a href="https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits">Source</a></li>
+        <li>The Florida Building Code sets the statewide construction baseline including roofing. <a href="https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf">Source</a></li>
+      </ul>
+    </section>
+
+    <aside class="callout">
+      <p>Informational only — confirm current requirements with DBPR and your local building department.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: roofing-fl-index-01
+  page text: "Roofing contractors who work for hire in Florida are generally licensed under chapter 489 of the Florida Statutes, administered by DBPR through the Construction Industry Licensing Board. Source"
+  cited hrefs: https://www.flsenate.gov/Laws/Statutes/2024/489
+  audit verdict: UNSUPPORTED
+  audit quote: "Title XXXII REGULATION OF PROFESSIONS AND OCCUPATIONS (Ch. 454-493)"
+  reason: verdict requires correction
+- claim_id: roofing-fl-index-02
+  page text: "DBPR's Construction Industry portal describes the licensing system and says licensees can be verified by name or license number. Source"
+  cited hrefs: https://www2.myfloridalicense.com/construction-industry/
+  audit verdict: PARTIAL
+  audit quote: "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry."
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: roofing-fl-index-04
+  page text: "The Florida Building Code sets the statewide construction baseline including roofing. Source"
+  cited hrefs: https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf
+  audit verdict: PARTIAL
+  audit quote: "The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies."
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### official-fl-statute-489-2024.html
+URL: https://www.flsenate.gov/Laws/Statutes/2024/489
+2024 Florida Statutes - The Florida Senate
+
+Skip to Navigation | Skip to Main Content | Skip to Site Map
+
+FLHouse.gov | Mobile Site
+
+Senate Tracker: Sign Up | Login
+
+Go to Bill:
+
+Session:
+
+2027
+2026 Org.
+2026F
+2026E
+2026D
+2026
+2025
+2025C
+2025B
+2025A
+2024 Org.
+2024
+2023C
+2023
+2023B
+2022A
+2022 Org.
+2022D
+2022C
+2022
+2021B
+2021A
+2021
+2020 Org.
+2020
+2019 I
+2019
+2018 Org.
+2018
+2017A
+2017
+2016 Org.
+2016
+2015C
+2015B
+2015A
+2015
+2014 Org.
+2014A
+2014
+2013
+2012 Org.
+2012B
+2012
+2011
+2010A
+2010 Org.
+2010C
+2010
+2009B
+2009
+2009A
+2008 Org.
+2008
+2007D
+2007C
+2007B
+2007
+2007A
+2006 Org.
+2006
+2005B
+2005
+2004A
+2004 Org.
+2004
+2003E
+2003D
+2003C
+2003B
+2003A
+2003
+2002 Org.
+2002E
+2002D
+2002
+2001C
+2001B
+2001
+2000A (Dec.)
+2000 Org.
+2000
+2000A (Jan.)
+1999
+1998 Org
+1998
+
+Find Statutes:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search
+
+The Florida Senate
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee
+
+Publications
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Help Searching
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Video Broadcast
+
+Schedule
+
+Publications
+
+Videos
+
+Topics
+
+About
+
+Employment
+
+Accessibility
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Home > Laws > 2024 Florida Statutes
+
+2024 Florida Statutes (Including 2025C)
+
+The Florida Statutes are updated annually after the conclusion of a regular legislative session, typically published in July/August.
+
+Year:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search Term:
+Within Chapter:
+
+Reset
+
+Title I
+CONSTRUCTION OF STATUTES
+(Ch. 1-2)
+
+Title II
+STATE ORGANIZATION
+(Ch. 6-8)
+
+Title III
+LEGISLATIVE BRANCH; COMMISSIONS
+(Ch. 10-11)
+
+Title IV
+EXECUTIVE BRANCH
+(Ch. 14-24)
+
+Title V
+JUDICIAL BRANCH
+(Ch. 25-44)
+
+Title VI
+CIVIL PRACTICE AND PROCEDURE
+(Ch. 45-88)
+
+Title VII
+EVIDENCE
+(Ch. 90-92)
+
+Title VIII
+LIMITATIONS
+(Ch. 95-95)
+
+Title IX
+ELECTORS AND ELECTIONS
+(Ch. 97-107)
+
+Title X
+PUBLIC OFFICERS, EMPLOYEES, AND RECORDS
+(Ch. 110-122)
+
+Title XI
+COUNTY ORGANIZATION AND INTERGOVERNMENTAL RELATIONS
+(Ch. 124-164)
+
+Title XII
+MUNICIPALITIES
+(Ch. 165-185)
+
+Title XIII
+PLANNING AND DEVELOPMENT
+(Ch. 186-191)
+
+Title XIV
+TAXATION AND FINANCE
+(Ch. 192-220)
+
+Title XV
+HOMESTEAD AND EXEMPTIONS
+(Ch. 222-222)
+
+Title XVI
+TEACHERS' RETIREMENT SYSTEM; HIGHER EDUCATIONAL FACILITIES BONDS
+(Ch. 238-243)
+
+Title XVII
+MILITARY AFFAIRS AND RELATED MATTERS
+(Ch. 250-252)
+
+Title XVIII
+PUBLIC LANDS AND PROPERTY
+(Ch. 253-274)
+
+Title XIX
+PUBLIC BUSINESS
+(Ch. 279-290)
+
+Title XX
+VETERANS
+(Ch. 292-296)
+
+Title XXI
+DRAINAGE
+(Ch. 298-298)
+
+Title XXII
+PORTS AND HARBORS
+(Ch. 308-315)
+
+Title XXIII
+MOTOR VEHICLES
+(Ch. 316-324)
+
+Title XXIV
+VESSELS
+(Ch. 326-328)
+
+Title XXV
+AVIATION
+(Ch. 329-333)
+
+Title XXVI
+PUBLIC TRANSPORTATION
+(Ch. 334-349)
+
+Title XXVII
+RAILROADS AND OTHER REGULATED UTILITIES
+(Ch. 350-368)
+
+Title XXVIII
+NATURAL RESOURCES; CONSERVATION, RECLAMATION, AND USE
+(Ch. 369-380)
+
+Title XXIX
+PUBLIC HEALTH
+(Ch. 381-408)
+
+Title XXX
+SOCIAL WELFARE
+(Ch. 409-430)
+
+Title XXXI
+LABOR
+(Ch. 435-452)
+
+Title XXXII
+REGULATION OF PROFESSIONS AND OCCUPATIONS
+(Ch. 454-493)
+
+Title XXXIII
+REGULATION OF TRADE, COMMERCE, INVESTMENTS, AND SOLICITATIONS
+(Ch. 494-560)
+
+Title XXXIV
+ALCOHOLIC BEVERAGES AND TOBACCO
+(Ch. 561-569)
+
+Title XXXV
+AGRICULTURE, HORTICULTURE, AND ANIMAL INDUSTRY
+(Ch. 570-604)
+
+Title XXXVI
+BUSINESS ORGANIZATIONS
+(Ch. 605-623)
+
+Title XXXVII
+INSURANCE
+(Ch. 624-651)
+
+Title XXXVIII
+BANKS AND BANKING
+(Ch. 655-667)
+
+Title XXXIX
+COMMERCIAL RELATIONS
+(Ch. 668-688)
+
+Title XL
+REAL AND PERSONAL PROPERTY
+(Ch. 689-723)
+
+Title XLI
+STATUTE OF FRAUDS, FRAUDULENT TRANSFERS, AND GENERAL ASSIGNMENTS
+(Ch. 725-727)
+
+Title XLII
+ESTATES AND TRUSTS
+(Ch. 731-740)
+
+Title XLIII
+DOMESTIC RELATIONS
+(Ch. 741-753)
+
+Title XLIV
+CIVIL RIGHTS
+(Ch. 760-765)
+
+Title XLV
+TORTS
+(Ch. 766-774)
+
+Title XLVI
+CRIMES
+(Ch. 775-896)
+
+Title XLVII
+CRIMINAL PROCEDURE AND CORRECTIONS
+(Ch. 900-985)
+
+Title XLVIII
+EARLY LEARNING-20 EDUCATION CODE
+(Ch. 1000-1013)
+
+Title XLIX
+PARENTS' BILL OF RIGHTS; TEACHERS' BILL OF RIGHTS
+(Ch. 1014-1015)
+
+Quick Links
+
+General Laws Conversion Table (2026) (PDF)
+
+Florida Statutes Definitions Index (2026) (PDF)
+
+Table of Section Changes (2026) (PDF)
+
+Preface to the Florida Statutes (2026) (PDF)
+
+Table Tracing Session Laws to Florida Statutes (2026) (PDF)
+
+Index to Special and Local Laws (1971-2026) (PDF)
+
+Index to Special and Local Laws (1845-1970) (PDF)
+
+Statute Search Tips
+
+Advanced Statute search at:
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee Publications
+
+Search
+
+Bill Search Tips
+
+Statute Search Tips
+
+Site Search Tips
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Publications
+
+Videos
+
+Topics
+
+Video Broadcast Schedule
+
+About
+
+Employment
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Connect with the Senate
+
+Twitter
+
+RSS
+
+Senate Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Plug-ins
+
+Adobe Acrobat Reader
+
+WinZip
+
+Disclaimer: The information on this system is unverified. The journals or printed bills of the respective chambers should be consulted for official purposes.
+
+Privacy Statement | Accessibility
+
+Copyright © 2000- 2026 State of Florida.
+
+### official-fl-construction-industry.html
+URL: https://www2.myfloridalicense.com/construction-industry/
+Construction Industry – MyFloridaLicense.com
+
+Ask Us
+Contact Us
+My Account
+
+HOME
+
+LICENSING & REGULATION
+
+ONLINE SERVICES
+
+ABOUT US
+
+Department Secretary
+
+Department Overview
+
+Divisions & Offices
+
+Annual Regulatory Plans
+
+Reports and Publications
+
+Open Government
+
+News Room
+
+Construction Industry
+
+Construction Industry
+
+Amanda “Mandie” Ackermann, Executive Director
+
+The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry. The board meets regularly to consider applications for licensure, to review disciplinary cases, and to conduct informal hearings relating to licensure and discipline. The board engages in rule making to implement the provisions set forth in its statutes and conducts other general business, as necessary.
+
+List of CILB Acceptable Credit Reporting Agencies
+
+Business Information
+
+Workers’ Compensation
+
+The Construction Policy Tracking Database provides information regarding the coverage status of contractors. This system will send contractors automatic electronic notification of any changes to their contractor’s coverage status. Source: Florida Department of Financial Services, Division of Workers’ Compensation .
+
+Reciprocity and Substantially Equivalent Exams
+
+Endorsement and Substantially Equivalent Exams
+
+Local Disciplinary Order – Example
+
+Getting Started in the Construction Industry
+
+License Types
+
+Apply For A License
+
+Manage My License
+
+Renew My License
+
+CE Requirements
+
+License Types
+
+General Terms In general the term “ contractor ” means the person who is qualified for, and shall only be responsible for, the project contracted for and means, except as exempted in this part, the person who, for compensation, undertakes to, submits a bid to, or does himself or herself or by others construct, repair, alter, remodel, add to, demolish, subtract from, or improve any building or structure, including related improvements to real estate, for others or for resale to others; and whose job scope is substantially similar to the job scope described in one of the subsequent paragraphs of this subsection. For the purposes of regulation under this part, “demolish” applies only to demolition of steel tanks over 50 feet in height; towers over 50 feet in height; other structures over 50 feet in height, other than buildings or residences over three stories tall; and buildings or residences over three stories tall.
+
+A “ certified contractor ” means any contractor who possesses a certificate of competency issued by the department and who shall be allowed to contract in any jurisdiction in the state without being required to fulfill the competency requirements of that jurisdiction. Certified contractors are designated by an occupation code which begins with the letter “ C “.
+
+A “ registered contractor ” means any contractor who has registered with the department pursuant to fulfilling the competency requirements in the jurisdiction for which the registration is issued. Registered contractors may contract only in such jurisdictions. Registered contractors are designated by an occupation code which begins with the letter “ R “.
+
+A “ swimming pool specialty contractor ” means a sub-contractor whose scope of work is limited to the scope of work of their particular specialty license. Swimming pool specialty contractor licenses may be issued in the areas of layout, structural, excavation, trim, decking, piping, and finishes. Swimming pool specialty contractors may not contract directly with the public, and must work under contract, under the supervision, and within the scope of work of a contractor licensed pursuant to Sections 489.105(3)(j) – (l), Florida Statutes.
+
+General Contractor
+
+CG and RG – A “ general contractor ” means a contractor whose services are unlimited as to the type of work which he or she may do.
+
+Building Contractor
+
+CB and RB – A “ building contractor ” means a contractor whose services are limited to the construction of commercial buildings and single-dwelling or multiple-dwelling residential buildings. These buildings cannot exceed three stories in height. A building contractor may also construct the “accessory use structures” in connection with these buildings. An accessory use structure would be a garage, guest house, garden shed, or other outbuildings. A building contractor is also a contractor whose services are limited to remodeling, repair, or improvement of any size building – if the services do not affect the structural elements of the building.
+
+Residential Contractor
+
+CR and RR – A “ residential contractor ” means a contractor whose services are limited to construction, remodeling, repair, or improvement of one-family, two-family, or three-family residences which are not more than two stories and the “accessory use structures” in connection with these buildings. An accessory use structure would be a garage, guest house, garden shed, or other outbuilding.
+
+Sheet Metal Contractor
+
+CS and RS – A “ sheet metal contractor ” means a contractor whose services are unlimited in the sheet metal trade and who has the experience and skill necessary for the manufacture, fabrication, assembling, handling, erection, installation, dismantling, conditioning, adjustment, insulation, alteration, repair, servicing, or design of ferrous or nonferrous metal work of U.S. No. 10 gauge or its equivalent or lighter gauge. A sheet metal contractor may also work with other materials, including, but not limited to, fiberglass.
+
+Roofing Contractor
+
+CC and RC – A “ roofing contractor ” means a contractor whose services are unlimited in the roofing trade. Roofing contractors have the experience, knowledge, and skill to install, maintain, repair, alter, extend, or design and use materials and items used in the installation, maintenance, extension, and alteration of all kinds of roofing, waterproofing, and coating, except when coating is not represented to protect, repair, waterproof, stop leaks, or extend the life of the roof. The scope of work of a roofing contractor also includes all of the following and any related work: skylights; required roof-deck attachments; any repair or replacement of wood roof sheathing or fascia as needed during roof repair or replacement; and the evaluation and enhancement of roof-to-wall connections for structures with wood roof decking as described in Section 706 of the Florida Building Code-Existing Building, provided that any enhancement is done in conjunction with a roof covering replacement or repair.
+
+Class A Air-Conditioning Contractor
+
+CA and RA – A “ class A air-conditioning contractor ” means a contractor whose services are unlimited in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems. Class A Contractors may also execute contracts requiring experience in the installation, maintenance, repair, fabrication, alteration, extension or design of duct work in connection with a complete system but only to the extent that such duct work is performed by the contractor as is necessary to complete an air-distribution system, boiler and unfired pressure vessel systems, and all appurtenances, apparatus, or equipment used in connection with them. A “class A air-conditioning contractor” shall not perform any work such as liquefied petroleum or natural gas fuel lines within buildings, potable water lines or connections, sanitary sewer lines, swimming pool piping and filters, or electrical power wiring.
+
+Class B Air-Conditioning Contractor
+
+CA and RA – A “ class B air-conditioning contractor ” means a contractor whose services are limited to 25 tons of cooling and 500,000 BTU of heating in any one system in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems, including duct work in connection with a complete system. A “class B air-conditioning contractor” shall not perform any work such as liquefied petroleum or natural gas fuel lines within buildings, potable water lines or connections, sanitary sewer lines, swimming pool piping and filters, or electrical power wiring.
+
+Class C Air-conditioning Contractor
+
+CA and RA – A “ class C air-conditioning contractor ” means a contractor whose business is limited to the servicing of air-conditioning, heating, or refrigeration systems, including any duct cleaning and equipment sanitizing which requires at least a partial disassembling of the system, and whose certification or registration, issued pursuant to this part, was valid on October 1, 1988 . NOTE: No person not previously registered or certified as a “class C air-conditioning contractor” as of October 1, 1988, shall be so registered or certified after October 1, 1988.
+
+Mechanical Contractor
+
+CM and RM – A “ mechanical contractor ” means a contractor whose services are unlimited in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems, including duct work in connection with a complete system. A “mechanical contractor” shall not perform work that involves potable water lines or connections, sanitary sewer lines, swimming pool piping and filters or electrical power wiring.
+
+Commercial Pool/Spa Contractor
+
+CP and RP – A “ commercial pool/spa contractor ” means a contractor whose scope of work involves, but is not limited to:
+
+the construction, repair, and servicing of any swimming pool, or hot tub or spa, including the repair or replacement of existing equipment or the installation of new equipment, as necessary;
+
+the layout, excavation, operation of construction pumps for dewatering purposes, steelwork, installation of light niches, construction of floors, guniting, fiberglassing, installation of tile and coping, installation of all perimeter and filter piping, installation of all filter equipment and chemical feeders of any type, plastering of the interior, construction of decks, construction of equipment rooms or housing for pool equipment, and installation of package pool heaters; and
+
+includes the scope of work of a swimming pool/spa servicing contractor.
+
+A “commercial pool/spa contractor” cannot perform direct connections to a sanitary sewer system or to potable water lines .
+
+The installation, construction, modification, or replacement of equipment permanently attached to and associated with the pool or spa for the purpose of water treatment or cleaning of the pool or spa requires licensure; however, the usage of such equipment for the purposes of water treatment or cleaning shall not require licensure unless the usage involves construction, modification, or replacement of such equipment.
+
+Residential Pool/Spa Contractor
+
+CP and RP – A “ residential pool/spa contractor ” means a contractor whose scope of work involves, but is not limited to:
+
+the construction, repair, and servicing of any residential swimming pool or hot tub or spa including the repair or replacement of existing equipment or the installation of new equipment, as necessary;
+
+the layout, excavation, operation of construction pumps for dewatering purposes, steelwork, installation of light niches, construction of floors, guniting, fiberglassing, installation of tile and coping, installation of all perimeter and filter piping, installation of all filter equipment and chemical feeders of any type, plastering of the interior, construction of decks, installation of housing for pool equipment, and installation of package pool heaters; and
+
+includes the scope of work of a swimming pool/spa servicing contractor.
+
+A “residential pool/spa contractor” cannot perform direct connections to a sanitary sewer system or to potable water lines .
+
+The installation, construc
+[...truncated]
+
+### official-fl-building-code-roofing-fact-sheet.pdf
+URL: https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf
+Roof Assemblies 
+ 
+           June 2020 
+SIGNIFICANT CHANGES TO ROOFING REQUIREMENTS IN THE 7TH EDITION (2020) FLORIDA BUILDING CODE –  
+BUILDING, RESIDENTIAL, AND EXISTING BUILDING 
+Overview 
+The 7th Edition (2020) Florida Building Code includes 
+several key changes to the requirements for roof 
+assemblies.  Many changes strengthen the code to 
+improve the resistance wind and water infiltration 
+damage.  Several of the changes apply to both new 
+construction and roof replacement.  This Fact Sheet 
+provides a summary of the following key changes: 
+• Changes to roofing underlayment (sealed roof 
+deck) 
+• Changes to wind loads on roofs (ASCE 7-16) 
+• Roof mitigation 
+• Roof diaphragms resisting wind loads in high-
+wind regions 
+• Soffits 
+• Cable- and raceway-type wiring methods on 
+roofs 
+ 
+Underlayment (Sealed Roof Deck) 
+ 
+The requirements for type and installation of 
+underlayment in the 7th Edition (2020) Florida Building 
+Code, Building (FBCB) and the Florida Building Code, 
+Residential (FBCR) have been strengthened.  The new 
+underlayment requirements are consistent with those 
+recommended by the Insurance Institute for Business 
+and Home Safety (IBHS) to create a sealed roof deck 
+(SRD).  When the primary roof covering is lost due to a 
+wind event such as a hurricane, water infiltration can 
+cause extensive damage to interior finishes, furnishings, 
+and other contents, and can lead to ceiling collapse 
+when insulation is saturated. Also, where power is lost 
+and/or a building cannot otherwise be quickly dried out, 
+mold growth is common.  Research by IBHS 
+demonstrates that a sealed roof deck can significantly 
+reduce the amount of water infiltration when the 
+primary roof covering is lost. 
+ 
+ 
+ 
+ 
+ 
+FEMA Hurricane Michael in Florida Recovery 
+Advisory 2 
+FEMA Hurricane Michael in Florida, Recovery 
+Advisory 2 Best Practices for Minimizing Wind 
+and Water Infiltration Damage provides 
+guidance on creating a Sealed Roof Deck and 
+additional recommendations for reducing wind 
+and water infiltration damage to new and 
+existing residential buildings. 
+(https://www.fema.gov/media-
+library/resources-documents/collections/24f)  
+ 
+ 
+DISCLAIMER – This piece is intended to give the reader only general factual information current at the 
+time of publication. This piece is not a substitute for professional advice and should not be used for 
+guidance or decisions related to a specific design or construction project. This piece is not intended to 
+reflect the opinion of any of the entities, agencies or organizations identified in the materials. Any opinion 
+is that of the individual author and should not be relied upon. 
+
+2 
+ 
+The key differences from the 6th Edition (2017) FBCB 
+and FBCR are  
+• where felt underlayment is used, it must be 30# 
+or equivalent (ASTM D 226 Type II, ASTM D4869 
+Types III or IV)  
+• installation techniques such as number of plies, 
+lapping, and fastener spacing has been 
+strengthened 
+ 
+There are essentially three options for creating a sealed 
+roof deck that vary a bit depending on the type of roof 
+covering.  A summary of the three options is as follows: 
+ 
+Option #1 –  a self-adhering polymer-modified 
+bitumen underlayment complying with 
+ASTM D1970 applied over the entire 
+roof. 
+ 
+Option #2 – a minimum 4-inch wide strip of self-
+adhering polymer-modified bitumen 
+complying with ASTM D1970 or a 
+minimum 3 ¾ - inch wide strip of self-
+adhering flexible flashing tape 
+complying with AAMA 711, applied over 
+all joints in the roof decking.  A felt 
+underlayment complying with ASTM 
+D226 Type II, ASTM D4869 Type III or IV, 
+or ASTM D6757, or a synthetic 
+underlayment meeting the 
+performance requirements specified, is 
+required to be applied over the 
+strips/tape over the entire roof.  (See 
+Table 1507.1.1.1 of the FBCB or Table 
+R905.1.1.1 of the FBCR for fastener type 
+and spacing). 
+ 
+Option #3 – two layers of felt underlayment comply 
+ASTM D226 Type II or ASTM D4869 
+Type III or IV, or two layers of a 
+synthetic underlayment meeting the 
+performance requirements specified, 
+lapped and fastened as specified. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sealed Roof Deck Option #1 
+ 
+*3 ¾ inch AAMA 711 flashing tape is also permitted. 
+**Synthetic underlayment meeting the performance 
+requirements specified is also permitted. 
+Sealed Roof Deck Option #2 
+ 
+*Synthetic underlayment meeting the performance requirements 
+specified is also permitted. 
+ 
+Sealed Roof Deck Option #3 
+ 
+For asphalt, metal, mineral surfaced, slate and slate-
+type roof coverings, Options 1, 2, or 3 are permitted.  
+For concrete and clay roof tile, underlayment is 
+required to be in accordance with the FRSA/TRI Florida 
+High Wind Concrete and Clay Roof Tile Installation 
+Source: FEMA Hurricane Michael in Florida 
+Recovery Advisory 2 
+Source: FEMA Hurricane Michael in Florida 
+Recovery Advisory 2 
+** 
+Source: FEMA Hurricane Michael in Florida 
+Recovery Advisory 2 
+* 
+
+3 
+ 
+Manual, Sixth Edition.  For wood shakes and shingles, 
+Options 2 and 3 are permitted.  It’s worth noting that 
+these requirements do not apply to the High-Velocity 
+Hurricane Zones (HVHZ).  For additional details see 
+Section 1507.1.1 of the 7th Edition (2020) FBCB and 
+Section R905.1.1 of the 7th Edition (2020) FBCR. 
+ 
+A new exception to Section1507.1.1.1 in the FBCB 
+permits an existing self-adhered membrane to remain 
+on the roof provided that, if required, re-nailing of the 
+roof deck in accordance with Section 706.7.1 of the 
+FBCEB can be confirmed or verified.  An approved 
+underlayment for the applicable roof coverings is 
+required to be applied over the existing self-adhered 
+membrane. 
+Wind Loads on Roofs (ASCE 7-16) 
+ 
+Roof component and 
+cladding loads for 
+buildings with mean 
+roof heights of 60 feet 
+or less have been 
+revised significantly 
+from ASCE 7-10.  The 
+changes mostly result 
+in significant increases 
+in design wind 
+pressures on roofs 
+compared to ASCE 7-
+10.  Due to changes to 
+roof wind loads, the 
+FRSA/TRI Florida High 
+Wind Concrete and 
+Clay Roof Tile Installation Manual has been updated to 
+comply with ASCE 7-16.   
+ 
+Additionally, the prescriptive fastening requirements for 
+wood structural panel roof sheathing in Section R803.2 
+of the FBCR have been updated to comply with ASCE 7-
+16.  Two new tables have been added.  Table R803.2.2 
+specifies the minimum sheathing thickness for framing 
+spaced 24 inches on center based on exposure category 
+and wind speed.  An excerpt of Table R803.2.2 is shown 
+in the next column. 
+ 
+While ring shank nails are still required, the nail size 
+depends on the sheathing thickness.  Where the 
+sheathing thickness is 15/32 inches and less, roof 
+sheathing is required to be fastened with ASTM 
+F1667 RSRS-01 (2 3/8" × 0.113") nails. Where the 
+sheathing thickness is greater than 15/32 inches, roof 
+sheathing is required to be fastened with ASTM 
+F1667 RSRS-03 (2 ½" × 0.131") nails or ASTM F1667 
+RSRS-04 (3" × 0.120") nails.  The RSRS designation 
+indicates the fastener is a ring shank roof sheathing 
+nail. 
+ 
+Table R803.2.3.1 specifies the maximum fastener 
+spacing based on framing specific gravity, exposure 
+category, and wind speed.  An excerpt of Table 
+R803.2.3.1 is shown below. 
+Excerpt of Table R803.2.2 
+7th Edition (2020) FBCR 
+ 
+Table R803.2.2 
+Minimum Roof Sheathing Thickness 
+(excerpt) 
+Roof Sheathing Thickness 
+Rafter/Truss Spacing 
+24 in. o.c. 
+Wind Speed 
+140 
+mph 
+150  
+mph 
+160 
+mph 
+Minimum Sheathing 
+Thickness, inches 
+(Panel Span Rating) 
+Exposure B 
+7/16 
+(24/16) 
+15/32 
+(32/16) 
+19/32 
+(40/20) 
+Minimum Sheathing 
+Thickness, inches 
+(Panel Span Rating) 
+Exposure C 
+19/32 
+(40/20) 
+19/32 
+(40/20) 
+19/32 
+(40/20) 
+Minimum Sheathing 
+Thickness, inches 
+(Panel Span Rating) 
+Exposure D 
+19/32 
+(40/20) 
+19/32 
+(40/20) 
+19/32 
+(40/20) 
+ 
+Excerpt of Table R803.2.3.1 
+7th Edition (2020) FBCR 
+ 
+Table R803.2.3.1 
+Roof Sheathing Attachmenta,b 
+(excerpt) 
+Roof Sheathing Attachment 
+Rafter/Truss Spacing 
+24 in. o.c. 
+Wind Speed 
+140 
+mph 
+150 
+mph 
+160 
+mph 
+E F E F E F 
+Exposure B 
+Rafter/Truss SG = 0.42 6 6 6 6 4 4 
+Rafter/Truss SG = 0.49 6 6 6 6 6 6 
+Exposure C 
+Rafter/Truss SG = 0.42 4 4 4 4 4 4 
+Rafter/Truss SG = 0.49 6 6 6 6 6 6 
+Exposure D 
+Rafter/Truss SG = 0.42 4 4 4 4 3 3 
+Rafter/Truss SG = 0.49 6 6 4 4 4 4 
+ 
+BASF Wind Loads – Impacts 
+from ASCE 7-16 Fact Sheet  
+The BASF Wind Loads – 
+Impacts from ASCE 7-16 
+Fact Sheet provides an 
+overview of the significant 
+changes to wind loads in 
+ASCE 7-16 and the 7th 
+Edition (2020) FBC.  The 
+BASF Wind Loads – Impacts 
+from ASCE 7-16Fact Sheet 
+can be downloaded at 
+www.floridabuilding.org.   
+ 
+ 
+
+4 
+ 
+Roof Mitigation (FBCEB and FBCR) 
+ 
+The Florida Building Code, Existing Building (FBCEB) has 
+historically required a certain level of mitigation on roof 
+assemblies when existing roofs are removed and 
+replaced.  This is primarily because the best time to 
+perform mitigation on roof assemblies is when the roof 
+covering is removed.  Sections 706.7 and 706.8 in the 
+FBCEB (Sections R908.7 and R908.8 in the FBCR) 
+required that where roof covering is removed and 
+replaced on a site-built single-family dwelling permitted 
+prior to the implementation of the FBC, the following 
+mitigation measures to be completed: 
+ 
+• Adding supplement ring shank fasteners to 
+attach the roof decking where the existing deck 
+has insufficient fasteners such as staples or 6d 
+nails or where the spacing of fasteners is lacking 
+(see Table 706.7.1). 
+• Applying a secondary water barrier (similar to 
+the sealed roof deck that will now be required 
+outside the HVHZ). 
+• Install roof to wall connections in some 
+circumstances. 
+ 
+The 7th Edition (2020) FBCEB has expanded the required 
+mitigation techniques to apply to all buildings with 
+wood roof decks not just site-built single-family 
+buildings.  Buildings such as apartments, office 
+buildings, and modular buildings with wood roof decks 
+will now be required to comply with mitigation 
+provisions of 706.6 and 706.7 of the FBCEB. 
+ 
+In the 6th Edition (2017) FBCEB, where roofing materials 
+are removed from more than 50 percent of the roof 
+diaphragm, Section 707.3.2 required an evaluation of 
+the roof diaphragm, its connection to roof framing, and 
+roof-to-wall connections.  Where they were not capable 
+of resisting75% of current wind loads, they were 
+required to be replaced or strengthened.  The 
+applicability of this section has been reduced 
+significantly in the 7th Edition (2020).  The evaluation 
+and potential strengthening required now only apply 
+where structural deck is removed from more than 30 
+percent of the structural roof diaphragm. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Section 706.7  
+7th Edition (2020) FBCEB 
+ 
+706.7 Mitigation.  When a roof covering on an 
+existing structure with a sawn lumber, wood plank, 
+or wood structural panel roof deck is removed and 
+replaced, the following procedures shall be 
+permitted to be performed by the roofing 
+contractor: 
+(a) Roof-decking attachment shall be as 
+required by Section 706.7.1. 
+(b) A secondary water barrier shall be 
+provided as required by Section 706.7.2. 
+ 
+Exception: Structures permitted subject to 
+the Florida Building Code are not required to 
+comply with this section. 
+Section 707.3.2  
+7th Edition (2020) FBCEB 
+ 
+707.3.2 Roof diaphragms resisting wind loads in high-
+wind regions.   Where the structural roof deck is 
+removed from more than 30 percent of the structural 
+diaphragm or section of a building located where the 
+ultimate design wind speed, Vult, is greater than 115 mph, 
+as defined in Section 1609 (the HVHZ shall comply with 
+Section 1620) of the Florida Building Code, Building, roof 
+diaphragms, connections of the roof diaphragm to roof 
+framing members, and roof-to-wall connections shall be 
+evaluated for the wind loads specified in the Florida 
+Building Code, Building, including wind uplift. If the 
+diaphragms and connections in their current condition 
+are not capable of resisting at least 75 percent of those 
+wind
+[...truncated]
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

@@ -1,0 +1,1085 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: sites/roofing-fl/verify-license.html (published at https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/verify-license.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="In Florida, roofing contractors who perform work for hire generally must be licensed. The state licensing system for contractors is established by chapter…">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/roofing-fl/verify-license.html">
+  <title>Verify a roofing license — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Verify a roofing contractor's license</h1>
+
+    <p>
+      In Florida, roofing contractors who perform work for hire generally must be licensed.
+      The state licensing system for contractors is established by
+      <a href="https://www.flsenate.gov/Laws/Statutes/2024/489">chapter 489 of the Florida Statutes</a>
+      and administered by the Department of Business and Professional Regulation (DBPR) through the
+      Construction Industry Licensing Board. Verifying a contractor's license before hiring is a
+      critical step to ensure you are working with a qualified professional who meets state
+      regulatory standards.
+    </p>
+
+    <section>
+      <h2>Certified vs. registered</h2>
+      <p>
+        Florida contractor licenses come in two state-level forms relevant to roofing:
+        <strong>Certified</strong> and <strong>Registered</strong>.
+        Understanding the difference helps you understand the scope of work a contractor is authorized to perform.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>License Type</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Certified</strong></td>
+            <td>
+              The individual has passed the state examination. For roofing, this is classification
+              CILB 5-I. Certified contractors may perform work statewide.
+              <br>
+              Source:
+              <a href="https://www2.myfloridalicense.com/construction-industry/">DBPR Construction Industry Portal</a>
+              and
+              <a href="https://www.flsenate.gov/Laws/Statutes/2024/489">Chapter 489</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Registered</strong></td>
+            <td>
+              The contractor is registered with DBPR under the competency requirements of the
+              jurisdiction that issued the registration. A registered contractor may contract only
+              in jurisdictions where they are registered.
+              <br>
+              Source:
+              <a href="https://www2.myfloridalicense.com/construction-industry/">DBPR Construction Industry Portal</a>
+              and
+              <a href="https://www.flsenate.gov/Laws/Statutes/2024/489">Chapter 489</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>What certified roofing (CILB 5-I) requires</h2>
+      <p>
+        To become a "Certified Roofing Contractor" (DBPR classification CILB 5-I), an individual must meet specific
+        requirements. After passing the exam, the individual must complete the initial licensure application form.
+      </p>
+      <ul>
+        <li>
+          Pass the state certification examination.
+          <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022">View DBPR Checklist</a>
+        </li>
+        <li>
+          Have four years of experience, or a combination of college and experience.
+          <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022">View DBPR Checklist</a>
+        </li>
+        <li>
+          Obtain the license within 4 years of receiving the exam score.
+          <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022">View DBPR Checklist</a>
+        </li>
+        <li>
+          Provide proof of financial stability (financial/credit requirements apply).
+          <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022">View DBPR Checklist</a>
+        </li>
+        <li>
+          Out-of-state licensees who have not passed Florida's exam must use the Certification by Endorsement application.
+          <a href="https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022">View DBPR Checklist</a>
+        </li>
+        <li>
+          Complete the initial licensure application form (CILB 5-I).
+          <a href="https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf">Download Application Form (PDF)</a>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How to verify</h2>
+      <p>
+        DBPR's Construction Industry licensing portal describes the licensed-contractor system and states that
+        licensees can be verified by name or license number.
+        <a href="https://www2.myfloridalicense.com/construction-industry/">Source: DBPR Construction Industry Portal</a>
+      </p>
+      <ol>
+        <li>
+          Obtain the contractor's full legal name and/or their license number.
+        </li>
+        <li>
+          Use the DBPR verification service to look up the license.
+          <a href="https://www2.myfloridalicense.com/online-services/verify-license/">Go to DBPR License Verification</a>
+        </li>
+        <li>
+          Confirm that the license classification matches roofing work (e.g., CILB 5-I for Certified Roofing) and that the license status is active.
+        </li>
+      </ol>
+    </section>
+
+    <div class="callout">
+      <p><strong>Informational only</strong> — confirm current requirements with DBPR.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: roofing-fl-verify-license-01
+  page text: "In Florida, roofing contractors who perform work for hire generally must be licensed. The state licensing system for contractors is established by chapter 489 of the Florida Statutes and administered by the Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board. Verifying a contractor's license before hiring is a critical step to ensure you are working with a qualified professional who meets state regulatory standards."
+  cited hrefs: https://www.flsenate.gov/Laws/Statutes/2024/489
+  audit verdict: UNSUPPORTED
+  audit quote: "Title XXXII REGULATION OF PROFESSIONS AND OCCUPATIONS (Ch. 454-493)"
+  reason: verdict requires correction
+- claim_id: roofing-fl-verify-license-05
+  page text: "Provide proof of financial stability (financial/credit requirements apply). View DBPR Checklist"
+  cited hrefs: https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022
+  audit verdict: MISSING-CONDITION
+  audit quote: "Applicants will need to provide proof of financial stability and responsibility by submitting credit reports for themselves and the business entities (if applicable)."
+  reason: verdict requires correction
+- claim_id: roofing-fl-verify-license-06
+  page text: "Out-of-state licensees who have not passed Florida's exam must use the Certification by Endorsement application. View DBPR Checklist"
+  cited hrefs: https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022
+  audit verdict: MISSING-CONDITION
+  audit quote: "Out-of-state licensees seeking licensure in Florida and have not passed"
+  reason: verdict requires correction
+- claim_id: roofing-fl-verify-license-08
+  page text: "DBPR's Construction Industry licensing portal describes the licensed-contractor system and states that licensees can be verified by name or license number. Source: DBPR Construction Industry Portal"
+  cited hrefs: https://www2.myfloridalicense.com/construction-industry/
+  audit verdict: PARTIAL
+  audit quote: "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry."
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### official-fl-statute-489-2024.html
+URL: https://www.flsenate.gov/Laws/Statutes/2024/489
+2024 Florida Statutes - The Florida Senate
+
+Skip to Navigation | Skip to Main Content | Skip to Site Map
+
+FLHouse.gov | Mobile Site
+
+Senate Tracker: Sign Up | Login
+
+Go to Bill:
+
+Session:
+
+2027
+2026 Org.
+2026F
+2026E
+2026D
+2026
+2025
+2025C
+2025B
+2025A
+2024 Org.
+2024
+2023C
+2023
+2023B
+2022A
+2022 Org.
+2022D
+2022C
+2022
+2021B
+2021A
+2021
+2020 Org.
+2020
+2019 I
+2019
+2018 Org.
+2018
+2017A
+2017
+2016 Org.
+2016
+2015C
+2015B
+2015A
+2015
+2014 Org.
+2014A
+2014
+2013
+2012 Org.
+2012B
+2012
+2011
+2010A
+2010 Org.
+2010C
+2010
+2009B
+2009
+2009A
+2008 Org.
+2008
+2007D
+2007C
+2007B
+2007
+2007A
+2006 Org.
+2006
+2005B
+2005
+2004A
+2004 Org.
+2004
+2003E
+2003D
+2003C
+2003B
+2003A
+2003
+2002 Org.
+2002E
+2002D
+2002
+2001C
+2001B
+2001
+2000A (Dec.)
+2000 Org.
+2000
+2000A (Jan.)
+1999
+1998 Org
+1998
+
+Find Statutes:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search
+
+The Florida Senate
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee
+
+Publications
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Help Searching
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Video Broadcast
+
+Schedule
+
+Publications
+
+Videos
+
+Topics
+
+About
+
+Employment
+
+Accessibility
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Home > Laws > 2024 Florida Statutes
+
+2024 Florida Statutes (Including 2025C)
+
+The Florida Statutes are updated annually after the conclusion of a regular legislative session, typically published in July/August.
+
+Year:
+
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+2000
+1999
+1998
+1997
+
+Search Term:
+Within Chapter:
+
+Reset
+
+Title I
+CONSTRUCTION OF STATUTES
+(Ch. 1-2)
+
+Title II
+STATE ORGANIZATION
+(Ch. 6-8)
+
+Title III
+LEGISLATIVE BRANCH; COMMISSIONS
+(Ch. 10-11)
+
+Title IV
+EXECUTIVE BRANCH
+(Ch. 14-24)
+
+Title V
+JUDICIAL BRANCH
+(Ch. 25-44)
+
+Title VI
+CIVIL PRACTICE AND PROCEDURE
+(Ch. 45-88)
+
+Title VII
+EVIDENCE
+(Ch. 90-92)
+
+Title VIII
+LIMITATIONS
+(Ch. 95-95)
+
+Title IX
+ELECTORS AND ELECTIONS
+(Ch. 97-107)
+
+Title X
+PUBLIC OFFICERS, EMPLOYEES, AND RECORDS
+(Ch. 110-122)
+
+Title XI
+COUNTY ORGANIZATION AND INTERGOVERNMENTAL RELATIONS
+(Ch. 124-164)
+
+Title XII
+MUNICIPALITIES
+(Ch. 165-185)
+
+Title XIII
+PLANNING AND DEVELOPMENT
+(Ch. 186-191)
+
+Title XIV
+TAXATION AND FINANCE
+(Ch. 192-220)
+
+Title XV
+HOMESTEAD AND EXEMPTIONS
+(Ch. 222-222)
+
+Title XVI
+TEACHERS' RETIREMENT SYSTEM; HIGHER EDUCATIONAL FACILITIES BONDS
+(Ch. 238-243)
+
+Title XVII
+MILITARY AFFAIRS AND RELATED MATTERS
+(Ch. 250-252)
+
+Title XVIII
+PUBLIC LANDS AND PROPERTY
+(Ch. 253-274)
+
+Title XIX
+PUBLIC BUSINESS
+(Ch. 279-290)
+
+Title XX
+VETERANS
+(Ch. 292-296)
+
+Title XXI
+DRAINAGE
+(Ch. 298-298)
+
+Title XXII
+PORTS AND HARBORS
+(Ch. 308-315)
+
+Title XXIII
+MOTOR VEHICLES
+(Ch. 316-324)
+
+Title XXIV
+VESSELS
+(Ch. 326-328)
+
+Title XXV
+AVIATION
+(Ch. 329-333)
+
+Title XXVI
+PUBLIC TRANSPORTATION
+(Ch. 334-349)
+
+Title XXVII
+RAILROADS AND OTHER REGULATED UTILITIES
+(Ch. 350-368)
+
+Title XXVIII
+NATURAL RESOURCES; CONSERVATION, RECLAMATION, AND USE
+(Ch. 369-380)
+
+Title XXIX
+PUBLIC HEALTH
+(Ch. 381-408)
+
+Title XXX
+SOCIAL WELFARE
+(Ch. 409-430)
+
+Title XXXI
+LABOR
+(Ch. 435-452)
+
+Title XXXII
+REGULATION OF PROFESSIONS AND OCCUPATIONS
+(Ch. 454-493)
+
+Title XXXIII
+REGULATION OF TRADE, COMMERCE, INVESTMENTS, AND SOLICITATIONS
+(Ch. 494-560)
+
+Title XXXIV
+ALCOHOLIC BEVERAGES AND TOBACCO
+(Ch. 561-569)
+
+Title XXXV
+AGRICULTURE, HORTICULTURE, AND ANIMAL INDUSTRY
+(Ch. 570-604)
+
+Title XXXVI
+BUSINESS ORGANIZATIONS
+(Ch. 605-623)
+
+Title XXXVII
+INSURANCE
+(Ch. 624-651)
+
+Title XXXVIII
+BANKS AND BANKING
+(Ch. 655-667)
+
+Title XXXIX
+COMMERCIAL RELATIONS
+(Ch. 668-688)
+
+Title XL
+REAL AND PERSONAL PROPERTY
+(Ch. 689-723)
+
+Title XLI
+STATUTE OF FRAUDS, FRAUDULENT TRANSFERS, AND GENERAL ASSIGNMENTS
+(Ch. 725-727)
+
+Title XLII
+ESTATES AND TRUSTS
+(Ch. 731-740)
+
+Title XLIII
+DOMESTIC RELATIONS
+(Ch. 741-753)
+
+Title XLIV
+CIVIL RIGHTS
+(Ch. 760-765)
+
+Title XLV
+TORTS
+(Ch. 766-774)
+
+Title XLVI
+CRIMES
+(Ch. 775-896)
+
+Title XLVII
+CRIMINAL PROCEDURE AND CORRECTIONS
+(Ch. 900-985)
+
+Title XLVIII
+EARLY LEARNING-20 EDUCATION CODE
+(Ch. 1000-1013)
+
+Title XLIX
+PARENTS' BILL OF RIGHTS; TEACHERS' BILL OF RIGHTS
+(Ch. 1014-1015)
+
+Quick Links
+
+General Laws Conversion Table (2026) (PDF)
+
+Florida Statutes Definitions Index (2026) (PDF)
+
+Table of Section Changes (2026) (PDF)
+
+Preface to the Florida Statutes (2026) (PDF)
+
+Table Tracing Session Laws to Florida Statutes (2026) (PDF)
+
+Index to Special and Local Laws (1971-2026) (PDF)
+
+Index to Special and Local Laws (1845-1970) (PDF)
+
+Statute Search Tips
+
+Advanced Statute search at:
+
+Home
+
+Senators
+
+Senator List
+
+Find Your Legislators
+
+District Maps
+
+Vote Disclosures
+
+Committees
+
+Committee List
+
+Committee Publications
+
+Search
+
+Bill Search Tips
+
+Statute Search Tips
+
+Site Search Tips
+
+Session
+
+Bills
+
+Calendars
+
+Journals
+
+Appropriations
+
+Conferences
+
+Reports
+
+Executive Appointments
+
+Executive Suspensions
+
+Redistricting
+
+Laws
+
+Statutes
+
+Constitution
+
+Laws of Florida
+
+Order - Legistore
+
+Media
+
+Publications
+
+Videos
+
+Topics
+
+Video Broadcast Schedule
+
+About
+
+Employment
+
+Visit Us
+
+Contact Us
+
+Page Program
+
+Offices
+
+President's Office
+
+Majority Office
+
+Minority Office
+
+Secretary's Office
+
+Reference
+
+Glossary
+
+FAQ
+
+Help
+
+Links
+
+Search Tips
+
+Publications
+
+Rules
+
+Handbooks
+
+Advisory Opinions
+
+Public Records
+
+Connect with the Senate
+
+Twitter
+
+RSS
+
+Senate Tracker
+
+Login
+
+Sign Up
+
+Tracker Help
+
+Plug-ins
+
+Adobe Acrobat Reader
+
+WinZip
+
+Disclaimer: The information on this system is unverified. The journals or printed bills of the respective chambers should be consulted for official purposes.
+
+Privacy Statement | Accessibility
+
+Copyright © 2000- 2026 State of Florida.
+
+### official-fl-certified-roofing-contractor.html
+URL: https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022
+Licensing Portal - Checklist Details
+
+THE OFFICIAL SITE OF THE FLORIDA DEPARTMENT OF BUSINESS & PROFESSIONAL REGULATION
+
+HOME
+
+CONTACT US
+
+MY ACCOUNT
+
+ONLINE SERVICES
+
+Apply for a License
+
+Verify a Licensee
+
+View Food & Lodging Inspections
+
+File a Complaint
+
+Continuing Education Course Search
+
+View Application Status
+
+Find Exam Information
+
+Unlicensed Activity Search
+
+AB&T Delinquent Invoice & Activity List Search
+
+10:47:10 AM 12/19/2026
+
+CILB 5-I - Certified Roofing Contractor as an Individual
+
+After passing a state certification examination, individuals seeking licensure as a CERTIFIED contractor must complete an initial licensure application form. Out-of-state licensees seeking licensure in Florida and have not passed Florida's certification examination, refer to the Certification by Endorsement application. Before submitting this application, make sure that you have passed the state certification examination. Board rules provide that you must obtain your license within 4 years of receiving your exam score. To apply for the state certification examination, refer to the application for Initial and Retake Examination.
+
+Application Requirements:
+
+EXAMINATION: Individuals seeking licensure as a CERTIFIED contractor, except for Swimming Pool Specialty contractors, must first take and pass a state certification examination.
+
+EXPERIENCE/EDUCATION: Applicants are required to have four years of experience or a combination of college and experience. This is not a complete listing of all experience/education requirements; please see the application's instruction page for complete information.
+FINANCIAL/CREDIT: Applicants will
+need to provide proof of financial stability and responsibility by submitting
+credit reports for themselves and the business entities (if applicable). Credit
+reports must include a FICO derived credit score and indicate that local, state
+and federal records have been searched.
+Please click here for a list of agencies that provide Board approved credit reports .
+
+You may find additional information regarding the Board's financial requirements by visiting the Department's Financial Responsibility and Stability website .
+
+MILITARY VETERANS: Experience gained in the
+military may be used toward the requirements for licensure. Please complete the
+Veteran
+Fee Waiver and Military Service Verification Form and submit it along with
+your application for licensure. Military veterans, their spouses and Florida
+National Guard members may be eligible for a fee waiver, fee reimbursement,
+and/or fee discount. Please visit our DBPR Military
+Services page for more information.
+
+FINGERPRINTS:
+
+An applicant must have a background check as part of
+the licensing process. You must submit your
+fingerprints using a Livescan Service Provider registered with
+FDLE immediately after submitting your
+application for licensure. It may take up to five days for your fingerprint results to be
+received by the Department after they are submitted to the Florida Department
+of Law enforcement (FDLE). Please note
+that the Florida Department of Law Enforcement requires that an application for
+licensure should precede the submission of your fingerprints. To learn more
+about fingerprinting, please visit our Fingerprinting webpage .
+
+INSURANCE: Applicants are required to attest that they have obtained public liability and property damage insurance in the amounts determined by Board rule. Applicants are also required to obtain workers compensation insurance or obtain an exemption from workers compensation insurance within 30 days of issuance of their license.
+FEE: Pay the required fee as
+provided in the application. Make check payable to the Department of Business
+and Professional Regulation. Military veterans, their spouses and Florida
+National Guard members may be eligible for a fee waiver, fee reimbursement,
+and/or fee discount. Please visit our DBPR Military
+Services page for more information.
+AGE: An individual applying for certification must be at least 18 years of age.
+NOTICE FOR APPLICANTS SUBMITTING FINGERPRINTS WHERE CRIMINAL RECORD RESULTS WILL BE USED FOR LICENSING PURPOSES
+APPLICATION: Complete the application by clicking on the "Printable Application" link at the bottom of the page.
+
+If you have questions or need assistance in completing this application, please call the Customer Contact Center at 850.487.1395 or use our convenient contact form .
+
+Application Currently Unavailable Using Online Services
+
+Apply Using a Printable Application
+
+2601 Blair Stone Road, Tallahassee FL 32399
+:: Email: Customer Contact Center :: Customer Contact Center: 850.487.1395
+
+The State of Florida is an AA/EEO employer. Copyright 2007-2010 State of Florida. Privacy Statement
+
+Under Florida law, email addresses are public records. If you do not want your email address released in response to a public-records request, do not send electronic mail to this entity. Instead, contact the office by phone or by traditional mail.
+If you have any questions, please contact 850.487.1395. *Pursuant to Section 455.275(1), Florida Statutes, effective October 1, 2012, licensees licensed under Chapter 455, F.S. must provide the Department with an email address if they have one.
+The emails provided may be used for official communication with the licensee. However email addresses are public record. If you do not wish to supply a personal address, please provide the Department with an email address which can be made available to the public.
+Please see our Chapter 455 page to determine if you are affected by this change.
+
+### official-fl-construction-industry.html
+URL: https://www2.myfloridalicense.com/construction-industry/
+Construction Industry – MyFloridaLicense.com
+
+Ask Us
+Contact Us
+My Account
+
+HOME
+
+LICENSING & REGULATION
+
+ONLINE SERVICES
+
+ABOUT US
+
+Department Secretary
+
+Department Overview
+
+Divisions & Offices
+
+Annual Regulatory Plans
+
+Reports and Publications
+
+Open Government
+
+News Room
+
+Construction Industry
+
+Construction Industry
+
+Amanda “Mandie” Ackermann, Executive Director
+
+The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry. The board meets regularly to consider applications for licensure, to review disciplinary cases, and to conduct informal hearings relating to licensure and discipline. The board engages in rule making to implement the provisions set forth in its statutes and conducts other general business, as necessary.
+
+List of CILB Acceptable Credit Reporting Agencies
+
+Business Information
+
+Workers’ Compensation
+
+The Construction Policy Tracking Database provides information regarding the coverage status of contractors. This system will send contractors automatic electronic notification of any changes to their contractor’s coverage status. Source: Florida Department of Financial Services, Division of Workers’ Compensation .
+
+Reciprocity and Substantially Equivalent Exams
+
+Endorsement and Substantially Equivalent Exams
+
+Local Disciplinary Order – Example
+
+Getting Started in the Construction Industry
+
+License Types
+
+Apply For A License
+
+Manage My License
+
+Renew My License
+
+CE Requirements
+
+License Types
+
+General Terms In general the term “ contractor ” means the person who is qualified for, and shall only be responsible for, the project contracted for and means, except as exempted in this part, the person who, for compensation, undertakes to, submits a bid to, or does himself or herself or by others construct, repair, alter, remodel, add to, demolish, subtract from, or improve any building or structure, including related improvements to real estate, for others or for resale to others; and whose job scope is substantially similar to the job scope described in one of the subsequent paragraphs of this subsection. For the purposes of regulation under this part, “demolish” applies only to demolition of steel tanks over 50 feet in height; towers over 50 feet in height; other structures over 50 feet in height, other than buildings or residences over three stories tall; and buildings or residences over three stories tall.
+
+A “ certified contractor ” means any contractor who possesses a certificate of competency issued by the department and who shall be allowed to contract in any jurisdiction in the state without being required to fulfill the competency requirements of that jurisdiction. Certified contractors are designated by an occupation code which begins with the letter “ C “.
+
+A “ registered contractor ” means any contractor who has registered with the department pursuant to fulfilling the competency requirements in the jurisdiction for which the registration is issued. Registered contractors may contract only in such jurisdictions. Registered contractors are designated by an occupation code which begins with the letter “ R “.
+
+A “ swimming pool specialty contractor ” means a sub-contractor whose scope of work is limited to the scope of work of their particular specialty license. Swimming pool specialty contractor licenses may be issued in the areas of layout, structural, excavation, trim, decking, piping, and finishes. Swimming pool specialty contractors may not contract directly with the public, and must work under contract, under the supervision, and within the scope of work of a contractor licensed pursuant to Sections 489.105(3)(j) – (l), Florida Statutes.
+
+General Contractor
+
+CG and RG – A “ general contractor ” means a contractor whose services are unlimited as to the type of work which he or she may do.
+
+Building Contractor
+
+CB and RB – A “ building contractor ” means a contractor whose services are limited to the construction of commercial buildings and single-dwelling or multiple-dwelling residential buildings. These buildings cannot exceed three stories in height. A building contractor may also construct the “accessory use structures” in connection with these buildings. An accessory use structure would be a garage, guest house, garden shed, or other outbuildings. A building contractor is also a contractor whose services are limited to remodeling, repair, or improvement of any size building – if the services do not affect the structural elements of the building.
+
+Residential Contractor
+
+CR and RR – A “ residential contractor ” means a contractor whose services are limited to construction, remodeling, repair, or improvement of one-family, two-family, or three-family residences which are not more than two stories and the “accessory use structures” in connection with these buildings. An accessory use structure would be a garage, guest house, garden shed, or other outbuilding.
+
+Sheet Metal Contractor
+
+CS and RS – A “ sheet metal contractor ” means a contractor whose services are unlimited in the sheet metal trade and who has the experience and skill necessary for the manufacture, fabrication, assembling, handling, erection, installation, dismantling, conditioning, adjustment, insulation, alteration, repair, servicing, or design of ferrous or nonferrous metal work of U.S. No. 10 gauge or its equivalent or lighter gauge. A sheet metal contractor may also work with other materials, including, but not limited to, fiberglass.
+
+Roofing Contractor
+
+CC and RC – A “ roofing contractor ” means a contractor whose services are unlimited in the roofing trade. Roofing contractors have the experience, knowledge, and skill to install, maintain, repair, alter, extend, or design and use materials and items used in the installation, maintenance, extension, and alteration of all kinds of roofing, waterproofing, and coating, except when coating is not represented to protect, repair, waterproof, stop leaks, or extend the life of the roof. The scope of work of a roofing contractor also includes all of the following and any related work: skylights; required roof-deck attachments; any repair or replacement of wood roof sheathing or fascia as needed during roof repair or replacement; and the evaluation and enhancement of roof-to-wall connections for structures with wood roof decking as described in Section 706 of the Florida Building Code-Existing Building, provided that any enhancement is done in conjunction with a roof covering replacement or repair.
+
+Class A Air-Conditioning Contractor
+
+CA and RA – A “ class A air-conditioning contractor ” means a contractor whose services are unlimited in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems. Class A Contractors may also execute contracts requiring experience in the installation, maintenance, repair, fabrication, alteration, extension or design of duct work in connection with a complete system but only to the extent that such duct work is performed by the contractor as is necessary to complete an air-distribution system, boiler and unfired pressure vessel systems, and all appurtenances, apparatus, or equipment used in connection with them. A “class A air-conditioning contractor” shall not perform any work such as liquefied petroleum or natural gas fuel lines within buildings, potable water lines or connections, sanitary sewer lines, swimming pool piping and filters, or electrical power wiring.
+
+Class B Air-Conditioning Contractor
+
+CA and RA – A “ class B air-conditioning contractor ” means a contractor whose services are limited to 25 tons of cooling and 500,000 BTU of heating in any one system in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems, including duct work in connection with a complete system. A “class B air-conditioning contractor” shall not perform any work such as liquefied petroleum or natural gas fuel lines within buildings, potable water lines or connections, sanitary sewer lines, swimming pool piping and filters, or electrical power wiring.
+
+Class C Air-conditioning Contractor
+
+CA and RA – A “ class C air-conditioning contractor ” means a contractor whose business is limited to the servicing of air-conditioning, heating, or refrigeration systems, including any duct cleaning and equipment sanitizing which requires at least a partial disassembling of the system, and whose certification or registration, issued pursuant to this part, was valid on October 1, 1988 . NOTE: No person not previously registered or certified as a “class C air-conditioning contractor” as of October 1, 1988, shall be so registered or certified after October 1, 1988.
+
+Mechanical Contractor
+
+CM and RM – A “ mechanical contractor ” means a contractor whose services are unlimited in the execution of contracts requiring the experience, knowledge, and skill to install, maintain, repair, fabricate, alter, extend, or design central air-conditioning, refrigeration, heating, and ventilating systems, including duct work in connection with a complete system. A “mechanical contractor” shall not perform work that involves potable water lines or connections, sanitary sewer lines, swimming pool piping and filters or electrical power wiring.
+
+Commercial Pool/Spa Contractor
+
+CP and RP – A “ commercial pool/spa contractor ” means a contractor whose scope of work involves, but is not limited to:
+
+the construction, repair, and servicing of any swimming pool, or hot tub or spa, including the repair or replacement of existing equipment or the installation of new equipment, as necessary;
+
+the layout, excavation, operation of construction pumps for dewatering purposes, steelwork, installation of light niches, construction of floors, guniting, fiberglassing, installation of tile and coping, installation of all perimeter and filter piping, installation of all filter equipment and chemical feeders of any type, plastering of the interior, construction of decks, construction of equipment rooms or housing for pool equipment, and installation of package pool heaters; and
+
+includes the scope of work of a swimming pool/spa servicing contractor.
+
+A “commercial pool/spa contractor” cannot perform direct connections to a sanitary sewer system or to potable water lines .
+
+The installation, construction, modification, or replacement of equipment permanently attached to and associated with the pool or spa for the purpose of water treatment or cleaning of the pool or spa requires licensure; however, the usage of such equipment for the purposes of water treatment or cleaning shall not require licensure unless the usage involves construction, modification, or replacement of such equipment.
+
+Residential Pool/Spa Contractor
+
+CP and RP – A “ residential pool/spa contractor ” means a contractor whose scope of work involves, but is not limited to:
+
+the construction, repair, and servicing of any residential swimming pool or hot tub or spa including the repair or replacement of existing equipment or the installation of new equipment, as necessary;
+
+the layout, excavation, operation of construction pumps for dewatering purposes, steelwork, installation of light niches, construction of floors, guniting, fiberglassing, installation of tile and coping, installation of all perimeter and filter piping, installation of all filter equipment and chemical feeders of any type, plastering of the interior, construction of decks, installation of housing for pool equipment, and installation of package pool heaters; and
+
+includes the scope of work of a swimming pool/spa servicing contractor.
+
+A “residential pool/spa contractor” cannot perform direct connections to a sanitary sewer system or to potable water lines .
+
+The installation, construc
+[...truncated]
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

@@ -195,6 +195,20 @@ def main():
             continue
         cited_without_saved.append(u)
 
+    # ---------- claim-support audit (run 3) ----------
+    claims_file = os.path.join(W, "verify", "claims", os.path.basename(site_dir) + ".json")
+    claims_total = claims_supported = claims_pct = None
+    claim_verdicts = None
+    if os.path.exists(claims_file):
+        try:
+            ca = json.load(open(claims_file))
+            claims_total = ca.get("claims_total")
+            claims_supported = ca.get("claims_supported")
+            claims_pct = ca.get("claims_supported_pct")
+            claim_verdicts = ca.get("verdict_counts")
+        except Exception:
+            pass
+
     # ---------- overflow at 390px ----------
     overflow_pages, overflow_skipped = [], skip_overflow
     if not skip_overflow:
@@ -220,6 +234,11 @@ def main():
         "broken_link_details": broken[:30],
         "overflow_390": overflow_pages,
         "overflow_check_skipped": overflow_skipped,
+        "claims_total": claims_total,
+        "claims_supported": claims_supported,
+        "claims_supported_pct": claims_pct,
+        "claim_verdict_counts": claim_verdicts,
+        "claims_audit_file": claims_file if claims_total is not None else None,
     }
     out = json.dumps(scorecard, indent=1)
     print(out)

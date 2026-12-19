@@ -1,0 +1,277 @@
+{
+ "site": "hvac-fl",
+ "generated_at": "2026-12-19T19:21:13Z",
+ "claims_total": 33,
+ "claims": [
+  {
+   "claim_id": "hvac-fl-index-01",
+   "page": "index.html",
+   "text": "Is my contractor licensed? You can verify licenses by name or number through the Department of Business and Professional Regulation .",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-index-02",
+   "page": "index.html",
+   "text": "Does my job need a permit? Ask the local building department. For example, Orange County publishes its mechanical permit requirements .",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-index-03",
+   "page": "index.html",
+   "text": "Chapter 489 establishes Florida's contractor licensing framework. It covers the Construction Industry Licensing Board, registration, and certification.",
+   "hrefs": [
+    "https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-index-04",
+   "page": "index.html",
+   "text": "According to the Department of Business and Professional Regulation , certified contractors have occupation codes beginning with \"C\". Registered contractors have occupation codes beginning with \"R\". They may contract only in the jurisdiction where registered.",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-permits-01",
+   "page": "permits.html",
+   "text": "Mechanical (HVAC) permits are issued by county building departments. For example, Orange County's permit office publishes its mechanical permit requirements .",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-permits-02",
+   "page": "permits.html",
+   "text": "The following details are specific to Orange County, as published by the Orange County permit office :",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-permits-03",
+   "page": "permits.html",
+   "text": "Ask the local building department whether the job requires a permit and follow that office's application process. Requirements differ by county, so always check with the specific jurisdiction where the work will take place (see Orange County's mechanical permit page for one example).",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-process-01",
+   "page": "process.html",
+   "text": "Verify the contractor's license with the Department of Business and Professional Regulation (DBPR) by name or license number via the DBPR Construction Industry page . Note that a registered contractor may contract only in the jurisdiction where registered (DBPR Construction Industry page) .",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/",
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-process-02",
+   "page": "process.html",
+   "text": "Get at least three written, itemized estimates as recommended by the Florida Attorney General . Ask the contractor to justify the bid by listing the work and materials included, as advised by the Florida Department of Agriculture and Consumer Services .",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-process-03",
+   "page": "process.html",
+   "text": "Ask the local building department whether the job requires a mechanical permit. For example, the Orange County mechanical permit page outlines specific requirements for different types of work.",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-process-04",
+   "page": "process.html",
+   "text": "If a permit is required, the licensed contractor applies, or a homeowner doing their own work completes an Owner Builder Disclosure Statement. The Orange County mechanical permit page provides an example of this requirement.",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-process-05",
+   "page": "process.html",
+   "text": "Research the company thoroughly before signing a contract or paying a deposit, and inquire about complaints with DBPR at (850) 487-1395, as suggested by the Florida Attorney General .",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-01",
+   "page": "red-flags.html",
+   "text": "The warnings below are drawn from the Florida Attorney General's consumer guidance for contractors and the Department of Agriculture and Consumer Services' scam warnings ; they are general guidance, not legal advice.",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-02",
+   "page": "red-flags.html",
+   "text": "High-pressure sales tactics \u2014 a warning sign; research a company thoroughly before signing a contract or paying a deposit ( Florida Attorney General ).",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-03",
+   "page": "red-flags.html",
+   "text": "A proposal to pay cash only \u2014 never agree to a cash-only transaction ( Florida Department of Agriculture and Consumer Services ).",
+   "hrefs": [
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-04",
+   "page": "red-flags.html",
+   "text": "No written estimate, or terms you cannot review carefully before signing ( Florida Department of Agriculture and Consumer Services ).",
+   "hrefs": [
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-05",
+   "page": "red-flags.html",
+   "text": "Only one estimate offered \u2014 get at least three written, itemized estimates ( Florida Attorney General , Florida Department of Agriculture and Consumer Services ).",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-06",
+   "page": "red-flags.html",
+   "text": "A bid with no justification \u2014 ask the contractor to list the work and materials included ( Florida Department of Agriculture and Consumer Services ).",
+   "hrefs": [
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-red-flags-07",
+   "page": "red-flags.html",
+   "text": "Unverifiable company details \u2014 verify the address, license, and complaint history via DBPR ((850) 487-1395 or the DBPR website ) ( Florida Department of Agriculture and Consumer Services , Florida Attorney General ).",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/",
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams",
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-01",
+   "page": "sources-faq.html",
+   "text": "Florida Statutes Chapter 489 (Florida Senate) \u2014 https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All Covers the state's contractor licensing framework, including the Construction Industry Licensing Board, registration, and certification of registered contractors.",
+   "hrefs": [
+    "https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-02",
+   "page": "sources-faq.html",
+   "text": "DBPR Construction Industry page \u2014 https://www2.myfloridalicense.com/construction-industry/ Covers license verification by name or number, and the distinction between certified contractors (code \"C\") and registered contractors (code \"R\").",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-03",
+   "page": "sources-faq.html",
+   "text": "Registered Air Conditioning Contractor checklist \u2014 https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317 Covers application requirements for registered air conditioning contractors, including financial stability proof, fingerprints, and competency examination.",
+   "hrefs": [
+    "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&amp;clientCode=0614&amp;XACT_DEFN_ID=3317"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-04",
+   "page": "sources-faq.html",
+   "text": "Certified Air Conditioning Contractor licensing portal page \u2014 https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0601 Covers the Department of Business and Professional Regulation licensing portal for Certified Air Conditioning Contractors.",
+   "hrefs": [
+    "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&amp;boardid=06&amp;professionid=0601"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-05",
+   "page": "sources-faq.html",
+   "text": "Orange County mechanical permit page \u2014 https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx Covers local mechanical permit requirements, including owner-builder disclosures, notice of commencement, and application details.",
+   "hrefs": [
+    "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-06",
+   "page": "sources-faq.html",
+   "text": "Florida Attorney General \u2014 How to Protect Yourself: Contractors \u2014 https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors Covers consumer protection advice, including obtaining written estimates and contacting DBPR for complaints.",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-sources-faq-07",
+   "page": "sources-faq.html",
+   "text": "Florida Department of Agriculture and Consumer Services \u2014 Service/Contractor Scams \u2014 https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams Covers identifying service and contractor scams, including verifying licenses and avoiding cash-only transactions.",
+   "hrefs": [
+    "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-01",
+   "page": "verify-license.html",
+   "text": "Chapter 489 of the Florida Statutes establishes the state's contractor licensing framework, including the Construction Industry Licensing Board, registration, and certification of registered contractors. You can read the full text of the statute on the Florida Senate website .",
+   "hrefs": [
+    "https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-02",
+   "page": "verify-license.html",
+   "text": "The Department of Business and Professional Regulation (DBPR) manages the licensing process. Their construction industry page describes the certification and registration system in detail.",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-03",
+   "page": "verify-license.html",
+   "text": "These designations are defined on the DBPR Construction Industry page .",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-04",
+   "page": "verify-license.html",
+   "text": "The DBPR maintains a specific licensing portal page for Certified Air Conditioning Contractors .",
+   "hrefs": [
+    "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&amp;boardid=06&amp;professionid=0601"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-05",
+   "page": "verify-license.html",
+   "text": "These requirements are detailed in the Registered Air Conditioning Contractor checklist . For questions, you may contact the DBPR Customer Contact Center at 850.487.1395.",
+   "hrefs": [
+    "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&amp;clientCode=0614&amp;XACT_DEFN_ID=3317"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-06",
+   "page": "verify-license.html",
+   "text": "You can verify a contractor's license status by name or license number using the tools available on the DBPR Construction Industry page .",
+   "hrefs": [
+    "https://www2.myfloridalicense.com/construction-industry/"
+   ]
+  },
+  {
+   "claim_id": "hvac-fl-verify-license-07",
+   "page": "verify-license.html",
+   "text": "If you wish to inquire about complaints against a contractor, you can contact the Department of Business and Professional Regulation at (850) 487-1395. This recommendation is provided by the Florida Attorney General\u2019s office .",
+   "hrefs": [
+    "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+   ]
+  }
+ ]
+}

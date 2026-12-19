@@ -1,6 +1,14 @@
 # node tooling for verification — reinstall with: cd tmp/tools && npm install
 tmp/tools/node_modules/
 
+# run-3 push policy: tmp/ is raw scratch, never commit it again
+# (legacy tracked files untracked in the cycle-101 commit; reinstall note above still applies)
+tmp/
+
+# delegation pool runtime state (prompts/queue/done/ledger ARE committed artifacts)
+jobs/daemon.log
+jobs/inflight/
+
 # browser probe scratch (CDP profiles)
 tmp/chrome-profile-*/
 tmp/probe-*/

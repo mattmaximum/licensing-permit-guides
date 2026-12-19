@@ -1,0 +1,47 @@
+You are rewriting ONE section of a plain-HTML page about roofing permits in Hillsborough County, Florida.
+
+TASK: Rewrite the section "Example: Hillsborough County exemptions" so that EVERY condition attached to the non-structural roof replacement exemption is explicitly stated. The current text says the work "may be exempt" without stating the conditions — that is the error you are fixing.
+
+=== VERBATIM SOURCE EXCERPT (Hillsborough County, "Work Exempt from Permits", saved copy) ===
+Residential permitting exemptions granted under HB 803: As specified by Florida House Bill 803, non-structural work done on a single-family residence valued under $7,500 would be exempt from requiring a permit. To qualify for the exemption, per FSS 553.79 (g), the property must be a single-family residence and the owner or owner's contractor must apply for the exemption. An exemption application must still be submitted through the HillsGovHub portal. A copy of the contract, or other documentation, indicating the scope and value of work must be submitted as supporting documents. The scope of work may not be divided into more than one project for the purpose of evading the requirements. This exemption does not apply to any of the below: The value of work is $7,500 or greater. The property is partially or entirely located in a flood hazard area. The work includes electrical, plumbing, structural, mechanical or gas work. If it is determined the project does not meet the exemptions, a permit will be required. Possible exemptions include siding, soffit, exterior window replacement, exterior door replacement, and roof repair/replacement (non-structural).
+=== END SOURCE ===
+
+=== CURRENT SECTION TO REPLACE (exact current HTML) ===
+<section>
+  <h2>Example: Hillsborough County exemptions</h2>
+  <p>Hillsborough County publishes a list of work that may be exempt from permits. According to the county page, possible exemptions include roof repair or replacement that is <strong>non-structural</strong>. The county notes restrictions apply, so see the full bill text. Exemptions also include siding, soffit, and exterior window or door replacement. If a project does not meet these exemptions, a permit will be required. Cosmetic work is typically exempt. This includes painting, floor coverings, shelving, cabinetry, wallpapering, and certain privacy fencing. The county directs questions to Development Services. You can review the full list at <a href="https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits">Hillsborough County: Work Exempt from Permits</a>.</p>
+  <div class="callout">
+    <p>Exemptions are conditional and county-specific — confirm with your county's building department before assuming no permit is needed.</p>
+  </div>
+</section>
+=== END CURRENT SECTION ===
+
+REQUIREMENTS:
+1. State ALL of these conditions explicitly, each supported by the source excerpt:
+   a. Only single-family residences qualify (Florida House Bill 803 / FSS 553.79(g)).
+   b. The work must be non-structural.
+   c. The value of the work must be under $7,500. If the value is $7,500 or greater, the exemption does not apply.
+   d. The property must not be partially or entirely located in a flood hazard area.
+   e. The exemption does not apply if the work includes electrical, plumbing, structural, mechanical or gas work.
+   f. An exemption application must STILL be submitted (through the HillsGovHub portal); the owner or the owner's contractor must apply; a copy of the contract or other scope/value documentation must be submitted.
+   g. The scope of work may not be divided into more than one project to evade the requirements.
+   h. If the project does not meet the exemption conditions, a permit will be required.
+2. No claims beyond the source excerpt. Do not add anything not in it.
+3. The $7,500 figure is a legal threshold quoted from the source — keep it. Do NOT add any other dollar amounts, prices, fees or cost estimates anywhere.
+4. Keep the heading exactly: <h2>Example: Hillsborough County exemptions</h2>
+5. Keep the callout div with class="callout" (you may adjust the sentence inside it, but keep the advice to confirm with the county building department before assuming no permit is needed).
+6. Exactly ONE link in the whole section, and it must be:
+   <a href="https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits">Hillsborough County: Work Exempt from Permits</a>
+   Do not add or remove any other href.
+7. You may keep one short sentence noting the county also lists other exempt work (siding, soffit, exterior window/door replacement, cosmetic work) — optional, one sentence max, focus stays on the roof replacement conditions.
+8. Plain language: short sentences, grade 8 reading level, no legalese. Informational only — not legal advice.
+9. Use simple HTML consistent with the input: <p>, <ul>/<li> allowed, <strong> for emphasis. No new classes except the existing "callout".
+
+OUTPUT FORMAT: Output ONLY the complete replacement section — starting with <section> and ending with </section>. No markdown code fences. No explanations. Nothing before or after the section.
+
+ACCEPTANCE CHECKS (checked mechanically):
+- Output starts with <section> and ends with </section>.
+- Contains: "single-family", "$7,500", "flood hazard", "553.79", "House Bill 803" (or "HB 803"), "exemption application", "permit will be required" or "a permit will be required".
+- Exactly one href occurrence, and it is the hcfl.gov URL above.
+- No dollar amounts other than $7,500. No fee/price/cost claims.
+- Heading text unchanged; callout div present.

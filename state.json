@@ -1,0 +1,94 @@
+{
+ "run": 3,
+ "started_at": 1797707433,
+ "started_at_iso": "2026-12-19T19:10:33Z",
+ "time_rules": {
+  "cycle_cutoff_elapsed_s": 12900,
+  "cycle_cutoff_epoch": 1797720333,
+  "report_window_elapsed_s": [
+   12900,
+   14100
+  ],
+  "report_window_epoch": [
+   1797720333,
+   1797721533
+  ],
+  "hard_stop_epoch": 1797721833,
+  "heartbeat_epochs": [
+   1797711033,
+   1797714633,
+   1797718233
+  ]
+ },
+ "next_heartbeat": {
+  "h1_epoch": 1797711033,
+  "h2_epoch": 1797714633,
+  "h3_epoch": 1797718233,
+  "h1_done": false,
+  "h2_done": false,
+  "h3_done": false
+ },
+ "discord_channel_id": "1500218527947427920",
+ "cycle_numbering": "run 3 cycles numbered from 101 per run-3 assignment",
+ "delegation": {
+  "model": "qwen38-27b",
+  "endpoint": "http://192.168.88.222:8000/v1/chat/completions",
+  "key_source": "~/.hermes/config.yaml (read at call time; never print/log/commit)",
+  "thinking": "off for drafting; on(max_tokens 8000) for audits, fall back to off if empty",
+  "pool": {
+   "tool": "tools/delegate_pool.py",
+   "POOL_N": 4
+  },
+  "job_dirs": {
+   "queue": "jobs/queue",
+   "done": "jobs/done",
+   "prompts": "jobs/prompts",
+   "ledger": "jobs/ledger.jsonl"
+  },
+  "targets": {
+   "min_in_flight": 2,
+   "total_jobs": 80,
+   "busy_pct": 60
+  },
+  "calls": 2,
+  "failures": 0,
+  "reworks": 0,
+  "probe": "cycles/100-probe.json (19.2/30.4/58.4 tok/s at conc 1/2/4)"
+ },
+ "sites": {
+  "site1": {
+   "name": "plumbing-tx",
+   "dir": "site",
+   "pages": 7,
+   "status": "live"
+  },
+  "hvac-fl": {
+   "name": "hvac-fl",
+   "dir": "sites/hvac-fl",
+   "pages": 6,
+   "status": "live"
+  },
+  "roofing-fl": {
+   "name": "roofing-fl",
+   "dir": "sites/roofing-fl",
+   "pages": 6,
+   "status": "live",
+   "cycle101_fix": "permits.html exemption conditions rewritten + verified"
+  }
+ },
+ "cycles": [
+  {
+   "n": 101,
+   "type": "fix",
+   "target": "sites/roofing-fl/permits.html exemption rewrite",
+   "delta_achieved": true,
+   "scorecard": "cycles/101-after.json",
+   "result": "cycles/101-result.md",
+   "delegations": 1,
+   "reworks": 0,
+   "ended": "2026-12-19T19:36:53Z"
+  }
+ ],
+ "outcome": "in_progress",
+ "updated": "2026-12-19T19:36:53Z"
+}

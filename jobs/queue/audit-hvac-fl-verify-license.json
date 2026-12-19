@@ -1,0 +1,12 @@
+{
+ "id": "audit-hvac-fl-verify-license",
+ "type": "audit",
+ "model": "qwen38-27b",
+ "thinking": true,
+ "max_tokens": 8000,
+ "temperature": 0.3,
+ "prompt_file": "jobs/prompts/audit-hvac-fl-verify-license.txt",
+ "out": "jobs/audit/audit-hvac-fl-verify-license.out",
+ "notes": "",
+ "queued_ts": 1797708095
+}

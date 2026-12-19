@@ -1,3 +1,13 @@
+# node tooling for verification — reinstall with: cd tmp/tools && npm install
+tmp/tools/node_modules/
 
-# run 2: new sites are their own git repos (see sites/<slug>/)
-sites/
+# browser probe scratch (CDP profiles)
+tmp/chrome-profile-*/
+tmp/probe-*/
+tmp/probe2-*/
+
+# local archive of the original per-site git repos (archive/*.bundle are the portable copies)
+archive/git/
+
+__pycache__/
+*.pyc

@@ -7,7 +7,8 @@
   "detail": "Claim: Every Texas city and county runs its own permit office and requirements differ by jurisdiction. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 11,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-001"
  },
  {
   "id": "uv-site1-02",

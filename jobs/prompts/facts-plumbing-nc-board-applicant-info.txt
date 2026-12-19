@@ -1,0 +1,242 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: plumbing-nc-board-applicant-info
+SOURCE URL: https://nclicensing.org/applicant-information/
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Applicant Information - North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors
+
+Skip To Content
+
+Skip to Content
+
+State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors
+
+Search for:
+
+HOME
+
+CONSUMERS
+
+Complaint Info.
+
+Consumer Awareness
+
+Public Relations
+
+LICENSING
+
+Applicant Information
+
+License Renewal
+
+Forms
+
+Education
+
+Online Services
+
+Online Application
+
+Interpretations
+
+NEWS
+
+News Guide
+
+Trade Talk
+
+Attorney’s Report
+
+Consent Agrmts.
+
+Letter of Caution
+
+Resolution Agrmnts.
+
+Newsletter Archives
+
+GENERAL
+
+Board Laws & Rules
+
+Members & Staff
+
+Field Reps & Regions
+
+Contact Us
+
+Other Links
+
+FAQ
+
+LICENSE SEARCH
+
+HOME
+
+CONSUMERS
+
+Complaint Info.
+
+Consumer Awareness
+
+Public Relations
+
+LICENSING
+
+Applicant Information
+
+License Renewal
+
+Forms
+
+Education
+
+Online Services
+
+Online Application
+
+Interpretations
+
+NEWS
+
+News Guide
+
+Trade Talk
+
+Attorney’s Report
+
+Consent Agrmts.
+
+Letter of Caution
+
+Resolution Agrmnts.
+
+Newsletter Archives
+
+GENERAL
+
+Board Laws & Rules
+
+Members & Staff
+
+Field Reps & Regions
+
+Contact Us
+
+Other Links
+
+FAQ
+
+LICENSE SEARCH
+
+Applicant Information
+
+If you are applying for a license, please read the information on this page, the information contained in the links, and the information in the application for the appropriate license thoroughly. The Board is currently receiving over 250 applications per month, and our limited staff resources are working dillgently to return calls and emails, which decreases overall efficiency and increases processing times for everyone. Most of the questions that we are receiving can be easily answered by reading the information that is provided here.
+
+Responding to these emails and voicemails takes valuable time from the staff's workday and delays processing for everyone, especially if applicants are sending multiple emails or leaving multiple voicemails. The time to process applications is currently averaging six weeks, and applicants are notified by email when the review has been completed.
+
+APPLICANTS WHO CALL OR EMAIL WITH QUESTIONS THAT CAN BE ANSWERED BY READING THE MATERIAL PROVIDED ON THIS PAGE, IN THE LINKS, AND IN THE APPLICATION WILL NOT RECEIVE A RESPONSE FROM THE BOARD STAFF.
+
+The following information is available in Adobe PDF format.
+Click here for a free download of the latest version of Adobe Acrobat Reader .
+
+NEW NORTH CAROLINA STATE BUILDING CODE EFFECTIVE DATES - Updated December 1, 2026
+
+Book Reference List & Requirements
+
+Examination Listing and Information
+
+Licensing Application Forms
+
+Criminal History Notice
+
+Online Application
+
+Application and Examination Process
+
+Read all information contained on this page, in the links, and in the application packet.
+
+If eligibility requirements are met, download and print the appropriate application.
+
+Complete the application, making sure that signatures are notarized where required.Experience hours from other states can be submitted.
+
+Order the required reference books indicated in the Book Reference List & Requirements.
+
+Obtain background check information from the approved provider per the instructions in the application.
+
+Send completed application with required documents and fee to the Board's office. Applications and documents may be submitted electronically.
+
+If application is denied or requires additional information, you will be notified of the issues.
+If application is approved, you will receive notification of exam eligibility by mail or e-mail with instructions for contacting the exam provider.
+
+Contact the exam provider for scheduling. The exam must be taken within 90 days of the notification date and examinees must bring all allowed reference materials to the testing center. Materials will be checked for compliance with the Board's requirements, which are included in the Book Reference List and Requirements.
+
+You will be notified of a pass/fail at the exam center following your exam. Failing applicants may attend an exam review in Raleigh prior to retesting.
+
+You will be notified of a passing / failing grade immediately following the exam.
+
+Passing applicants will need to submit the completed License Activation Form and fee within 45 days of passing the exam. If this step is not completed, the applicant will have to retest.
+
+Failing applicants must wait 90 days before retesting, and must submit a Re-Examination Application.
+
+*These are general steps and apply to the majority of licensees. Certain licenses may have slightly different procedures.
+
+Please note: Applications may be mailed to our office, delivered in person, or submitted online. Applicants who wish to visit the office in person to speak with the Exam Coordinator regarding the application may do so on Thursday or Friday only. Applicants must have an appointment to do so, as no one will be seen without an appointment. Appointments can be made by calling the Exam Coordinator at 984-884-5753, and must be requested at least three (3) days in advance of the desired date.
+
+Eligibility Requirements
+
+There are no license reciprocity agreements with any other state. All persons desiring to obtain licensure with this Board must meet the requirements listed herein and satisfactorily complete the applicable examination(s). North Carolina does have an Technical Examination Waiver Agreement with South Carolina for plumbing and HVAC contractors; however, applicants must pass the North Carolina business law exam. North Carolina also has the Neighbor State License Recognition Act (see details below.)
+
+Additional information is contained in the application, available on the Forms page. Current and former military personnel or spouses may receive credit for experience gained during active service. Certified Code Enforcement Official experience does not meet the experience requirements for licensure. Certificates in engineering or any other field not directly related to the license being applied for do not meet the experience requirements for licensure. Read more about qualifying military experience .
+
+Per the Book Reference List, applicants who are required to obtain a current copy of the Board's Laws and Rules book or the Contractor's Guide to Business and Project Management may order these online directly from the Board. Go to the Book Order Form .
+
+Neighbor State Licensing Recognition Act - Individuals who are currently permanent residents of North Carolina and also currently hold licensure in the neighboring states of Georgia, South Carolina, Tennessee, Virginia, or West Virginia may be eligible for equivalent licensure in North Carolina. Read more about qualifying neighboring state licensure Please Note: The following eligibility requirements are provided as a general outline, and may not be detailed or inclusive of all eligibility requirements. Please consult the examination application form and the Board's Laws and Rules book for complete eligibility requirements.
+
+License Definitions: The Board currently offers 31 different license qualifications. Click the links below for descriptions of each (by group and class).
+Contractor License Definitions
+Technician License Definitions (employed by contractors or firms)
+Technician License Definitions (employed by State & Local Governments or Private Educational Institutions)
+
+Plumbing and/or Heating Contractor License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 Contractor examination(s), an applicant must have 2 years (4,000 hours) on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed. However, up to one-half (2,000 hours) (45 quarter hours or 30 semester hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested.
+
+Plumbing, Heating & Fuel Piping Technician License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 Technician examination(s), an applicant must have on-site full-time experience in the installation, maintenance, service or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed. Applicants for Class I licensure must have 18 months (3,000 hours) of the required experience, while an applicant for Class II licensure must have 15 months (2,500 hours) of the required experience. To be eligible to take the Class I or Class II Fuel Piping Technician examination, an applicant must have 9 months (1,500 hours) of on-site full-time experience in the installation, maintenance, service or repair of fuel piping systems.
+
+Plumbing and/or Heating State & Local Government Technician License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 State & Local Government Technician examination(s), an applicant must have 18 months (3,000 hours) on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed. However, applicants for a license as a State & Local Government Technician who currently hold an active Class I plumbing or heating contractor license issued by this Board may qualify for the corresponding State and local government technician license without examination. Click here for more details .
+
+Plumbing and/or Heating Private Educational Institution Technician License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 Private Educational Institution Technician examination(s), an applicant must have 18 months (3,000 hours) on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed. However, applicants for a license as a Private Educational Technician who currently hold an active Class I plumbing or heating contractor license issued by this Board may qualify for the corresponding Private Educational Institution technician license without examination.
+
+Restricted Limited Plumbing Contractor License: To be eligible to take the Restricted Limited Plumbing Contractor examination, an applicant must have 9 months (1,500 hours) of full-time experience in the installation, maintenance, service, or repair of plumbing systems, whether or not license was required for the work performed. However, up to one-half (750 hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested. Current active licensees of the North Carolina Irrigation Contractor Licensing Board, who also hold Backflow Inspector Certification from an approved municipality in the state or demonstrates 500 hours of experience in the maintenance, service or repair of components of plumbing systems may also qualify.
+
+Fuel Piping Contractor License: To be eligible to take the Fuel Piping Contractor examination, an applicant must have 1 year (2,000 hours) of experience in the installation, maintenance, service, or repair of fuel piping. However, up to one-half (1,000 hours) (22 quarter hours or 15 semester hours) of the experience may be in academic or technical training directly related to fuel piping. Fuel piping privileges are included in the Plumbing and Heating Group 1, 2, and 3 licenses, and do not require a separate examination for persons applying for or currently holding one or more of these licenses.
+
+Fire Sprinkler Installation and/or Inspection Contractor license: To be eligible to take the Fire Sprinkler Installation Contractor examination, an applicant must hold a current certification by NICET for "Fire Protection Engineering, Level III, Automatic Sprinkler System Layout". To be eligible to take the Fire Sprinkler Inspection Contractor examination, an applicant must hold a current certification by NICET or ACE for "Inspection and Testing of Water-Based Systems, Level III".
+
+Residential Fire Sprinkler Installation Contractor license: To be eligible to take the Residential Fire Sprinkler Contractor examination, an applicant must have held an active Plumbing Contractor license issued by this Board for a minimum of 2 years, and must complete a 16 hour course approved by the Board. The annual course was held in November 2026, and the next course will be held in the fall of 2027.
+
+Fire Sprinkler Inspection Technician license: To be eligible to take the Fire Sprinkler Inspection Technician examination, an applicant must have 2 years (4,000 hours) of full-time experience in the inspection and testing of previously installed fire sprinkler systems, the installation of fire sprinkler systems, or a combination of inspection, testing and installation. To obtain the license without examination, an applicant must hold a current certification by NICET or ACE for "Inspection and Testing of Water-Based Systems, Level II".
+
+Fire Sprinkler Maintenance Technician license: To be eligible to take the Limited Fire Sprinkler Maintenance Technician examination, an applicant must have 1 year (2,000 hours) of full-time experience at the place for which license is sought as a full-time maintenance employee with exposure to periodic maintenance of fire sprinkler systems.
+
+Military Experience for Experience Qualification for Licensure
+
+Current or former military personnel who submit applications for license may use military experience in accordance with the experience requirements listed in our statutes and rules. Military experience shall be documented by submission of the following documents:
+
+- The applicant’s DD214 noting the mil
+[...truncated]
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

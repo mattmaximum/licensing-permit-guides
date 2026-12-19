@@ -1,0 +1,323 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: contractor-tx
+TOPICS TO EXTRACT: general contractor licensing/registration in Texas cities (there is NO state general-contractor license), building permits, and how to select/verify a contractor
+SOURCE FILE: contractor-tx-dallas-guide
+SOURCE URL: https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx
+
+=== SOURCE TEXT (cleaned) ===
+Dallas Planning & Development Guide
+
+Home
+
+Page Content
+​
+
+Home
+
+Guidance Tool Only
+This tool provides general information to help you get started. Requirements change. Always confirm current requirements with City staff before making project decisions. Call (214) 948-4480 or visit 320 E. Jefferson Blvd, Dallas TX 75203.
+
+Welcome to the Dallas Planning & Development Guide. This guide walks you through permits, applications, fees, and how to work with the City of Dallas. Pick a topic below to find what you need.
+
+Where are you in your project? Pick a Topic.
+
+Online Resources
+
+Need help in Spanish?
+DallasNow is only available in English. For Spanish-language assistance, visit Oak Cliff Municipal Center, 320 E. Jefferson Blvd, Dallas TX 75203 in person, or call Dallas 311.
+
+← Back to Topics
+
+Topic
+
+← Back
+
+How to Create a DallasNow Account
+
+DallasNow is the City's online permit portal. You need a free account to apply for permits, pay fees, and track your records.
+
+DallasNow portal: aca-prod.accela.com/DALLASTX/Login.aspx — Google Chrome works best. Firefox and Safari also work. If you have trouble, try a different browser or clear your browser cache.
+
+One account per person: Each person or business should have only one DallasNow account. Multiple accounts can cause problems with license linking and permit tracking. If you accidentally created two accounts, call (214) 948-4480 for help.
+
+Go to DallasNow and click "Create an Account"
+
+Visit aca-prod.accela.com/DALLASTX/Login.aspx and click the Create an Account button on the login page.
+
+Fill in your name, email address, and create a password
+
+Enter your full name, a valid email address you check regularly, and create a secure password. All fields marked with a red asterisk (*) are required.
+
+Answer the security question
+
+Choose a security question from the list and type your answer. You will need this if you ever forget your password.
+
+Select your Contact Type
+
+Choose Individual if you are registering on behalf of yourself only. Choose Organization if you will be working in DallasNow on behalf of a business or company. Fill in the required contact details on this screen.
+
+Read and agree to the Terms of Service
+
+Click the Terms of Service link to read the terms. Then check the box to confirm you agree. You cannot register without accepting the terms.
+
+Check your email and click the confirmation link
+
+DallasNow will send you a confirmation email. Click the link in that email to activate your account. Check your spam folder if you don't see it within a few minutes. Your account is now active and ready to use.
+
+Need help creating your account? Call (214) 948-4480, Monday–Friday 8:00 AM – 4:30 PM, or visit Room 118 at 320 E. Jefferson Blvd. Staff can walk you through the process in person.
+
+← Back
+
+Do I Need a Permit?
+
+Answer a few quick questions and we'll tell you what permit your project needs — or if you don't need one.
+
+Common Projects Quick Reference
+
+Deck or porch (residential)
+
+If attached to the house OR with a roof (porch/cover): requires a Residential Alteration Addition Permit. A freestanding, open-air deck is only exempt if it meets all four of these conditions: (1) 30 inches or less above grade, (2) not built over a basement or lower story, (3) less than 200 square feet in total area, and (4) located entirely outside of required front and side yard setbacks. If any condition is not met, a permit is required. Decks 30+ inches above grade always require a permit and may need guardrails per code.
+
+Re-roofing
+
+A Residential Roofing Permit is required when the total value of the roofing work (materials + labor) exceeds $500. Since full re-roofs virtually always exceed this, a permit is nearly always required. This permit covers cosmetic coverings (shingles, decking) only — structural repairs to rafters or joists require a separate building alteration permit. Who can apply: A registered roofing contractor, OR a property owner on their verified primary homestead who files a Homeowner's Exemption Affidavit and performs the labor themselves.
+
+Swimming pool or spa
+
+In-ground pools and spas: Always require a Residential Pool/Spa Permit. A separate Electrical Permit is also required for all pool electrical work. A pool barrier fence is mandatory and requires a Residential Accessory Structure Permit — this is the same permit type used for any fence. Pool inspections include steel/bonding, pre-plaster, plumbing rough-in, barrier fence final, and building final. Above-ground prefabricated pools: Exempt from a permit only if accessory to a single-family or duplex, sit completely above adjacent grade, and hold 5,000 gallons or less.
+
+Windows or doors
+
+Like-for-like replacement of windows or doors typically does not need a permit, provided the work does not change the structural size of the opening or alter the wall sections. Adding a new opening or enlarging an existing opening always requires a permit. Historic Overlay and Conservation Districts: A Certificate of Appropriateness from Planning is required for ANY exterior modification — including like-for-like replacements — before work begins.
+
+Retaining wall
+
+Retaining walls 4 feet or less (measured from bottom of footing to top of wall) typically do not require a permit, unless they support a surcharge load above — such as a driveway, a fence built directly on top, or a steep artificial slope directly behind the wall. Walls over 4 feet always require a permit and may need a sealed engineering plan.
+
+← Back
+
+Application & Record Type Finder
+
+Browse all 73 permit and application types in DallasNow. Click any record to see details and where to find it.
+
+🔍
+
+← Back
+
+Do I Need to Register as a Contractor?
+
+Answer a few questions to find out if you need a contractor or trade registration — and which type applies to your work.
+
+← Back
+
+Trade Permit Guide
+
+Everything contractors need to know about trade permits — what they are, when they're needed, and how to link them correctly to a primary permit.
+
+A trade permit is a permit for a specific type of specialized work: electrical, plumbing, mechanical (HVAC), or irrigation. Trade permits are usually separate records that link to a primary building permit. Each trade requires its own permit, its own inspections, and must be performed by a licensed professional registered with the City of Dallas.
+
+The Four Main Trades
+
+⚡ Electrical
+
+When required: Any wiring, panel upgrades, new circuits, service changes, or electrical work on a building.
+
+Who can pull it: A registered Master Electrician. Journeyman Electricians cannot pull permits independently — they must work under a licensed Master Electrician. Must be registered in DallasNow.
+
+Residential: Residential Electrical Permit
+
+Commercial: Commercial Electrical Permit
+
+🚿 Plumbing
+
+When required: Installing, modifying, or repairing plumbing pipes, fixtures, water heaters, or sewer connections.
+
+Who can pull it: A registered Master Plumber. Must be registered in DallasNow.
+
+Residential: Residential Plumbing Permit
+
+Commercial: Commercial Plumbing Permit
+
+❄️ Mechanical (HVAC)
+
+When required: Installing, replacing, or modifying heating, ventilation, and air conditioning systems.
+
+Who can pull it: A registered Air Conditioning Contractor. Must be registered in DallasNow.
+
+Residential: Residential Mechanical Permit
+
+Commercial: Commercial Mechanical Permit
+
+🌿 Irrigation
+
+When required: Installing or modifying a lawn irrigation or sprinkler system.
+
+Who can pull it: A registered Lawn Sprinkler Contractor. Must be registered in DallasNow.
+
+Record type: Lawn Irrigation Permit
+
+Adding a Trade Record to an Existing Permit
+
+When a primary building permit is already submitted (often by the General Contractor), each trade contractor adds their own trade record to that primary permit. This is sometimes called "validating on a permit."
+
+CRITICAL: Getting the Related (Primary) Record Number right is the single most important step. The Primary Record number must be entered exactly — every character, every dash, every underscore. If even one character is wrong, the system will not find the primary record, your trade record will not link correctly, and your inspections will not be recognized as part of the primary permit. Get this number from your General Contractor in writing — do not retype from memory.
+
+How fees work for trade records linked to a primary: When you mark YES on "Is this application related to a primary record?" and enter the correct primary record number, no technology fee or permit fee is charged for that trade record. This is why getting the primary record number exactly right — every character, every dash — is so important. Standalone trade permits (not connected to a primary) always include both a standard permit fee and a $15 technology fee. If you believe you are being charged incorrectly, call (214) 948-4480 to verify before paying.
+
+Step-by-Step
+
+Log in to DallasNow with your username and password.
+
+Click Building in the top navigation.
+
+Click Create an Application .
+
+Read the General Disclaimers, check I have read and accepted the above terms , and click Continue Application .
+
+If your license is associated with your DallasNow account, select it from the dropdown. (If not, skip to step 6.)
+
+Click Continue Application .
+
+Locate the right Record Type — Commercial Electrical Permit, Commercial Plumbing Permit, Commercial Mechanical Permit, Residential Electrical Permit, Residential Plumbing Permit, or Residential Mechanical Permit. Use the search filter or expand the list.
+
+Select the appropriate record type radio button.
+
+Click Continue Application .
+
+Read the information about Related Records on the Application Information page.
+
+Select Yes to the question "Is this application related to a primary record?"
+
+Type the Primary Record number . Include EVERY character — dashes, underscores, all of it. Example: COM-PH-NEW-25-001362
+
+Click Continue Application .
+
+Enter the work location (Street Number, Street Name, Suite as applicable) and click Search.
+
+Select the correct address from the result list. Confirm Associated Parcel and Owner.
+
+Click Continue Application .
+
+Enter the Detailed Description of your work. Be specific — "see attached plans" is not a description.
+
+Complete Project Details — Part 1 (Project Type, Type of Work, Existing Land Use, Estimated Total Cost, Total Building Area).
+
+Complete Project Details — Part 2 (Historic / Conservation District question).
+
+Click Continue Application .
+
+Electricians: Read the Electrical No Work Disclaimer, check the box, click Continue. Plumbers: Add fixture rows and site utility rows as needed, then Continue.
+
+Complete Contact Information — Applicant and Property Owner are required. The General Contractor must be added as an Authorized Agent to view inspection info.
+
+Click Continue.
+
+Verify Primary Contractor info (auto-populates if license was selected earlier). Add Sub-Contractor(s) if needed. Click Continue.
+
+Review all information. Click Edit to revise any section.
+
+Read the certification text and check the agreement box.
+
+Click Continue Application to submit. You will receive your trade record number.
+
+What Counts as a Primary Record?
+
+Trade records can be related to any of the following Primary Record types. Get the exact record number from the General Contractor or Owner:
+
+Access Control Permit
+
+Cellular Tower/Antenna Permit
+
+Commercial Alteration Addition Permit
+
+Commercial Backup Generator
+
+Commercial New Construction Permit
+
+Commercial Pool/Spa Permit
+
+Commercial Solar/PV Permit
+
+Excavation and Grading Permit
+
+Phase – Alteration Addition
+
+Phase – New Construction
+
+Residential Alteration Addition Permit
+
+Residential New Construction Permit
+
+Residential Pool/Spa Permit
+
+Residential Solar/PV Permit
+
+Water Supply and Rainwater Harvesting
+
+If you're a trade contractor and the General Contractor hasn't given you the Primary Record number yet , ask for it in writing (text or email) so you have it for reference. Re-keying from a verbal call is where dashes get lost.
+
+Trade Permit Fees & Inspections
+
+Each trade permit requires its own inspections, separate from the building permit inspections. Trade inspections are scheduled through the Inspections tab of the trade permit record — not the main building permit. The inspection fee is $125 per trade . A reinspection fee of $75 per trade applies if the work fails.
+
+Pay Fees Step: When a trade permit is being added to an active primary permit, the Pay Fees step at the time of submission is often skipped (fees are collected later). For standalone trade permits, the Pay Fees step is part of submission.
+
+← Back
+
+Document Prep Checklist
+
+Select a permit type to see which documents to have ready before starting your DallasNow application. Official City checklists are listed first.
+
+Heads up: Requirements can change. Always download the official City checklist (marked in gold) and confirm current requirements by calling (214) 948-4480 or visiting us in person.
+
+— Select a permit type —
+
+Commercial New Construction Permit
+Commercial Alteration & Addition Permit
+Commercial Accessory Structure Permit
+Commercial Roofing Permit
+Commercial Demolition Permit
+Commercial Pool/Spa Permit
+Commercial Solar/PV Permit
+Commercial Electrical Permit
+Commercial Mechanical Permit
+Commercial Plumbing Permit
+Commercial Foundation Repair
+Commercial Backup Generator
+Commercial Drive Approach & Sidewalk Permit
+
+Residential New Construction Permit
+Residential Alteration & Addition Permit
+Residential Accessory Structure Permit (fence, retaining wall, pool barrier)
+Residential Roofing Permit
+Residential Demolition Permit
+Residential Pool/Spa Permit
+Residential Solar/PV Permit
+Residential Electrical Permit
+Residential Mechanical Permit
+Residential Plumbing Permit
+Residential Foundation Repair
+Residential Drive Approach & Sidewalk Permit
+
+Certificate of Occupancy
+Sign Permit
+Non-Premise Sign Permit
+Cellular Tower/Antenna Permit
+Access Control Permit
+Excavation and Grading Permit
+Fire Preventio
+[...truncated]
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

@@ -1,0 +1,444 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: plumbing-nc-raleigh-residential-permits
+SOURCE URL: https://raleighnc.gov/permits/services/find-my-residential-permit
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Find My Residential Permit | Raleighnc.gov
+
+Skip to main content
+
+Menu
+
+Main navigation
+
+Home
+
+News
+
+Events
+
+Services
+
+Projects
+
+Departments
+
+Secondary
+
+Service categories
+
+Ask Raleigh - Fix, Report, Request
+
+Apps, Maps, and Open Data
+
+Arts
+
+Careers, Jobs, and Volunteering
+
+Climate Action and Sustainability
+
+Community
+
+Doing Business
+
+Education and Learning
+
+Emergency Communications - 911
+
+Engage with the City
+
+Fire
+
+Government
+
+Grants, Funding, and Relief
+
+Housing
+
+Landfill and Reuse
+
+Make Payments
+
+Parking
+
+Parks and Recreation
+
+Permits
+
+Planning
+
+Police
+
+Social Advancement Resources
+
+Stormwater
+
+Transportation
+
+Water and Sewer
+
+Youth
+
+Places
+
+Staff Directory
+
+Main navigation
+
+Home
+
+News
+
+Events
+
+Services
+
+Projects
+
+Departments
+
+Search
+
+Search
+
+Translate
+
+Thank you for printing this page from the City of Raleigh's Official Website (www.raleighnc.gov)
+
+https://raleighnc.gov/permits/services/find-my-residential-permit
+
+12/02/2026 7:27 am
+
+Find My Residential Permit
+
+Search by project type to find the permit you need and how to apply.
+
+Updated: Dec 2, 2026
+
+Jump To:
+
+Residential Permits
+
+Types of Permits
+
+Residential Permit Directory
+
+When to Submit by Email
+
+Already Know Where to Go?
+
+Inspections
+
+Need Help?
+
+Residential Permits
+
+Planning a home project? Start here to find the permit information and requirements for your project.
+
+Types of Permits
+
+Residential applications are submitted through the Permit and Development Portal or by email, depending on the type of project.
+Search for your project or permit below. The directory will help you find the right project and show you where applications are generally submitted.
+Before you apply, review the project-specific page to learn full requirements, including what documents you need and how to submit your Residential Permit Application .
+
+Use the field below to filter residential permits in the table.
+
+Residential Permit Directory
+
+Cols Columns : Swipe Stack Swipe Toggle
+Previous column Next column
+
+Project
+Description
+How to Submit
+
+Accessory Structure , under 12ft in any direction.
+Build a small, detached structure, such as a shed, greenhouse, or gazebo, that is 12 feet or less in length, width, and height.
+Email
+
+Accessory Structure , exceeding 12ft in any direction.
+Build a detached garage, carport, shed, greenhouse, pool house, workshop, or similar structure that is more than 12 feet in any direction.
+Portal
+
+Addition
+Expand the footprint or structure of an existing home, such as room addition, second floor addition, enclosed garage, sunroom, dormer, attached Accessory Dwelling Units (ADUs) , or attached mother-in-law suite.
+Portal
+
+ADU - Change of Use
+Convert a finished space, unfinished space, or existing detached garage to an Accessary Dwelling Unit (ADU).
+Email
+
+Alteration or Repair
+Change or repair space within your existing home without adding new square footage, such as remodeling a kitchen or bathroom, finishing a basement or attic, moving walls, or making structural repairs.
+Portal
+
+Decks and Porches
+Build or change a deck, porch, screened porch, Eze-breeze windows, or balcony.
+Portal
+
+Demolition
+Removal of an existing structure(s).
+Portal
+
+Driveways
+Install or change the driveway or residential parking area.
+See project page
+
+Electrical Work – New Install
+New service install of electrical service, circuits, outlets, switches, lighting, or other electrical systems.
+Email
+
+Electrical Work
+Upgrade or alteration of electrical service, circuits, outlets, switches, lighting, or other electrical systems.
+
+Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).
+Portal or Email
+
+Electric Vehicle (EV) Charging Station
+Install a new or replacement exterior electric vehicle (EV) charging station.
+Email
+
+Electric Vehicle (EV) Charging Station
+Install a new or replacement interior electric vehicle (EV) charging station. This should be applied for as an Electrical Alteration/Repair .
+Portal
+
+Fences
+Install or replace a fence.
+Portal
+
+Front Yard Parking
+Any parking expansion in the front yard
+Email
+
+Fuel Piping
+Install , replace, or change gas or other fuel piping, including running gas lines to equipment. New installations must be submitted by email.
+
+Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).
+Portal or Email
+
+Generator
+Install or replace a permanent generator. A site plan or placement sketch is required for a new installation.
+Portal
+
+Heating, Cooling and Ventilation (HVAC) - New Install
+New install or increasing the size for heating, cooling, or ventilation equipment. A site plan or placement sketch is required for a new installation, but not for a like-for-like replacement.
+Email
+
+Heating, Cooling and Ventilation (HVAC) – Changeout/Replacement
+Like-for-like replacement for heating, cooling, or ventilation equipment used for Mechanical and Electrical work that relates to an HVAC unit.
+Portal
+
+Home-Based Business
+Operate a business from your home. Requirements vary based on how the business operates and whether customers or employees visit.
+See project page
+
+New Home or Residential Dwelling
+Includes Single Family, Duplex, Triplex, Quadplex Dwellings, detached Accessory Dwelling Units (ADUs) or Tiny Homes .
+Portal
+
+Manufactured/Mobile Home
+Place or replace a manufactured or mobile home in a mobile home park. A site plan or placement sketch is required.
+Portal
+
+Moving a House and Oversized Equipment Transport
+Move an existing house or other residential structure to a new location. An additional Residential Dwelling permit is required to place the structure at its new location.
+Portal
+
+Multi-trade Permits (MEP)
+A project scope that involves trade work (mechanical, electrical, and/or plumbing) without the need for a building permit. This does not pertain to Water Heater or HVAC Changeouts.
+Email
+
+Plumbing
+Plumbing work related to renovating, altering or repairing existing plumbing systems or equipment on residential dwellings. Does not apply to a water meter request or water main clean out.
+
+Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).
+Portal or Email
+
+Pools and Hot Tubs
+Install a swimming pool, spa, or hot tub.
+Portal
+
+Rooftop Solar Panels
+Install a residential solar energy system on the roof.
+Portal
+
+Ground-Mounted installed Solar Panels
+Install a residential solar energy system on the roof.
+Email
+
+Townhouses
+Build a new single-family dwelling that shares a wall with one or more neighboring homes. Each townhouse is located on its own lot and has its own entrance.
+Portal
+
+Water Heater – New Install
+Install a new water heater where one did not previously exist.
+Email
+
+Water Heater – Changeout/Replacement
+Replace an existing residential water heater, including like-for-like replacements or changes in type or fuel source.
+Portal (link is external)
+
+Water, Sewer, and Irrigation Services
+(City of Raleigh)
+
+Install or change water, sewer, irrigation, meter, or service connections within the City of Raleigh’s Jurisdiction.
+Email
+
+Water, Sewer, and Irrigation Services (Merger Communities)
+To apply for a water and/or sewer service in the following Jurisdiction’s:
+Garner
+Knightdale
+Rolesville
+Wake Forest
+Wendell
+Zebulon
+Portal (link is external)
+
+When to Submit by Email
+
+If you are submitting by email, you must include a completed Residential Permit Application . Send your application and required documents to DowntownDS@raleighnc.gov using the subject line “Residential New Submittal” or “Residential Resubmittal.”
+For project marked Portal or Email* , submit by email only if one or more of the following applies:
+The property is in a floodplain.
+The homeowner is applying for a trade permit without a trade license. A completed Owner Exemption Affidavit is also required.
+
+Already Know Where to Go?
+
+If you know what you need or already have a project, go directly to the Permit and Development Portal to:
+Submit an application
+Check your project status
+Pay fees
+View project information
+Schedule inspections
+
+Inspections
+
+Permits and inspections work together to help make sure construction meets applicable safety requirements. When inspections are required, City inspectors check the work at key stages of construction before the project is completed.
+
+Learn about Residential Inspections
+
+Need Help?
+
+Not sure where to start or have a question about your project? Submit your question through Ask Raleigh .
+
+Share
+
+Twitter
+
+Facebook
+
+Email
+
+Print
+
+Contact
+
+Planning and Development
+Customer Service Center
+Need Help?
+Use Ask Raleigh
+Permit Helpline
+919-996-2500
+
+Subscribe
+
+Permits News and Events
+
+Support Pages
+
+Review Turnaround Times and Performance Dashboards
+
+See all articles →
+
+Back to Permits
+
+Lead Department:
+Planning and Development
+
+Was this page helpful?
+
+Yes No
+
+Email
+
+Please choose the type of issue you are experiencing with the page from the dropdown.
+
+- Select -
+Accessibility Issue
+Missing information
+Wrong information
+Design issue
+Something isn’t working as expected
+Customer Service issue (Examples: trouble with paying utility bill, missed garbage collection, permit issues, etc.)
+
+Comments
+
+Would you like to be notified by the City about your feedback?
+
+This feedback widget is not intended for customer service issues.
+
+This feedback is reviewed monthly to help us improve our site. For immediate customer service please refer to our staff directory .
+
+Accessibility
+
+Careers and Jobs
+
+Employee Access
+
+Media Kit
+
+Privacy and Legal Notices
+
+Staff Directory
+
+Frequently Called Numbers
+
+City of Raleigh/s social media accounts
+
+Twitter
+
+YouTube
+
+Facebook
+
+Instagram
+
+SEE ALL SOCIAL MEDIA
+
+Search AI Raleigh Assistant
+Other shortcuts Feedback Form Popular pages
+
+Search Assistant
+
+Autocomplete suggestions are available. Use up and down arrows to review and enter to select.
+
+All
+
+You may be interested in
+Water Bill
+
+Hi! How can I help you?
+
+Stop generating New chat Chat history Clear history
+
+Popular pages
+
+Help us improve by sharing your feedback
+Feedback Form
+
+Scroll to top
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

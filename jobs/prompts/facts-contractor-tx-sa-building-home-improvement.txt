@@ -1,0 +1,480 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: contractor-tx
+TOPICS TO EXTRACT: general contractor licensing/registration in Texas cities (there is NO state general-contractor license), building permits, and how to select/verify a contractor
+SOURCE FILE: contractor-tx-sa-building-home-improvement
+SOURCE URL: https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Building & Home Improvement - City of San Antonio
+
+Skip to main content
+
+opens in new tab or window
+
+Quick Links:
+
+Quick Links
+
+Official website of the City of San Antonio
+
+English Select this as your preferred language
+español (Spanish) Select this as your preferred language
+العربية (Arabic) Select this as your preferred language
+中文 (Chinese-Simplified) Select this as your preferred language
+繁體中文 (Chinese-Traditional) Select this as your preferred language
+Tagalog (Filipino) Select this as your preferred language
+français (French) Select this as your preferred language
+Deutsch (German) Select this as your preferred language
+ગુજરાતી (Gujarati) Select this as your preferred language
+日本語 (Japanese) Select this as your preferred language
+한국어 (Korean) Select this as your preferred language
+پښتو (Pashto) Select this as your preferred language
+فارسی (Farsi / Persian) Select this as your preferred language
+kiSwahili (Swahili) Select this as your preferred language
+தமிழ் (Tamil) Select this as your preferred language
+తెలుగు (Telugu) Select this as your preferred language
+اُردُو (Urdu) Select this as your preferred language
+Tiếng Việt (Vietnamese) Select this as your preferred language
+
+English is your current preferred language.
+
+español (Spanish) Select this as your preferred language
+العربية (Arabic) Select this as your preferred language
+中文 (Chinese-Simplified) Select this as your preferred language
+繁體中文 (Chinese-Traditional) Select this as your preferred language
+Tagalog (Filipino) Select this as your preferred language
+français (French) Select this as your preferred language
+Deutsch (German) Select this as your preferred language
+ગુજરાતી (Gujarati) Select this as your preferred language
+日本語 (Japanese) Select this as your preferred language
+한국어 (Korean) Select this as your preferred language
+پښتو (Pashto) Select this as your preferred language
+فارسی (Farsi / Persian) Select this as your preferred language
+kiSwahili (Swahili) Select this as your preferred language
+தமிழ் (Tamil) Select this as your preferred language
+తెలుగు (Telugu) Select this as your preferred language
+اُردُو (Urdu) Select this as your preferred language
+Tiếng Việt (Vietnamese) Select this as your preferred language
+
+Open Search
+
+Menu
+
+Community
+
+Animals, Pets & Wildlife
+Arts, Culture, & Entertainment
+Employment & Training
+Garbage, Recycling & Graffiti
+Health & Social Services
+Housing & Neighborhoods
+Outdoor, Recreation & Activities
+Public Safety & Justice
+Residential Permits & Property
+Streets & Parking
+Volunteer
+
+Business
+
+Business with the City
+Construction & Development
+Permits & Licensing
+Public Streets & Infrastructure
+
+Government
+
+Departments
+City Holidays & Closures
+Council & Committee Meeting Agendas
+Emergency/Crisis Response
+Get Involved - Speak Up
+Officials: Elected & Appointed
+Records & Data
+
+Directory
+
+Department Newsletters
+Departments
+Events
+Initiatives
+Mobile Apps
+News Releases
+Online Payments
+Resident Resources
+Services
+
+Select the Escape key to close the menu. Focus will then be set to the first menu item.
+
+Search
+
+Home
+/
+
+Directory /
+
+Departments
+
+/
+
+Development Services
+
+/
+
+Contractor Registration & Licensing
+
+/
+
+Building & Home Improvement
+
+Development Services
+
+Menu
+
+About
+Sub-menu
+
+Accreditations
+Executive Team Sub-menu
+
+Director, Amin Tohmaz
+Deputy Director, Melissa Ramirez
+Assistant Director, Logan Sparrow
+Assistant Director, Danny Liguez
+
+Divisions Sub-menu
+
+Land Development Division
+Building Development Division
+Code Enforcement Division
+Support Services Division
+
+Newsletter
+Reports
+
+Boards & Commissions
+Sub-menu
+
+Meeting Videos
+Board of Adjustment (BOA)
+Building Standards Board
+Building-Related & Fire Codes Appeals & Advisory Board
+Planning Commission
+SEP-HCP Coordinating Committee
+Zoning Commission
+Public Input
+
+BuildSA Online Services
+Sub-menu
+
+BuildSA Portal
+About BuildSA
+BuildSA Customer Resources
+BuildSA Staff & Partner Resources
+
+Contractor Registration & Licensing
+Sub-menu
+
+Find a Contractor Sub-menu
+
+Contractor Search
+
+Building & Home Improvement
+Demolition
+Electrical
+House Mover
+Mechanical
+Plumbing
+Sidewalk, Curb & Gutter
+Sign Contractors & Operators
+Tree Maintenance
+
+Constructing
+Sub-menu
+
+Business & Commercial Projects Sub-menu
+
+Commercial Project Resource Hub
+Zoning
+Plan Intake
+Plan Review
+Permit Process
+Inspections
+Utility Release
+Certificate of Occupancy
+Property Address Request or Update
+
+Land Development Sub-menu
+
+Preliminary Development Review
+Zoning
+Land Entitlements
+Infrastructure
+Rights Determination
+Unified Development Code (UDC)
+
+Residential Projects & Repairs Sub-menu
+
+Find a Contractor
+Zoning
+Residential Permits
+Plan Review
+Inspections
+Utility Release
+Lighting for Residential Streets
+Accessory Dwelling Unit (ADU) Permits
+
+Preservation & Conservation Sub-menu
+
+Southern Edwards Plateau Habitat Conservation Plan
+Tree Preservation
+
+Permit Activity
+
+Codes & Ordinances
+Sub-menu
+
+Code Exceptions & Appeals
+
+Short Term Rentals (STR)
+Sub-menu
+
+STR Permits
+Report an STR Violation
+
+Code Enforcement
+Sub-menu
+
+About Sub-menu
+
+Code Strategic Plan
+Building Standards Board (BSB)
+Priorities & Goals
+Teams & Units
+
+Code Enforcement Process Sub-menu
+
+Violation Notice Process
+Abatements
+Property Maintenance
+
+Graffiti Sub-menu
+
+Graffiti Abatement Program
+Education & Prevention
+Graffiti Volunteering
+
+Permits & Licenses Sub-menu
+
+Garage Sales
+Residential Properties
+Commercial Properties
+
+Vacant Buildings Sub-menu
+
+Eligibility & Program Area
+Register a Vacant Building
+Maintenance Standards
+Resources for Owners
+
+Contact & Connect
+
+Resources
+Sub-menu
+
+Check-In to Development Services
+Document & Information Bulletin Search
+Education & Training
+Fee Schedule
+Forms & Applications
+Frequently Asked Questions (FAQs)
+Getting Started with Development Services
+Legacy Permit Data Portal
+Maps
+Top 10 Developer Delays
+
+Contact & Connect
+
+Building & Home Improvement
+
+On This Page:
+
+These links change page section content below
+
+Commercial General Contractor
+Home Improvement Contractor
+Residential Building Contractor
+
+The licensing and registration requirements for building contractors are different based upon the type of work that will be performed.
+
+Commercial General Contractor
+
+There are no license or registration requirements for commercial general contractors.
+
+Home Improvement Contractor
+
+You will need a permit to perform limited repair and replacement such as:
+
+Non-structural remodeling alterations
+
+Conversions
+
+Modernizations
+
+Registration Requirements
+
+Home Improvement Contractor Application (PDF)
+
+To receive a permit, you will need to be registered as a Home Improvement Contractor. To register, you will need to submit the following:
+
+An FBI national background check will be required for a Home Improvement Contractor license to be issued.
+
+Refer to IB 228 (PDF) for information.
+
+Government issued photo identification
+
+Registration and renewal fee: $150 for two years
+
+A certificate of liability insurance with The City of San Antonio listed as the certificate holder
+
+Must maintain the following type and minimum limits of liability:
+
+$300,000 per occurrence (combined for property damage and bodily injury)
+
+$600,000 (total amount the policy will pay for property damage and bodily injury coverage)
+
+$300,000 for products and completed operations
+
+Residential Building Contractor
+
+You must be registered as a Residential Building Contractor for the following projects:
+
+New residential construction
+
+Alterations or remodeling of existing homes that involve structural work
+
+Additions to residential structures
+
+Foundation repairs or detached accessory buildings greater than 300 square feet
+
+Registration Requirements
+
+Residential Building Contractor Application (PDF)
+
+To register as a Residential Building Contractor, you will need to submit the following:
+
+An FBI national background check will be required for a Residential Building Contractor license to be issued.
+
+The registration holder or one agent affiliated with the contractor must obtain a Residential ICC Certification or other certifications approved by the Building Official
+
+Refer to IB 228 (PDF) for information on certifications and background check submittal.
+
+Government issued photo identification
+
+Registration and renewal fee: $170 for two years
+
+A certificate of liability insurance with the City of San Antonio listed as the certificate holder
+
+Must maintain the following type and minimum limits of liability:
+
+$500,000 per occurrence (combined for property damage and bodily injury)
+
+$1,000,000 (total amount the policy will pay for property damage and bodily injury)
+
+$500,000 for products and completed operations
+
+Get in Line
+
+Check-in to Development Services using our website, by text message, or by downloading the Qless mobile application.
+
+How to Get in Line
+
+Place Yourself in Line
+
+Contact
+
+Email
+
+Contact Form
+
+Phone
+
+210-207-1111
+
+Address
+
+Cliff Morton Development and Business Services Center (One Stop)
+
+1901 S. Alamo St.
+
+San Antonio, TX 78204
+
+Directions
+
+Information about visiting the One Stop office .
+
+Hours
+
+Monday - Friday: 7:45 a.m. - 4:30 p.m.
+
+Share Facebook
+X
+Email
+Print
+
+Back to top
+
+Site Footer
+
+Contact Us
+
+Customer Service 3-1-1 or 210-207-6000
+
+Email Us
+
+Visit Us
+
+Site Footer
+
+Get Social
+
+Visit us on Facebook
+
+Follow us on X
+
+Follow us on Instagram
+
+Visit us on YouTube
+
+Site Footer
+
+Visit Other San Antonio Sites
+
+San Antonio Public Library
+
+San Antonio International Airport
+
+Henry B. González Convention Center
+
+Site Footer
+
+Share Your Feedback
+
+Learn more about this website.
+
+Careers | Non-Discrimination Ordinance | ADA Compliance | Open Records | Contact Us | Privacy Policy & Disclaimer | Employee Access
+
+© 2026 City of San Antonio
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

@@ -1,0 +1,739 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: electrical-pa
+TOPICS TO EXTRACT: electrical contractor licensing (city-level in Philadelphia and Pittsburgh; NO state license yet), electrical permits, verifying a contractor, and the upcoming state licensure under Act 108 of 2026
+SOURCE FILE: electrical-pa-phila-find-contractor
+SOURCE URL: https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/
+
+=== SOURCE TEXT (cleaned) ===
+Find a licensed contractor and contractor information | Services | City of Philadelphia
+
+Skip to main content
+
+City of Philadelphia
+
+An official website of the City of Philadelphia government
+
+Here's how you know
+
+An official website
+
+English
+
+Español
+
+中文
+
+Translate
+
+English
+
+Español
+
+中文
+
+عربي
+
+Ayisyen
+
+Français
+
+Kiswahili
+
+Português
+
+Pyccкий
+
+Tiếng Việt
+
+Feedback and support
+
+https://
+
+The https:// in the address bar means your information is encrypted and can not be accessed by anyone else
+
+.gov
+
+Only government entities in the U.S. can end in .gov
+
+Menu
+
+Mayor Cherelle L. Parker
+
+Services
+
+Programs
+
+Departments
+
+News
+
+Translate
+
+It looks like your device language is set to . Would you like to translate this page?
+
+Cancel
+Translate
+
+Home
+Services
+Permits, violations & licenses
+Find a licensed contractor and contractor information
+
+Permits, violations & licenses
+
+Apply for a permit
+
+Building and repair permits
+
+Get permits without plans (EZ permits)
+
+Get an Excavation Site Permit
+
+Get a Building Permit
+
+Get a Foundation-only Building Permit
+
+Get a Complete Demolition Permit
+
+Get a Use of Explosives Permit
+
+Get a Make Safe Permit for a dangerous building
+
+Get a Mechanical Permit
+
+Get an Electrical Permit
+
+Get a Plumbing Permit
+
+Get a Fire Suppression Systems Permit
+
+Get a building permit to install signs
+
+Get a building permit for a tank to store hazardous materials
+
+Get a Retaining Wall Permit
+
+Get a Fence Permit
+
+Get a Sidewalk / Shelter Platform Permit
+
+Get a Site Work and Site Utility Permit
+
+Get a Tower Crane Permit
+
+Get an Antenna Permit
+
+Get a permit to install solar panels
+
+Zoning permits
+
+Get a Zoning Permit
+
+Get a Zoning Permit for new construction or additions
+
+Get a Zoning Permit for complete demolition
+
+Get a Zoning Permit for site clearing or earth disturbance
+
+Get a Zoning Permit to change the use of a property
+
+Get a Zoning Permit to adjust property lot lines
+
+Get a Zoning Permit for signs
+
+Get a Zoning Permit for parking
+
+Environmental permits and approvals
+
+Dust and asbestos permits
+
+Get a dust control permit for construction and demolition
+
+Apply for an asbestos project permit
+
+Infectious waste
+
+Apply for a portable toilet permit
+
+Apply for a storage or holding tank permit
+
+Request a permit for a septic system or private sewer line
+
+File a complaint about infectious waste
+
+Submit a plan for handling infectious waste at a health care facility
+
+Submit lead certification and inspection reports
+
+Event permits
+
+Events in a City park, field, or rec center
+
+Get a picnic permit
+
+Get a permit for a large event or festival
+
+Get a Friends and community group event permit
+
+Get a wedding ceremony or wedding photo permit
+
+Get a trail permit
+
+Reserve a Parks & Recreation facility or field
+
+Rent a Parks & Recreation venue
+
+Apply for a media permit
+
+Get a permit to serve food outdoors
+
+Large-scale special events
+
+Sponsor a special event
+
+Get a Temporary Occupancy Permit for a special event
+
+Apply to provide food or drinks at a special event
+
+Get a special event permit
+
+Apply to hold a block party or street event
+
+Operate a farmers market
+
+Permits for mobile service providers
+
+Get a Non-Medical Mobile Service Provider Permit
+
+Get a permit for mobile medical services
+
+Get a permit to serve food outdoors
+
+Tobacco retailers
+
+Report illegal tobacco sales
+
+Get a tobacco retailer permit
+
+Search tobacco retailer permit eligibility by neighborhood
+
+Get help creating a tobacco-free policy
+
+Air management equipment permits
+
+Apply to install equipment that emits or controls air pollution
+
+Apply to operate equipment that emits or controls air pollution
+
+Get a Fireworks Display Permit
+
+Get a Tent Permit
+
+Get a special hauling permit
+
+Track a permit application
+
+Submit as a PA Home Improvement Contractor to get construction permits
+
+Register in eCLIPSE as a design professional or attorney of record
+
+Get construction approval and review
+
+Get approval for construction in the floodplain
+
+Request a preliminary review of construction projects
+
+Get a project scoping meeting for a multi-phased project
+
+Get a license
+
+Use eCLIPSE to apply for licenses
+
+Business licenses
+
+Activity
+
+Get a Commercial Activity License
+
+Get an Activity License Number
+
+Automotive business
+
+Get a Motor Vehicle Repair / Fuel Dispensing License
+
+Get a Tire Dealer License
+
+Get an Auto Wrecking / Waste Handling License
+
+Get a Public Garage or Lot License
+
+Get a Tow Company/Tow Truck License
+
+Get a Fleet Vehicle Mobile Fueling License
+
+Child care facilities
+
+Schedule a sanitation and safety inspection for a child care facility
+
+Schedule a sanitation and safety inspection for in-home child care
+
+Get a Child Care Facility License
+
+Dumpsters
+
+Get a Dumpster License (Private or Right-of-Way)
+
+Get a Construction Dumpster License
+
+Entertainment business
+
+Get a Special Assembly Occupancy License
+
+Register as an Event Promoter
+
+Get an Amusement License
+
+Get a Carnival License
+
+Food businesses
+
+Get a Food Preparation and Serving License
+
+Get a Food Establishment Retail, Non-Permanent Location License
+
+Get a Food Establishment Retail, Permanent Location License
+
+Get a Streetery License
+
+Get a Sidewalk Cafe License
+
+Get a Food Manufacturer License
+
+Get a Food Caterer License
+
+Change ownership of a stationary food business
+
+Change ownership of a mobile food business
+
+Apply for a plan review for a stationary food business
+
+Apply for a plan review for a mobile food business
+
+Operate a farmers market
+
+Apply and pay for a food safety certificate
+
+Look up a food safety inspection report
+
+Report a third-party restaurant reservation violation
+
+Games of chance
+
+Get a Bingo License
+
+Get a Small Games of Chance License
+
+Get a Monthly Small Games of Chance License
+
+Get a Special Permit License
+
+Rental and property
+
+Get a Rental License
+
+Get a Limited Lodging Operator License
+
+Get a Limited Lodging and Hotels Booking Agent License
+
+Get a Residential Property Wholesaler License
+
+Get a High-Rise License
+
+Get a Vacant Commercial Property License
+
+Get a Vacant Residential Property License
+
+Vending and street sales
+
+Get a Sidewalk Sales License
+
+Get a license to sell goods in special vending districts
+
+Get a Vendor Motor Vehicle License
+
+Get a Pushcart Vendor License
+
+Get a Vendor-on-Foot License
+
+Get a Newsstand License
+
+Get a Curb Market Vendor License
+
+Get an Honor Box License
+
+Other businesses
+
+Get a Hot Work License
+
+Get a Precious Metal Dealer License
+
+Get a Hazardous Materials License
+
+Get an Outdoor Advertising License
+
+Get a Pawn Shop License
+
+Get a Handbill Distribution License
+
+Get a Scales and Scanner License
+
+Trade licenses
+
+Get a Contractor License
+
+Register as a generator manufacturer representative
+
+Get an Excavation Contractor License
+
+Get a Demolition Contractor’s License
+
+Get a Sheet Metal Technician License
+
+Get a Sheet Metal Apprentice License
+
+Get a Master Plumber’s License
+
+Get a Journeyman Plumber License
+
+Get a Plumber Apprentice License
+
+Get an Electrical Contractor License
+
+Get an Electrical Inspector’s License
+
+Get an Electrical Inspection Agency License
+
+Get a Special Inspector License
+
+Get a Special Inspection Agency License
+
+Get a Fire Suppression Systems Contractor License
+
+Get a Fire Suppression Systems Worker License
+
+Get a Fire Suppression Systems Apprentice License
+
+Get a Fire Suppression Worker—Specialty License
+
+Get a Fire Suppression Worker—Kitchen Fire Extinguishing System License
+
+Get a Fire Alarm Inspector’s License
+
+Get a Curb Setter License
+
+Get an Expediter’s License
+
+Get an Engineer License
+
+Get a Home Inspector’s License
+
+Get a marriage license
+
+Get a gun license
+
+Get a license for your dog
+
+Get a certificate
+
+Body artists
+
+Apply for or renew certification for a body art establishment
+
+Apply for a body artist certification
+
+Bouncers and training providers
+
+Get bouncer certification
+
+Apply to provide bouncer training
+
+Get a Certificate of Occupancy
+
+Get a Temporary Certificate of Occupancy
+
+Get a Property Sales Certification
+
+Get a Certificate of Rental Suitability
+
+Dispute or appeal a decision
+
+Dispute an excess false alarm fine
+
+Dispute a code violation notice (CVN)
+
+Appeal a denied residential parking spot for people with disabilities
+
+Appeal an L&I permit or violation
+
+Appeal to the Board of Building Standards (BBS)
+
+Appeal to the Board of License and Inspection Review
+
+Appeal a zoning decision to the Zoning Board of Adjustment (ZBA)
+
+Appeal to the Board of Safety and Fire Prevention (BOSFP)
+
+Appeal to the Plumbing Advisory Board
+
+Pay a penalty, fine, or ticket
+
+Pay a parking ticket
+
+Pay a red light camera ticket
+
+Pay an excess false alarm fine
+
+Pay a traffic ticket
+
+Pay an L&I violation fee or fine
+
+Pay a code violation notice (CVN)
+
+Rent or sell property
+
+Rent your property (long-term)
+
+Rent your property (short-term)
+
+Get a Rental License
+
+Get a Residential Property Wholesaler License
+
+Get a Limited Lodging Operator License
+
+Get a Limited Lodging and Hotels Booking Agent License
+
+Get a Property Sales Certification
+
+Get a Certificate of Rental Suitability
+
+Search for property history and business license information
+
+Request an L&I inspection
+
+Get a copy of a license, permit, or violation
+
+Make an appointment with the Permit and License Center
+
+Report an unlicensed contractor or unpermitted work
+
+Find a licensed contractor and contractor information
+
+Get a Lawful Occupancy Sign
+
+Find a licensed contractor and contractor information
+
+Property owners should make sure that contractors have:
+
+Proper licenses and registrations.
+
+A good reputation.
+
+The required permits before starting work.
+
+Contractors are licensed by the Department of Licenses and Inspections (L&I) .
+
+Choosing and working with a contractor
+
+Licenses and registrations
+
+Property owners should make sure that contractors have required licenses or registrations before hiring them.
+
+Plumbers, electricians, fire suppression contractors, and complete demolition contractors must have a Philadelphia trade license .
+
+Unless they work only on existing one-or-two-family residences, other contractors who do construction, demolition, and repair work need a contractor license .
+
+Contractors who only work on existing one-or-two-family dwellings and are not plumbers, electricians, fire suppression workers, or complete demolition contractors must register as Home Improvement Contractors with the PA Attorney General’s Office .
+
+Reputation
+
+Property owners should ask contractors for references and do additional research. The recommendations from the Attorney General’s Office include:
+
+Checking contractors’ references.
+
+Getting more than one bid for the job.
+
+Checking for complaints filed with the Better Business Bureau.
+
+Permits
+
+Once you hire a contractor, make sure that they have the required permits from L&I and have posted those permits on your property before they begin work.
+
+Find a licensed contractor
+
+Contractor lookup tool
+
+You can find a licensed contractor using L&I’s online tool. The tool contains a listing of all actively licensed contractors in Philadelphia and any licensing violations they have.
+
+FIND A LICENSED CONTRACTOR
+
+Other resources
+
+Find a registered Pennsylvania Home Improvement Contractor by searching the PA Attorney General’s database or calling 1 (888) 520-6680.
+
+Look up which contractors have had their licenses revoked or suspended .
+
+Look up a contractor's permits
+
+Permit lookup tool
+
+After you hire a contractor, you can check that they’ve obtained the required permits by using L&I’s permit lookup tool.
+
+Find contractor permits
+
+Other resources
+
+Use the City’s Atlas tool to find information on the permits and violations associated with an address.
+
+Related content
+
+Report an unlicensed contractor or unpermitted work
+
+Track a permit application
+
+Contractor requirements
+
+Questions?
+
+If you have any questions, submit an online request to 311 or call 311 . Call (215) 686-8686 if you are outside Philadelphia.
+
+Top
+
+Search for:
+
+Birth, marriage & life events
+
+Business & self-employment
+
+Cars, parking & transportation
+
+Crime, law & justice
+
+Culture & recreation
+
+Diversity, inclusion, accessibility & immigration
+
+Education & learning
+
+Ethics & transparency
+
+Mental & physical health
+
+Payments, assistance & taxes
+
+Permits, violations & licenses
+
+Property, lots & housing
+
+Safety & emergency preparedness
+
+Streets, sidewalks & alleys
+
+Trash, recycling & city upkeep
+
+Trees, parks & the environment
+
+Water, gas & utilities
+
+Working & jobs
+
+Zoning, planning & development
+
+Service directory
+
+This content was last updated by Plumbing Advisory Board , Board of License and Inspection Review , Board of Building Standards , and Department of Licenses and Inspections .
+
+We’re always working to improve phila.gov.
+How can we make this page better?
+
+Close
+
+Elected officials
+
+Mayor
+
+City Council
+
+Courts
+
+District Attorney
+
+City Controller
+
+Sheriff
+
+City Commissioners
+
+Register of Wills
+
+Open government
+
+Philadelphia Code & Charter
+
+City records
+
+City agency regulations
+
+Executive orders
+
+Honesty in government
+
+Voting & elections
+
+Open data
+
+City organization chart
+
+Explore Philadelphia
+
+SEPTA
+
+Visit Philadelphia
+
+Facebook
+
+Twitter
+
+Instagram
+
+GovTV
+
+Youtube
+
+Flickr
+
+GitHub
+
+LinkedIn
+
+Terms of use
+
+Right to know
+
+Privacy Policy
+
+Accessibility
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

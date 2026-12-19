@@ -1,0 +1,13 @@
+{
+ "id": "audit-roofing-fl-verify-license",
+ "status": "ok",
+ "latency_s": 1556.8,
+ "chars": 1399,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 14896,
+ "ts": "2026-12-19T20:31:59Z"
+}

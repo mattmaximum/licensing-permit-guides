@@ -1,0 +1,469 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: plumbing-nc-board-renewal
+SOURCE URL: https://nclicensing.org/license-renewal/
+
+=== SOURCE TEXT (cleaned) ===
+🐴 License Renewal - North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors
+
+Skip To Content
+
+Skip to Content
+
+State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors
+
+Search for:
+
+HOME
+
+CONSUMERS
+
+Complaint Info.
+
+Consumer Awareness
+
+Public Relations
+
+LICENSING
+
+Applicant Information
+
+License Renewal
+
+Forms
+
+Education
+
+Online Services
+
+Online Application
+
+Interpretations
+
+NEWS
+
+News Guide
+
+Trade Talk
+
+Attorney’s Report
+
+Consent Agrmts.
+
+Letter of Caution
+
+Resolution Agrmnts.
+
+Newsletter Archives
+
+GENERAL
+
+Board Laws & Rules
+
+Members & Staff
+
+Field Reps & Regions
+
+Contact Us
+
+Other Links
+
+FAQ
+
+LICENSE SEARCH
+
+HOME
+
+CONSUMERS
+
+Complaint Info.
+
+Consumer Awareness
+
+Public Relations
+
+LICENSING
+
+Applicant Information
+
+License Renewal
+
+Forms
+
+Education
+
+Online Services
+
+Online Application
+
+Interpretations
+
+NEWS
+
+News Guide
+
+Trade Talk
+
+Attorney’s Report
+
+Consent Agrmts.
+
+Letter of Caution
+
+Resolution Agrmnts.
+
+Newsletter Archives
+
+GENERAL
+
+Board Laws & Rules
+
+Members & Staff
+
+Field Reps & Regions
+
+Contact Us
+
+Other Links
+
+FAQ
+
+LICENSE SEARCH
+
+License Renewal
+
+Renewals
+
+Online Renewal allows you to renew your license with a major credit card (convenience fee applies). Please do not use a debit card.
+
+If you do not wish to pay the electronic processing convenience fee, please click the link on the next line for a printable form to use with check or money order payment.
+
+Printable Renewal Forms may be downloaded and printed, and must be mailed to the Board office with a check or money order.
+
+Annual Renewal
+
+Online Renewal Available for 2024, 2025, 2026, & 2027:
+
+Licenses that expired in 2023 may be renewed before December 31, 2026. If not renewed, the license will be retired and the licensee must pass the exams to reinstate the license. Licenses that expired in 2023, 2024, or 2025, or are expiring in 2026 may be renewed online. Renewal invoices were mailed on September 30, 2026, which contained your username and password. If the Board had a valid e-mail address on file, licensees also received the renewal invoice via e-mail. You are encouraged to renew online using a credit card to avoid the cost and uncertainty of mailing. A convenience fee will apply to credit card renewals. Please do not use a debit card for online renewal, as those may also incur fees.
+
+2022 and Previous Year(s) Renewals:
+
+Licenses that expired in 2022 or earlier cannot be renewed, and the licensee must take and pass the licensing exams in order to reinstate the license.
+
+RENEWAL FORMS ARE ON THE " FORMS " PAGE OF OUR WEBSITE FOR DOWNLOADING & PRINTING.
+
+Please make checks or money orders payable to "State Board of Examiners" and mail to the address on the invoice. Please note that we do not accept "counter checks" or "starter checks" that do not bear the pre-printed account holder information and check number, nor do we accept purchase orders, online or telephone payments. Please do not send cash or credit card information through the mail. We cannot take credit card payment information via telephone or e-mail.
+
+Renewals are currently being processed within 2-3 business days of receipt, and the new expiration date is displayed on this website immediately upon processing. Please allow 3-5 days after processing for your printed license to arrive in the mail.
+
+You may check a license for the current expiration date by entering the license number . If the message "License Not Found" is displayed, the license has not been renewed for 2026 or may not be valid due to another issue.
+
+General Statutes 87-22 provides in part "...All licenses expire on the last day of December in each year following their issuance or renewal." Contrary to popular belief, there is NO GRACE PERIOD following the expiration of a license, and all activities that require a license (bidding, contracting, supervising, installing, etc.) must cease until the license is renewed.
+
+License Expiration and Renewal
+General Status 87-22 provides in part "...In the event of failure on the part of any person, firm or corporation to renew the license certificate annually and pay the required fee during the month of January in each year, the Board shall increase the license by twenty-five dollars ($25.00) to cover any additional expense associated with late renewal."
+
+Reinstatement of Expired License
+Within three years of expiration
+
+21 NCAC 50.0409 REINSTATEMENT OF EXPIRED LICENSE - A license which expires may be reinstated within three years of the date of expiration upon written request and upon payment of the current license fee, the license fee for the unpaid prior years together with the processing fee imposed by G.S. 87-22.
+
+If the correct renewal form(s) and fee(s) are not received in the office by January 31, the Board may require payment of all unpaid annual fees before reissuing a license. Please call the office at 919-875-3612 for the correct amount and forms.
+
+I f a license is not renewed within three years after expiration, the Board requires reexamination.
+
+General Statutes 87-22 provides in part "...the Board requires reexamination upon failure of a licensee to renew license within three years after expiration."
+
+CONTACT US
+
+919-875-3612
+
+Get directions to our Raleigh office
+
+
+Email Us
+
+If you are interested in obtaining a license, please visit the Applicant Information
+
+page and review the information available there before submitting questions about the available licenses, experience requirements, application forms, exam materials, or anything else pertaining to the application and examination process.
+
+ATTENTION: If you have questions about the required experience, applications, examinations, or obtaining a license please visit the Licensing > For Applicants page of this site first. We have made every attempt to include all the necessary information there for your review.
+
+Using this form will send your information and questions or comments to the State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors. If you are trying to contact any other state agency, please do an internet search for their website and confirm that you have landed on the correct page for their agency.
+
+Phone
+This field is for validation purposes and should be left unchanged.
+
+Name *
+
+First
+
+Last
+
+Email *
+
+Phone *
+
+Questions or Comments *
+
+Image Captcha
+Please prove you are human by selecting the flag . Please prove you are human by selecting the flag.
+1
+2
+3
+
+Submit
+
+Accessibility Statement: The State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors (the Board) is committed to providing a website that is accessible to the widest possible audience, regardless of technology or ability. We are actively working to increase the accessibility and usability of our website and in doing so adhere to many of the available standards and guidelines. We have worked to make our website as fully conformant as possible. Despite our best efforts, some limitations may exist, including but not limited to third-party content such as widgets that may not be fully accessible as well as older content which many not be optimized for screen readers. Please contact us if you encounter any barriers. We welcome feedback to help improve our accessibility.
+
+Disclaimer: The State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors (the Board) has made every effort to insure the accuracy of the information provided on its web site. However, due to the possibility of data entry errors, omissions, unauthorized modification of the data, transmission errors, HTML browser incompatibilities, changes made since the last update to the web site or other aspects of electronic communication that are beyond the Board's control, the Board does not guarantee the accuracy of the information provided on its web site and is not liable for reliance on this information. Please contact the Board at 919-875-3612 if you have any questions concerning the information on this site, or if you need additional information.
+
+Copyright © 2022-2026 NC State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors
+
+English
+
+English
+
+Deutsch
+
+Español
+
+Français
+
+Italiano
+
+Polski
+
+Svenska
+
+Suomi
+
+Português
+
+Română
+
+Slovenščina
+
+Slovenčina
+
+Nederlands
+
+Dansk
+
+Ελληνικά
+
+Čeština
+
+Magyar
+
+Lietuvių
+
+Latviešu
+
+Eesti
+
+Hrvatski
+
+Gaeilge
+
+Български
+
+Norsk
+
+Türkçe
+
+Bahasa Indonesia
+
+Português (Brasil)
+
+日本語
+
+한국어
+
+简体中文
+
+العربية
+
+Русский
+
+हिन्दी
+
+Українська
+
+Srpski
+
+English (UK)
+
+فارسی
+
+עברית
+
+Македонски
+
+ไทย
+
+Tiếng Việt
+
+Accessibility Adjustments
+
+Powered by
+OneTap
+
+Statement
+
+Hide Toolbar
+
+Back
+
+Accessibility Commitment for North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors
+
+SEO Notice : Your site is set to No Index and will not appear in search engines. You can change the Search engine visibility from here .
+
+Dismiss this notice.
+
+At North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors , we are committed to making our digital presence as accessible and inclusive as reasonably possible for all users, including individuals with disabilities. Our goal is to improve the usability of https://nclicensing.org and to support a more accessible experience for everyone, regardless of their abilities or the technologies they use.
+Our Approach to Accessibility
+
+We aim to align with the Web Content Accessibility Guidelines (WCAG), which define internationally recognized standards for digital accessibility. While full compliance cannot always be guaranteed, we strive to implement improvements where feasible and regularly review accessibility-related aspects of our website. Accessibility is an ongoing process, and we are committed to improving the experience over time as technologies, standards, and user needs evolve.
+Accessibility Features
+
+To support accessibility, https://nclicensing.org may utilize tools such as the OneTap accessibility toolbar. This interface provides users with a range of helpful features, including:
+
+Adjustable text size and contrast settings
+
+Highlighting of links and text for better visibility
+
+Full keyboard navigation of the toolbar interface
+
+Quick launch via keyboard shortcut: Alt + . (Windows) or ⌘ + . (Mac)
+
+Please note the following:
+
+The availability and effectiveness of these features depend on the website's configuration and ongoing maintenance.
+
+While we strive to ensure accessibility, we cannot guarantee that every part of https://nclicensing.org will be fully accessible at all times. Some content may be provided by third parties or affected by technical constraints beyond our immediate control.
+
+Feedback and Contact
+
+We welcome your feedback. If you experience any accessibility barriers or have suggestions for improvement, please contact us: Email: information@nclicensing.org We are committed to reviewing all inquiries and aim to respond within 3–5 business days. If you require assistance accessing any part of this website, we are happy to provide support through alternative channels upon request. Last updated: February 27, 2026
+
+How long do you want to hide the toolbar?
+
+Hide Toolbar Duration
+
+Only for this session
+
+24 hours
+
+A Week
+
+Not Now
+Hide Toolbar
+
+Select your accessibility profile
+
+Vision Impaired Mode
+
+Enhances website's visuals
+
+Vision Impaired Mode
+
+Seizure Safe Profile
+
+Clear flashes & reduces color
+
+Seizure Safe Profile
+
+ADHD Friendly Mode
+
+Focused browsing, distraction-free
+
+ADHD Friendly Mode
+
+Blindness Mode
+
+Reduces distractions, improves focus
+
+Blindness Mode
+
+Epilepsy Safe Mode
+
+Dims colors and stops blinking
+
+Epilepsy Safe Mode
+
+Content Modules
+
+Font Size
+
++
+
+Default
+
+-
+
+Readable Font
+
+Line Height
+
++
+
+Default
+
+-
+
+Big Cursor
+
+Letter Spacing
+
+Align Text
+
+Font Weight
+
+Color Modules
+
+Light Contrast
+
+High Contrast
+
+Monochrome
+
+Orientation Modules
+
+Reading Line
+
+Reading Mask
+
+Hide Images
+
+Highlight Content
+
+Stop Animations
+
+Highlight Links
+
+Skip To Content
+
+Choose...
+
+Navigation
+Footer
+
+Reset Settings
+
+Notifications
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

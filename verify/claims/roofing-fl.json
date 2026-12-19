@@ -1,7 +1,16 @@
 {
  "site": "roofing-fl",
- "generated_at": "2026-12-19T19:21:13Z",
+ "generated_at": "2026-12-19T20:42:34Z",
  "claims_total": 40,
+ "claims_supported": 8,
+ "claims_supported_pct": 20.0,
+ "verdict_counts": {
+  "SUPPORTED": 8,
+  "PARTIAL": 7,
+  "UNSUPPORTED": 3,
+  "MISSING-CONDITION": 2,
+  "NO-VERDICT": 20
+ },
  "claims": [
   {
    "claim_id": "roofing-fl-index-01",
@@ -9,7 +18,11 @@
    "text": "Roofing contractors who work for hire in Florida are generally licensed under chapter 489 of the Florida Statutes, administered by DBPR through the Construction Industry Licensing Board. Source",
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489"
-   ]
+   ],
+   "verdict": "UNSUPPORTED",
+   "quote": "Title XXXII REGULATION OF PROFESSIONS AND OCCUPATIONS (Ch. 454-493)",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-index-02",
@@ -17,7 +30,11 @@
    "text": "DBPR's Construction Industry portal describes the licensing system and says licensees can be verified by name or license number. Source",
    "hrefs": [
     "https://www2.myfloridalicense.com/construction-industry/"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-index-03",
@@ -25,7 +42,11 @@
    "text": "Roofing permits are issued by local building departments; some non-structural roof repair/replacement may be exempt in some counties (conditional \u2014 confirm locally). Source",
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Possible exemptions include siding, soffit, exterior window replacement, exterior door replacement, and roof repair/replacement (non-structural).",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-index-04",
@@ -33,7 +54,11 @@
    "text": "The Florida Building Code sets the statewide construction baseline including roofing. Source",
    "hrefs": [
     "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-permits-01",
@@ -41,15 +66,19 @@
    "text": "Local building departments (city or county) handle roofing permits. The state licensing agency does not. While the examples in this guide are county-level, your specific county's rules govern your project. For more information on permit exemptions and local processes, see the Hillsborough County permits page .",
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-permits-02",
    "page": "permits.html",
-   "text": "Hillsborough County publishes a list of work that may be exempt from permits. According to the county page, possible exemptions include roof repair or replacement that is non-structural . The county notes restrictions apply, so see the full bill text. Exemptions also include siding, soffit, and exterior window or door replacement. If a project does not meet these exemptions, a permit will be required. Cosmetic work is typically exempt. This includes painting, floor coverings, shelving, cabinetry, wallpapering, and certain privacy fencing. The county directs questions to Development Services. You can review the full list at Hillsborough County: Work Exempt from Permits .",
+   "text": "You can review the full list at Hillsborough County: Work Exempt from Permits .",
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-permits-03",
@@ -57,7 +86,9 @@
    "text": "The Florida Building Code sets the statewide baseline for construction, including roofing. The code publishes a Roof Assemblies fact sheet to help clarify these standards. Local jurisdictions enforce the code as adopted locally. While the baseline is statewide, local enforcement and specific requirements may differ.",
    "hrefs": [
     "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-process-01",
@@ -65,7 +96,11 @@
    "text": "The Construction Industry Licensing Board system is established by chapter 489 and administered by the Department of Business and Professional Regulation (DBPR).",
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489"
-   ]
+   ],
+   "verdict": "UNSUPPORTED",
+   "quote": "Title XXXII REGULATION OF PROFESSIONS AND OCCUPATIONS (Ch. 454-493)",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-02",
@@ -73,7 +108,11 @@
    "text": "Complete the initial licensure application ( CILB 5-I ) within 4 years of the exam score.",
    "hrefs": [
     "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "DBPR CILB 5-I Application for Certified Roofing Contractor as an Individual",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-03",
@@ -81,7 +120,11 @@
    "text": "Out-of-state licensees who have not passed Florida's exam use Certification by Endorsement. For the full checklist of requirements, see the DBPR checklist .",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "Out-of-state licensees seeking licensure in Florida and have not passed Florida's certification examination, refer to the Certification by Endorsement application.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-04",
@@ -89,7 +132,11 @@
    "text": "Verify the license. Check the contractor's status using the license verification guide and the official DBPR portal .",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "Verify a Licensee --> Verify a Licensee",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-05",
@@ -97,7 +144,11 @@
    "text": "Get the scope of work and estimate in writing. Consumer-protection guidance (example: Texas Attorney General ) recommends obtaining written details of the work and costs to avoid misunderstandings.",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Make sure the contract includes everything the salesperson or contractor promised and spells out the cost of special orders and materials.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-06",
@@ -105,7 +156,11 @@
    "text": "Roofing permits are issued by local building departments. Some non-structural roof repair or replacement may be exempt in some counties, but this is conditional; you must confirm local requirements with your specific building department. See the example of local exemption rules for reference.",
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "If it is determined the project does not meet the exemptions, a permit will be required. Possible exemptions include siding, soffit, exterior window replacement, exterior door replacement, and roof repair/replacement (non-structural).",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-process-07",
@@ -113,7 +168,11 @@
    "text": "Local building departments issue permits and handle inspections for permitted work. The Florida Building Code provides the statewide construction baseline, including roofing standards.",
    "hrefs": [
     "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-red-flags-01",
@@ -121,7 +180,9 @@
    "text": "Unverified license: Failing to verify that the contractor holds a valid license. The Florida Attorney General advises verifying licensing before hiring.",
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-02",
@@ -129,7 +190,9 @@
    "text": "No written contract: Refusing to provide details in writing. The Florida Attorney General recommends getting all project details in a written agreement.",
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-03",
@@ -137,7 +200,9 @@
    "text": "Pressure tactics: Using high-pressure sales techniques to rush your decision. The Florida Attorney General warns to be cautious of pressure tactics.",
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-04",
@@ -146,7 +211,9 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-05",
@@ -154,7 +221,9 @@
    "text": "General fraud indicators: Other signs of fraud specific to service contractors are detailed in the FDACS consumer resources on scams and fraud .",
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-06",
@@ -163,7 +232,9 @@
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489",
     "https://www2.myfloridalicense.com/construction-industry/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-red-flags-07",
@@ -171,7 +242,9 @@
    "text": "Additionally, if you suspect fraud or a scam, the FDACS provides resources on what to do if you encounter service-contractor fraud.",
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-01",
@@ -179,7 +252,9 @@
    "text": "Florida Statutes chapter 489 (Construction Industry Licensing Board)",
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-02",
@@ -187,7 +262,9 @@
    "text": "DBPR Construction Industry licensing portal",
    "hrefs": [
     "https://www2.myfloridalicense.com/construction-industry/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-03",
@@ -195,7 +272,9 @@
    "text": "DBPR license verification service",
    "hrefs": [
     "https://www2.myfloridalicense.com/online-services/verify-license/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-04",
@@ -203,7 +282,9 @@
    "text": "DBPR Certified Roofing Contractor (CILB 5-I) checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-05",
@@ -211,7 +292,9 @@
    "text": "CILB 5-I Certified Roofing Contractor application (PDF)",
    "hrefs": [
     "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-06",
@@ -219,7 +302,9 @@
    "text": "Hillsborough County: work exempt from permits",
    "hrefs": [
     "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-07",
@@ -227,7 +312,9 @@
    "text": "Florida Building Code: Roof Assemblies fact sheet (PDF)",
    "hrefs": [
     "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-08",
@@ -235,7 +322,9 @@
    "text": "Florida Attorney General: how to protect yourself (contractors)",
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-09",
@@ -243,7 +332,9 @@
    "text": "FDACS: service contractor scams and fraud",
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-sources-faq-10",
@@ -251,7 +342,9 @@
    "text": "Texas Attorney General: how to avoid home-improvement scams (consumer-practice example used on the process page)",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "roofing-fl-verify-license-01",
@@ -259,7 +352,11 @@
    "text": "In Florida, roofing contractors who perform work for hire generally must be licensed. The state licensing system for contractors is established by chapter 489 of the Florida Statutes and administered by the Department of Business and Professional Regulation (DBPR) through the Construction Industry Licensing Board. Verifying a contractor's license before hiring is a critical step to ensure you are working with a qualified professional who meets state regulatory standards.",
    "hrefs": [
     "https://www.flsenate.gov/Laws/Statutes/2024/489"
-   ]
+   ],
+   "verdict": "UNSUPPORTED",
+   "quote": "Title XXXII REGULATION OF PROFESSIONS AND OCCUPATIONS (Ch. 454-493)",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-02",
@@ -267,7 +364,11 @@
    "text": "Pass the state certification examination. View DBPR Checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Before submitting this application, make sure that you have passed the state certification examination.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-03",
@@ -275,7 +376,11 @@
    "text": "Have four years of experience, or a combination of college and experience. View DBPR Checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Applicants are required to have four years of experience or a combination of college and experience.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-04",
@@ -283,7 +388,11 @@
    "text": "Obtain the license within 4 years of receiving the exam score. View DBPR Checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Board rules provide that you must obtain your license within 4 years of receiving your exam score.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-05",
@@ -291,7 +400,11 @@
    "text": "Provide proof of financial stability (financial/credit requirements apply). View DBPR Checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "MISSING-CONDITION",
+   "quote": "Applicants will need to provide proof of financial stability and responsibility by submitting credit reports for themselves and the business entities (if applicable).",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-06",
@@ -299,7 +412,11 @@
    "text": "Out-of-state licensees who have not passed Florida's exam must use the Certification by Endorsement application. View DBPR Checklist",
    "hrefs": [
     "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
-   ]
+   ],
+   "verdict": "MISSING-CONDITION",
+   "quote": "Out-of-state licensees seeking licensure in Florida and have not passed",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-07",
@@ -307,7 +424,11 @@
    "text": "Complete the initial licensure application form (CILB 5-I). Download Application Form (PDF)",
    "hrefs": [
     "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "DBPR CILB 5-I Application for Certified Roofing Contractor as an Individual",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-08",
@@ -315,7 +436,11 @@
    "text": "DBPR's Construction Industry licensing portal describes the licensed-contractor system and states that licensees can be verified by name or license number. Source: DBPR Construction Industry Portal",
    "hrefs": [
     "https://www2.myfloridalicense.com/construction-industry/"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "roofing-fl-verify-license-09",
@@ -323,7 +448,11 @@
    "text": "Use the DBPR verification service to look up the license. Go to DBPR License Verification",
    "hrefs": [
     "https://www2.myfloridalicense.com/online-services/verify-license/"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "Users can verify licenses by name or license number.",
+   "quote_verbatim": true,
+   "note": ""
   }
  ]
 }

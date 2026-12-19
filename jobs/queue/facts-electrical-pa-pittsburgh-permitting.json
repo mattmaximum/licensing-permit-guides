@@ -1,0 +1,12 @@
+{
+ "id": "facts-electrical-pa-pittsburgh-permitting",
+ "type": "draft",
+ "model": "qwen38-27b",
+ "thinking": false,
+ "max_tokens": 6000,
+ "temperature": 0.3,
+ "prompt_file": "/home/hermes/overnight-licensing-site/jobs/prompts/facts-electrical-pa-pittsburgh-permitting.txt",
+ "out": "jobs/facts/facts-electrical-pa-pittsburgh-permitting.out",
+ "notes": "",
+ "queued_ts": 1797712916
+}

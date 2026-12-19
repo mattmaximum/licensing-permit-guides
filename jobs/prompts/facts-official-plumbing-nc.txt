@@ -1,0 +1,232 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: official-plumbing-nc
+SOURCE URL: https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8
+
+=== SOURCE TEXT (cleaned) ===
+| North Carolina Boards And Commissions
+
+Skip to main content
+
+An official website of the State of North Carolina
+An official website of NC
+
+How you know
+
+State Government websites value user privacy. To learn
+more, view our full
+privacy policy .
+
+Secure websites use HTTPS certificates. A lock icon or
+https:// means you’ve safely connected to the official
+website.
+
+Main menu
+
+Home
+
+Board & Commission Profiles
+
+Apply
+
+Current Openings
+
+Member Resources
+
+Contact Us
+
+Search
+
+Home
+
+North Carolina State Board of Examiners for Plumbing, Heating and Fire Sprinkler Contractors
+Commission Details
+
+Board Website
+
+Board Website
+
+Long Name
+
+North Carolina State Board of Examiners for Plumbing, Heating and Fire Sprinkler Contractors
+
+Department
+
+Independent
+
+Governor Appointments
+
+7
+
+Total Board Positions
+
+7
+
+Cite Name
+
+N.C. Gen. Stat.
+
+Cite Number
+
+§ 87-16
+
+Ethics
+
+1
+
+Term Length
+
+7 Years, 1 full term limit
+
+Purpose
+
+The board protects public health, safety and welfare by prescribing the standard of competence, experience and efficiency by examining applicants for plumbing, heating and fire spinkler contractors licenses. It also enforces laws and holds hearings for the benefit of licensees and the general public. The board has seven members, each serving a seven year term. All members are appointed by the governor.
+
+Current Members
+
+Member Name
+
+Term Start Date
+
+Term End Date
+
+Term Type
+
+Position
+
+Requirements
+
+Patricia K. Selby
+
+April 26, 2020
+
+April 25, 2027
+
+Limited
+
+Member
+
+Public Member
+
+Don Hunter Edwards
+
+April 26, 2021
+
+April 25, 2028
+
+Limited
+
+Member
+
+Air Conditioning Contractor
+
+Tommy Dean Rowland
+
+April 26, 2022
+
+April 25, 2029
+
+Limited
+
+Member
+
+Municipal Plumbing Or Mechanical Inspector
+
+Roberto A. Nuñez
+
+April 26, 2023
+
+April 25, 2030
+
+Limited
+
+Member
+
+UNC System School Of Engineering
+
+Jeffrey Clark Farlow
+
+April 26, 2024
+
+April 25, 2031
+
+Limited
+
+Member
+
+Plumbing Contractor
+
+Ronald Joel Long
+
+April 26, 2025
+
+April 25, 2032
+
+Limited
+
+Member
+
+Heating Contractor
+
+Bernard Leroy Parsons II
+
+April 26, 2026
+
+April 25, 2033
+
+Limited
+
+Chair
+
+Fire Sprinkler Contractor
+
+← Back to Boards and Commissions
+
+Follow Us
+
+Resources
+
+Governor's Office
+State Agencies
+North Carolina General Assembly
+Ethics Commission
+Secretary of State
+
+Mailing Address
+
+Boards and Commissions
+Office of the Governor
+20301 Mail Service Center
+Raleigh, North Carolina 27699-0301
+
+Network Menu
+
+nc.gov
+
+Website Feedback
+
+Accessibility
+
+Disclaimer & Terms of Use
+
+Privacy Policy
+
+Open Budget
+
+Hosted on
+Digital Commons
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

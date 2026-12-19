@@ -1,0 +1,12 @@
+{
+ "id": "facts-plumbing-nc-board-applicant-info",
+ "type": "draft",
+ "model": "qwen38-27b",
+ "thinking": false,
+ "max_tokens": 6000,
+ "temperature": 0.3,
+ "prompt_file": "/home/hermes/overnight-licensing-site/jobs/prompts/facts-plumbing-nc-board-applicant-info.txt",
+ "out": "jobs/facts/facts-plumbing-nc-board-applicant-info.out",
+ "notes": "",
+ "queued_ts": 1797712918
+}

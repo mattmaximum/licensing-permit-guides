@@ -1,0 +1,13 @@
+{
+ "id": "audit-roofing-fl-process",
+ "status": "ok",
+ "latency_s": 1574.0,
+ "chars": 1194,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 15171,
+ "ts": "2026-12-19T20:32:16Z"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "facts-contractor-tx-houstaun-new-business-guide",
+ "type": "draft",
+ "model": "qwen38-27b",
+ "thinking": false,
+ "max_tokens": 6000,
+ "temperature": 0.3,
+ "prompt_file": "/home/hermes/overnight-licensing-site/jobs/prompts/facts-contractor-tx-houstaun-new-business-guide.txt",
+ "out": "jobs/facts/facts-contractor-tx-houstaun-new-business-guide.out",
+ "notes": "",
+ "queued_ts": 1797712917
+}

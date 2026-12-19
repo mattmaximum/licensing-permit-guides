@@ -1,0 +1,674 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: contractor-tx
+TOPICS TO EXTRACT: general contractor licensing/registration in Texas cities (there is NO state general-contractor license), building permits, and how to select/verify a contractor
+SOURCE FILE: contractor-tx-fortworth-registration
+SOURCE URL: https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Contractor Registration – Welcome to the City of Fort Worth
+
+Skip to main content
+
+opens in new tab or window
+
+Quick Links:
+
+Quick Links
+
+Facebook
+Twitter
+LinkedIn
+Nextdoor
+YouTube
+Contact
+MYFW App
+My Area Data
+Google Translate
+
+English is your current preferred language. Español Select this as your preferred language Tiếng Việt Select this as your preferred language
+
+Open Search
+
+Menu
+
+Residents
+
+My Neighborhood
+
+My council district
+Events & activities
+Construction projects
+Parks & attractions
+Recreation programs
+Find Age-Friendly & Dementia-Friendly Businesses
+Locate the Library nearby
+Get Involved
+
+My Services
+
+City Directory
+MyFW APP - Apple download
+MyFW APP - Google download
+My Garbage and Recycling
+My Water Service
+Emergency alert system
+Neighborhood Social Services
+Building and development services
+Roads and transportation
+Services A-Z Index
+
+My Payments
+
+Pay water bill
+Pay warrant & parking citations
+
+Transparency Information
+
+Financial Transparency
+Debt Obligation Transparency
+Public Pension Transparency
+Contracts & Procurement Transparency
+Economic Development Transparency
+Open Government & Compliance Transparency
+
+My Data
+
+Find online data
+One Address
+Zoning & Annexation Map
+My Maps & Apps
+View crime mapping
+Code Violation Map
+Health Inspection Map
+Permit Locations Map
+Records Request
+
+Business
+
+Departments
+
+City Directory
+Aviation
+
+Perot Field Fort Worth Alliance Airport
+Meacham Airport
+Spinks Airport
+
+City Attorney's Office
+City Manager's Office
+
+City Manager's Office Leadership
+Department Divisions
+
+City Secretary's Office
+
+How to Appear or Speak Before City Council
+City Elections
+Boards, Committees & Commissions
+City Secretary Records
+
+Code Compliance
+
+Fort Worth Animal Care & Control
+Code Enforcement
+
+Communications & Public Engagement
+
+Media Relations
+Community Engagement
+Fort Worth Television (FWTV)
+Customer Care
+City Social Links
+Fact Sheet
+Public Records
+engageFW Community Academy
+
+Development Services
+
+Inspections
+Permits
+Platting Information
+Zoning
+Historic Preservation
+Urban Design Districts and Overlays
+
+Economic Development
+
+Devoyd Jennings Business Assistance Center (BAC)
+Revitalization
+Small Business Development Program
+Veterans Business Support & Resources
+Economic Development Transparency
+
+Civil Rights Office
+
+Americans with Disabilities Act (ADA), Title VI & Accommodations
+Housing, Employment and Public Accommodation
+Human Relations Commission
+Mayor's Committee on Persons with Disabilities
+
+Emergency Management & Communications
+Environmental Services
+
+Consumer Health
+Environmental Quality
+Garbage & Recycling
+
+Financial Management Services
+
+Purchasing
+Bids & Requests
+Unclaimed Property
+
+The FWLab
+
+Budget
+2026 Bond Program
+Public Improvement Districts (PIDs)
+Dashboards
+City Council Priorities
+Open Data
+Property Tax
+
+Fire
+
+Operations Division
+Member Services Map
+
+Human Resources
+
+Careers
+Employee Information
+Retiree Information
+
+Internal Audit
+
+Audit Reports
+
+Information Technology Solutions (ITS)
+
+Geographic Information Systems (GIS)
+Wireless Communications
+P25 Radio Systems
+
+Fort Worth Public Library
+
+Library Locations
+Get a Fort Worth Library Card
+Upcoming Programs
+Library Catalog
+Library Policies
+Library Strategic Plan
+Fort Worth Public Library's 125th Anniversary
+Support Your Library
+Library Accessibility Resources
+
+Municipal Court
+
+Municipal Services
+Traffic & General Citations
+Warrants
+Rules of the Court
+
+Neighborhood Services
+
+Neighborhood Empowerment Zones (NEZ)
+Community Action Partners
+Texas Opioid Settlement Funds
+Stop Six Façade Improvement Program
+Short Term Rentals
+
+Office of the Medical Director
+Park & Recreation
+
+Services & Activities
+Community Centers
+Attractions
+Parks & Trails
+
+Police
+
+Recruiting
+
+Property Management
+
+Facilities Management
+Fleet Services Division
+General Services
+Real Estate Division
+
+Public Events Department
+
+Office of Outdoor Events
+Fort Worth Convention Center
+Ariat Arena
+Will Rogers Memorial Center
+
+Office of the Police Oversight Monitor
+
+Complaints & Review Process
+Community Engagement
+Community-Police Mediation
+
+Transportation & Public Works
+
+Parking in Fort Worth
+Street Permits
+Contractor Information
+Stormwater Management
+Railroad Safety Program
+Pavement Management Fee
+
+Water
+
+MyH2O Program
+Wastewater
+Water conservation
+Drinking quality report
+Water and wastewater rates
+Water alerts & outages
+Online Request a Speaker
+
+Government
+
+Elected Officials
+
+Mattie Parker
+Carlos Flores
+Michael D. Crain
+Charles Lauersdorf
+Deborah Peoples
+Dr. Mia Hall
+Macy Hill
+Chris Nettles
+Elizabeth M. Beck
+Chris Jamieson
+Jeanette Martinez
+Contact your councilmember
+
+Council District
+
+Mayor’s Office
+District 2
+District 3
+District 4
+District 5
+District 6
+District 7
+District 8
+District 9
+District 10
+District 11
+
+Mayor's Office
+
+Contact the Mayor
+How to request recognition
+
+City Management
+
+City Manager
+City Attorney
+City Secretary
+Assistant City Managers
+The FWLab
+City Auditor
+
+City Council Meeting
+
+How to appear/speak before City Council
+Watch council meetings live
+City Council Meetings & Agendas
+City Council Meetings & Agendas (Prior to 6/17/2026)
+Watch recorded city meetings
+
+Boards, Committees & Commissions
+Top Topics
+
+FY2026 Budget
+Fire/EMS
+Short Term Rentals (STR)
+Hotel Occupancy Tax System
+Data Centers
+
+Additional Resources
+
+Ethics Compliance
+Legislative Priorities
+Capital Improvement Projects (CIP)
+1300 Gendy Redevelopment
+Game Room/Amusement Redemption Machine
+
+District Map with Councilmembers
+2026 Charter Election
+
+Calendar & Services
+
+Report an issue
+
+Potholes
+Streetlight or traffic light
+Code violations
+File a police report
+Animal issues
+Graffiti
+Report online using the MyFW app
+
+Payments
+News
+
+Latest City News
+Sign up for City News emails
+Sign up for newsletters
+
+Calendars
+
+City Council
+Boards & Commissions
+Events
+Public meetings
+Classes & workshops
+
+Watch city meetings on FWTV
+
+A-Z Index
+
+Alarm Permits
+Aviation
+Backflow
+Annexation
+Animal Licensing & Fees
+Animal Noise Complaint
+Auditing
+Bids and Request for Qualification RFQ
+Billing Assistance
+Bulk Trash
+Ballot
+Bond proposition
+Building & Energy Code
+Business
+Business Assistance Center BAC
+Cares Act
+Certificate of Occupancy
+Charter
+City Council
+City Management Contacts
+Camps
+Code Compliance Contacts
+Community Action Partners CAP
+Consumer Health
+Contractor Registration
+Covid-19
+COVID-19 Testing
+Deferred Disposition (Probation)
+Development Services Contacts
+Diversity
+Employment
+Environment
+Employment Statistics
+Financial Management
+OneAddress
+Government
+Human Resources Contact
+City Council Contacts
+Human Resources
+Initiatives with the City of Fort Worth
+Job Listings
+Keeping Fort Worth Beautiful
+Lean Lenders
+My Neighborhood
+Northwest Library
+Old Hemphill Road Drop-off Station
+Open Records
+Municipal Court Contacts
+Inspections
+Permits with the City of Fort Worth
+Air Quality
+Recycling with the City of Fort Worth
+Rental Assistance
+Retirement Benefits
+Roundabouts
+Salary Schedule
+Seniors
+Solid Waste Services
+Departmental Listings
+Fire Safety
+Fire prevention
+Historic designation requirements
+Irrigation requirements for properties
+Trash Collection
+Utilities Administration Section
+Venues
+Volunteer
+Voter Registration
+Waste Collection
+Water Contact
+Water Rates
+RFP Veterinary X-ray Machine and Maintenance
+YardSmart Seminars
+Zoning Process
+Preserve the Fort
+Puppies
+Fort Worth TV
+Garbage
+Job Descriptions
+Questions
+Transportation & Public Works
+Landmark plaques
+Police & Public Safety
+Preservation & Development
+Property management for the city
+Public Events
+Public records to order or view
+Reporting and Contacting
+Public Health West Nile Map
+Boards
+
+Full month view of Calendar & Meetings
+
+Monthly Events
+
+Flooding Information
+
+2022 Flood Gallery
+
+Fort Worth Age-Friendly & Dementia-Friendly
+
+Age-Friendly & Dementia-Friendly Business Directory
+Apply to become an Age-Friendly & Dementia-Friendly Business
+
+Impact Fees
+
+Transportation Impact Fees
+Water and Wastewater Impact Fees
+
+Short-Term Rentals (STR)
+
+Initiatives
+
+Locations
+
+Job Board
+
+My Area & Data Maps
+
+Capital Projects
+
+Fire Station 43
+Public Safety and Municipal Court Building Renovations
+Trinity River Vision Water & Wastewater Line Relocations
+Ridglea Area Infrastructure Improvements
+Meacham Airport Midfield Redevelopment
+Spinks Airport East Side Taxiway Improvements
+Sendera Springs Library
+Keller Hicks Road Improvements
+Village Creek Water Reclamation Facility-Chemical Storage Improvements
+North Holly Sedimentation Basin Improvements
+Village Creek Water Reclamation Facility Thickener Process Improvement
+Cooks Lane/Morrison Drive Sewer Main Improvements
+Eastside & Southside Infrastructure Improvements
+Wedgwood Area Infrastructure Improvements
+Riverside Alliance & Diamond Hill-Jarvis Infrastructure Improvements
+Desert Ridge & Kilpatrick Avenue Infrastructure Improvements
+Marion Avenue Infrastructure Improvements
+Noble Avenue & Seaman Street Infrastructure Improvements
+Thomas Road Sewer Main Improvements
+Uptown & Downtown Sewer Improvements
+Everman Parkway Water Transmission Main
+Mount Vernon, Crestview, Sanderson & Newark Infrastructure Improvement
+Iron Horse Golf Course Sewer Improvements
+Sycamore Creek Phase 4A & 4B Wastewater Improvements
+Davis, Harvey, Powell, Jessamine & Evans Water and Sewer Improvements
+Stop 6 and Historic Rosedale Water and Sewer Improvements
+Diamond Hill Jarvis Area - Nichols to Schwartz - Water and Sewer
+Stop Six Hub MLK Community Center
+Bryant Irvin Road 30-inch Water Main/Pressure Plane Transfer Project
+Northside III 54-inch Water Transmission Main Construction
+Water and Sewer Improvements - I35W Service Road to Sycamore Creek
+Camp Bowie - Montgomery to Clifton - Cast Iron Water Main Replacement
+Isbell Road & Springer Avenue Area Sewer and Cast Iron Water Mains
+Miller Avenue to Trueland Drive Area Water & Sewer Improvements
+Camp Bowie - Hulen to Montgomery - Cast Iron Water Main Replacement
+South Drive Extension at Northwest Park
+North Side Area Sewer Main and Cast Iron Water Main Replacements
+Forest Park & Mistletoe Area Sewer & Cast Iron Water Main Replacements
+Magnolia Avenue & Fairmount Area Cast Iron Water and Sewer
+Central Meadowbrook Area Cast Iron Water & Sewer Main Replacement
+Ridglea Area Sewer Main and Cast Iron Water Main Replacements
+Grand Avenue Area -Jacksboro Hwy to North Main - Cast Iron Water Mains
+Arcadia Trail Area 36-inch Diameter Sewer Rehabilitation & Replacement
+East Bailey Boswell Extension Project
+Wedgwood and Candleridge Area Water Main and Sewer Main Replacement
+Riverside Park ICA w/ TRWD
+Twin Mills Park and Lasater Park Channel Clearing
+
+City News
+
+Gallery for Summer 2022
+National Juneteenth Museum
+Mollys 25th
+city hall selfie day 2025
+The Bricks of Camp Bowie Boulevard
+The House of Tomorrow: The history of Casa Mañana
+Mrs. Baird's Bakery at 1701 Summit Ave.
+March 28, 2000, tornado images (Courtesy of Fort Worth History Center)
+Images from the Fort Worth Flood of May 1949
+Drumstick, the iconic Fort Worth-based ice cream treat
+
+Report an Issue
+
+Venues
+
+Volunteer Opportunities
+
+About Fort Worth
+
+Fort Worth History
+Population
+Fort Worth's Vision & Mission
+Official City of Fort Worth Logo
+City Fact Sheet
+
+New development ordinance, regulations and standards revisions
+
+Submit a Recognition Request
+
+Community Recovery Center
+
+Cold Weather Update
+
+World Cup 2026
+
+Select the Escape key to close the menu. Focus will then be set to the first menu item.
+
+Search
+
+Home
+/
+
+Departments /
+
+Development Services
+
+/
+
+Permits
+
+/
+
+Contractor Registration
+
+Contractor Registration
+
+Any firm, business, individual or organization obtaining a permit related to the building, mechanical, plumbing or electrical provisions of the City of Fort Worth's Codes shall have on file in the Development Services Department a valid Contractor Registration signed by an official of the business with two exceptions:
+
+The property owners of single-family residences when performing the work on their homestead property, meaning you own and live in the property.
+
+Owners of commercial property installing banners on their own property pursuant to Section C02.1 of the Fort Worth Sign Code.
+
+Download an application (PDF, 151KB)
+
+Registration Types
+
+Building Contractor
+
+Building contractor registration applicants must provide the completed application and a copy of their valid driver's license.
+
+Mechanical Contractor
+
+Applicants for a Fort Worth Mechanical Contractor Registration shall hold a valid State of Texas air conditioning and refrigeration license with proper endorsements.
+
+Electrical Contractor
+
+Applicants for a Fort Worth Electrical Contractor Registration shall hold a valid State of Texas electrical contractor's license or State of Texas electrical sign contractor's license.
+
+Plumbing Contractor
+
+Applicants for a Fort Worth Plumbing Contractor Registration shall hold a valid State of Texas Master Plumber License or Texas Board of Irrigators License when required by the State of Texas or the City of Fort Worth Plumbing Code.
+
+Sign Contractor
+
+Applicants for a Fort Worth Sign Contractor Registration shall hold a valid State of Texas Master Electrical Sign Contractor's License in order to install illuminated signs. Non-illuminated signs may be installed by a registered sign contractor without a State license.
+
+Parkway/Utility Contractor
+
+Commercial & Utility Requirement
+
+To perform construction on the City of Fort Worth right-of-way, contractors must be license and bonded. The following fees and documents are required by the City of Fort Worth for Parkway registrations:
+
+Original $25,000 Parkway Contractors Bond with Power-of-attorney documentation.
+
+Contractor Registrations application
+
+License fee of $562.50
+
+Certificate of Liability Insurance
+
+The Certificate must name the City of Fort Worth as an additional insured.
+
+Utility Contractors must provide $10 million umbrella coverage
+
+Residential Requirements
+
+Original $10,000 Parkway Contractors Bond with Power-of-attorney documentation.
+
+Contractor Registration application
+
+License fee of $562.50
+
+Certificate of Liability Insur
+[...truncated]
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

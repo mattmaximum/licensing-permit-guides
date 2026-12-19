@@ -1,7 +1,16 @@
 {
  "site": "site",
- "generated_at": "2026-12-19T19:21:13Z",
+ "generated_at": "2026-12-19T20:42:34Z",
  "claims_total": 49,
+ "claims_supported": 1,
+ "claims_supported_pct": 2.0,
+ "verdict_counts": {
+  "SUPPORTED": 1,
+  "PARTIAL": 1,
+  "UNSUPPORTED": 1,
+  "MISSING-CONDITION": 0,
+  "NO-VERDICT": 46
+ },
  "claims": [
   {
    "claim_id": "site-checklist-01",
@@ -9,7 +18,9 @@
    "text": "Verify the plumber's license Look up the license/registration record before hiring. Source: TSBPE license search",
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-checklist-02",
@@ -17,7 +28,9 @@
    "text": "Get the scope of work and estimate in writing Written details protect you if the job goes wrong; be wary of large upfront payments. Source: Texas Attorney General home-improvement guidance",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-checklist-03",
@@ -26,7 +39,9 @@
    "hrefs": [
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-checklist-04",
@@ -35,7 +50,9 @@
    "hrefs": [
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-checklist-05",
@@ -43,7 +60,9 @@
    "text": "Watch for scam signs Cash-only demands, missing written contracts, and large deposits are warning signs. Source: TDI contractor scam signs",
    "hrefs": [
     "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-checklist-06",
@@ -51,7 +70,9 @@
    "text": "Know how to file a complaint Complaints about licensed plumbers go to TSBPE. Source: TSBPE file a complaint",
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-index-01",
@@ -59,7 +80,11 @@
    "text": "The Texas State Board of Plumbing Examiners (TSBPE) is the state agency that licenses plumbers in Texas.",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "SUPPORTED",
+   "quote": "The Texas State Board of Plumbing Examiners is the state agency responsible for licensing plumbers in Texas",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-index-02",
@@ -67,7 +92,11 @@
    "text": "The board runs a public license search where you can check a plumber's license status.",
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/"
-   ]
+   ],
+   "verdict": "PARTIAL",
+   "quote": "Search by Name for a Specified License Type Search by License Number",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-index-03",
@@ -75,7 +104,11 @@
    "text": "Plumbing permits are issued by local city or county permit offices, not the state board. For example, the City of Austin Development Services issues various plumbing trade permits.",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "UNSUPPORTED",
+   "quote": "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require formal review by plan review staff",
+   "quote_verbatim": false,
+   "note": "quote not found verbatim in saved source"
   },
   {
    "claim_id": "site-permits-01",
@@ -83,7 +116,9 @@
    "text": "Permits for plumbing work are issued by the local city or county permit office, not by the state licensing board. The Texas State Board of Plumbing Examiners (TSBPE) licenses people, but it does not issue work permits. For example, the City of Austin Development Services Department (DSD) lists various stand-alone plumbing trade permits on its types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-02",
@@ -91,7 +126,9 @@
    "text": "The City of Austin Development Services Department (DSD) lists the following stand-alone plumbing trade permits: Plumbing Repairs, Plumbing Change Out, Plumbing Auxiliary Water, Plumbing Irrigation, Plumbing Service Line, Plumbing New Construction in ETJ, Plumbing Repairs in ETJ, and Grease Interceptor Replacement. You can review these on the Austin DSD types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-03",
@@ -99,7 +136,9 @@
    "text": "Austin requires contractor registration before applying for these permits, as noted on the Austin DSD types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-04",
@@ -107,7 +146,9 @@
    "text": "An Interior Remodel building permit is required in Austin if changes affect structural components and/or plumbing fixtures are new or relocated. This rule is detailed on the Austin DSD types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-05",
@@ -115,7 +156,9 @@
    "text": "Austin offers a \"Do I Need A Permit?\" interactive tool to help determine whether a project needs a permit, available on the Austin DSD types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-06",
@@ -123,7 +166,9 @@
    "text": "For permit questions, you can contact Austin DSD at 512-978-4000 during business hours, as listed on the Austin DSD types of permits page .",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-07",
@@ -131,7 +176,9 @@
    "text": "Houston: The City of Houston Business Portal's Permits and Inspections page says licensed and registered contractors may apply for certain permits online, such as plumbing, electrical, and mechanical trade permits; the city also publishes a fee schedule for permit, license, and registration fees, and construction work requiring a permit is subject to inspection.",
    "hrefs": [
     "https://www.houstontx.gov/business/plan/permits-inspections"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-08",
@@ -139,7 +186,9 @@
    "text": "Dallas: The City of Dallas Permitting & Inspections page (Building Inspection) announces that effective June 1, 2026, all commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections, and plumbing and mechanical final inspections must be scheduled together.",
    "hrefs": [
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-permits-09",
@@ -147,7 +196,9 @@
    "text": "San Antonio: The City of San Antonio publishes an official Plumbing, Gas & Sewer Permit Application form (PDF) for its Development Services Department.",
    "hrefs": [
     "https://docsonline.sanantonio.gov/FileUploads/dsd/Plumbing_App09.pdf"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-01",
@@ -155,7 +206,9 @@
    "text": "Get the scope of work and any quotes in writing. The Texas Attorney General advises getting detailed bids in writing. A partial payment schedule should specify what part of the job is done when a payment is due Texas Attorney General .",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-02",
@@ -164,7 +217,9 @@
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/",
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-03",
@@ -172,7 +227,9 @@
    "text": "Ask who will pull the permit. Permits come from the local city or county office. For example, the City of Austin Development Services Department offers stand-alone plumbing trade permits. These include Plumbing Repairs and Change Out. The city requires contractor registration before applying.",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-04",
@@ -180,7 +237,9 @@
    "text": "Confirm the work is performed by or under a properly licensed plumber, as required by the TSBPE licensing framework .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-05",
@@ -190,7 +249,9 @@
     "https://www.austintexas.gov/development-services/types-permits",
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-process-06",
@@ -199,7 +260,9 @@
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/",
     "https://tsbpe.texas.gov/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-01",
@@ -208,7 +271,9 @@
    "hrefs": [
     "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html",
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-02",
@@ -217,7 +282,9 @@
    "hrefs": [
     "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html",
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-03",
@@ -225,7 +292,9 @@
    "text": "If no written scope of work, timeline, or payment schedule is offered, ask for these details. The Texas Attorney General advises getting bids in writing. It says to include detail about exactly what will be done. It notes that a partial payment schedule should specify what part of the job has been done when a partial payment is due.",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-04",
@@ -233,7 +302,9 @@
    "text": "If there is no local business address or registration information available to verify, exercise caution. The Texas Attorney General advises choosing a contractor with an established physical address.",
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-05",
@@ -242,7 +313,9 @@
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/",
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-red-flags-06",
@@ -251,7 +324,9 @@
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/",
     "https://tsbpe.texas.gov/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-01",
@@ -259,7 +334,9 @@
    "text": "TSBPE License Types \u2014 Covers the four Texas plumbing license types, exam/eligibility/fee requirements, annual renewal, six hours of CPE, expiration rules, and endorsement renewal.",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-02",
@@ -267,7 +344,9 @@
    "text": "TSBPE Public License Search \u2014 The official tool to look up and verify a Texas plumbing license registration.",
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-03",
@@ -275,7 +354,9 @@
    "text": "TDLR Verify Portal \u2014 Verification portal for other Texas trades (e.g., air conditioning, electricians); does not cover plumbing.",
    "hrefs": [
     "https://www.tdlr.texas.gov/verify.htm"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-04",
@@ -283,7 +364,9 @@
    "text": "City of Austin Permit Types \u2014 Example of local building/plumbing permit categories issued by a Texas municipality.",
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-05",
@@ -291,7 +374,9 @@
    "text": "TSBPE File a Complaint \u2014 Official page for submitting complaints about licensed plumbers in Texas.",
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-06",
@@ -299,7 +384,9 @@
    "text": "TSBPE Contact \u2014 General contact information for the Texas State Board of Plumbing Examiners, including phone number and office hours.",
    "hrefs": [
     "https://tsbpe.texas.gov/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-07",
@@ -307,7 +394,9 @@
    "text": "The Texas State Board of Plumbing Examiners (TSBPE) is the agency that licenses plumbers in Texas. See TSBPE License Types .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-08",
@@ -316,7 +405,9 @@
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/",
     "https://www.tdlr.texas.gov/verify.htm"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-09",
@@ -325,7 +416,9 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits",
     "https://www.austintexas.gov/development-services/types-permits"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-10",
@@ -333,7 +426,9 @@
    "text": "Plumbing licenses require annual renewal and six hours of Continuing Professional Education (CPE). If a license has been expired for more than two years, reinstatement requires registering as an apprentice and passing exams again. See TSBPE License Types .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-sources-faq-11",
@@ -341,7 +436,9 @@
    "text": "You can file a complaint through the TSBPE File a Complaint page.",
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-01",
@@ -349,7 +446,9 @@
    "text": "The Texas State Board of Plumbing Examiners (TSBPE) is the state agency that licenses plumbers in Texas. It issues licenses, endorsements, and registrations for the plumbing profession.",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-02",
@@ -357,7 +456,9 @@
    "text": "TSBPE runs a public license and registration search where you can check the status of a plumbing license.",
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-03",
@@ -365,7 +466,9 @@
    "text": "TSBPE issues four main license types, plus an apprentice registration and three endorsements. Details on license types are available from the board.",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-04",
@@ -373,7 +476,9 @@
    "text": "Licenses renew annually, per the TSBPE license types page .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-05",
@@ -381,7 +486,9 @@
    "text": "Renewal requires six hours of continuing professional education, per the TSBPE license types page .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-06",
@@ -389,7 +496,9 @@
    "text": "The first expiration date is a random date 6\u201318 months after passing the exam (except for Plumbing Inspector licenses), per the TSBPE license types page .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-07",
@@ -397,7 +506,9 @@
    "text": "A license expired more than two years cannot be renewed; it must be reinstated by registering as a Plumber's Apprentice and passing all applicable exams again, per the TSBPE license types page .",
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   },
   {
    "claim_id": "site-verify-license-08",
@@ -405,7 +516,9 @@
    "text": "The TDLR verify portal is for other regulated trades, such as air conditioning contractors and electricians. It does not cover plumbing. Plumbers are licensed by TSBPE, not TDLR.",
    "hrefs": [
     "https://www.tdlr.texas.gov/verify.htm"
-   ]
+   ],
+   "verdict": "NO-VERDICT",
+   "note": "sidekick output missing for this claim"
   }
  ]
 }

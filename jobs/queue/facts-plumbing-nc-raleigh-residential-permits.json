@@ -1,0 +1,12 @@
+{
+ "id": "facts-plumbing-nc-raleigh-residential-permits",
+ "type": "draft",
+ "model": "qwen38-27b",
+ "thinking": false,
+ "max_tokens": 6000,
+ "temperature": 0.3,
+ "prompt_file": "/home/hermes/overnight-licensing-site/jobs/prompts/facts-plumbing-nc-raleigh-residential-permits.txt",
+ "out": "jobs/facts/facts-plumbing-nc-raleigh-residential-permits.out",
+ "notes": "",
+ "queued_ts": 1797712919
+}

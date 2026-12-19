@@ -1,0 +1,1 @@
+{"id": "audit-site-red-flags", "type": "audit", "model": "qwen38-27b", "thinking": true, "max_tokens": 16000, "temperature": 0.3, "prompt_file": "jobs/prompts/audit-site-red-flags.txt", "out": "jobs/audit/audit-site-red-flags.out", "notes": "", "queued_ts": 1797708095}

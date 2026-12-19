@@ -1,0 +1,324 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: contractor-tx
+TOPICS TO EXTRACT: general contractor licensing/registration in Texas cities (there is NO state general-contractor license), building permits, and how to select/verify a contractor
+SOURCE FILE: contractor-tx-houstaun-new-business-guide
+SOURCE URL: https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf
+
+=== SOURCE TEXT (cleaned) ===
+INE 
+    
+ 
+C IT Y O F HO USTO N 
+OFFIC E 
+of 
+B U S I N E S S O P P O R T U N I T Y 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HOUSTON BUSINESS SOLUTIONS CENTER 
+611 Walker St., Lobby Level 
+Houston, Texas 77002 
+ 
+www.houstontx.gov/obo 
+www.houstontx.gov/hbsc 
+832-393-0954 
+
+ 
+TABLE OF CONTENTS 
+INTRODUCTION 2 
+SERVICES OFFERED BY 
+THE HOUSTON BUSINESS SOLUTIONS CENTER 3 
+STEPS TO STARTING A BUSINESS 4 
+REGISTERING YOUR BUSINESS 7 
+TAX FILINGS AND OBLIGATIONS 8 
+PERMITS, LICENSES AND REQUIREMENTS 10 
+DEED RESTRICTIONS AND ZONING 12 
+TRADEMARKS, SERVICE MARKS, COPYRIGHTS, & PATENTS   13 
+BUSINESSES AND CONSUMER PROTECTION 15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MISSION STATEMENT 
+The Office of Business Opportunity is committed to creating a competitive and diverse business environment in the City 
+of Houston by promoting the growth and success of local small businesses, with special emphasis on historically 
+underutilized groups by ensuring their meaningful participation in the government procurement process. 
+ 1 
+TABLE OF CONTENTS 
+
+ 
+INTRODUCTION 
+NO “GENERAL BUSINESS LICENSE” 
+THERE IS NO GENERAL BUSINESS LICENSE ISSUED BY THE CITY 
+OF HOUSTON. 
+The enclosed information will help you legally operate a business in Houston and Harris County. Some 
+permits (especially for GENERAL CONTRACTORS) must be obtained on a job-by-job basis. 
+PRIME AND/OR GENERAL CONTRACTORS ARE NOT PROFESSIONALLY LICENSED IN HOUSTON 
+OR BY THE STATE OF TEXAS. THERE IS NO “GENERAL CONTRACTOR LICENSE”. 
+Businesses requiring minimum distances from schools, residences, day cares, and churches, include 
+but are not limited to: auto sales and storage, sexually oriented businesses, hazardous materials, and 
+the sale of alcoholic beverages. Do not attempt to obtain City-issued permits or buy or lease a location 
+unless you can satisfy distance requirements. For distance requirements, call the City of Houston 
+Planning Department at 713-837-7701. 
+All City of Houston ordinances are available from the City Secretary at 832-393-1100 or go to: 
+www.houstontx.gov/codes/index.html 
+ 
+NO HOUSTON ZONING ORDINANCE 
+THERE IS NO COMPREHENSIVE ZONING ORDINANCE IN THE CITY 
+OF HOUSTON. 
+For information on development regulations in the City of Houston, go to: www.houstontx.gov/planning/ 
+DevelopRegs/dev_regs_links.html 
+ 
+The resources included in this Guide are for informational purposes only. It is your responsibility to 
+ensure you have obtained all necessary operating permits and/or licenses and that you comply with all 
+applicable government regulations. The Houston Business Solutions Center assumes no liability for 
+your failure to do so. Home businesses must check with the respective homeowner’s association, civic 
+club, county clerk or other resources for applicable deed restrictions. Information included herein is 
+subject to change without notice. 
+2 INTRODUCTION 
+
+SERVICES OFFERED BY 
+THE HOUSTON BUSINESS 
+SOLUTIONS CENTER 
+WORKSHOPS, TRAINING AND OUTREACH 
+The Houston Business Solutions Center (HBSC) provides assistance with developing a strategy for your business, as 
+well as teaching you skills that will support your small business throughout the life of your business. To facilitate support 
+to small business owners and managers the HBSC offers workshops and outreach aimed at enhancing individuals’ 
+business skill set. The HBSC also develops and markets Business Resources Guides, the Getting Started Packet, and 
+organizes seminars and workshops related to the “Liftoff Houston” Business Plan Competition. 
+ 
+REFERRALS FOR LEGAL, PROFESSIONAL SERVICES, AND 
+TECHNICAL ASSISTANCE 
+HBSC assists business owners and managers in selecting the right legal structure, registering a business, and by 
+providing referrals to free and low cost technical and management assistance. HBSC utilizes a network of legal 
+professionals known as the Houston Lawyers Referral Service, the University of Houston Small Business Development 
+Center (UH SBDC), SCORE, and other agencies. 
+ 
+NAVIGATING GOVERNMENT 
+De-mystifying complicated government procedures to help businesses comply with applicable rules, regulations and 
+requirements, HBSC acts as a small business liaison to help minimize red tape. 
+ 
+FINANCING 
+HBSC refers you to agencies that can quickly assess the right lending opportunities for your business, package a loan 
+application, and leverage existing relationships with lenders to increase the chances of your successfully receiving a 
+loan. HBSC also provides information on grant opportunities and access to new forms of financing such as Crowd 
+Sourcing. 
+ 
+MWDBE/SBE/PDBE CERTIFICATION 
+We help businesses complete the application process to become certified as a Minority, Woman, Disadvantaged, Small, 
+or Persons with Disabilities Business Enterprise with the City of Houston. Once certified, the business will have access 
+to even more assistance related to bidding and procurement opportunities with the City of Houston and other area 
+agencies that accept the City of Houston certifications. 
+ 
+INCENTIVES 
+HBSC helps you identify and take advantage of applicable government business incentives that could save your 
+business operational expenses. 
+ 
+HIRE HOUSTON FIRST 
+HBSC is the primary intake and processing point for Hire Houston First applications, and maintains the database of 
+companies who receive bidding preference under the Hire Houston First program. 
+ 
+CONTRACTS AND PROCUREMENT ASSISTANCE 
+HBSC helps certified businesses navigate their way through the City of Houston’s procurement process to increase 
+their chances of winning government contracts. The Office of Business Opportunity (OBO) has a Business 
+Development Manager who is tasked with assisting certified firms in their quest to obtain City of Houston contracts. 
+3 SERVICES OFFERED BY THE HOUSTON 
+BUSINESS SOLUTION CENTER 
+
+STEPS TO STARTING A 
+BUSINESS 
+Before you start a business, there are recommended steps you should take that can help improve your chance of 
+success. The following steps will help you decide if starting a business is right for you. 
+ 
+YOUR PERSONAL ASSESSMENT 
+The first and most important thing you should do is a self-evaluation. Being a business owner can be challenging and 
+stressful. Knowing your strengths and weaknesses helps you focus your initial efforts on the things you do best, while 
+simultaneously finding ways to improve upon or compensate for your weaknesses. 
+ 
+ARE YOU GOOD AT MULTI-TASKING? 
+Normally, when you start your own business you will have to do everything by yourself. This can be a 
+significant change from when you worked for someone else and are only responsible for one area of a 
+business’ operations. 
+ 
+WHAT IS YOUR TOLERANCE FOR RISK? 
+If you see risk as an opportunity rather than a threat, then you may have the right profile to start a 
+business. Think about how you handle unforeseen projects – do you adjust well or would you rather 
+have an organized straightforward project? Starting a business will likely involve unplanned setbacks 
+and spontaneous opportunities to which you must react quickly. 
+ 
+DO YOU NEED THE REGULARITY OF A PAYCHECK? 
+New business owners usually spend more than expected on starting their businesses. They often will 
+not see a regular paycheck for months. You need to consider how stressful this would be for you and 
+whether you have enough savings in reserve to weather these financial ups and downs. 
+ 
+ARE YOU A SELF-STARTER AND COMFORTABLE BEING ALONE? 
+In your business you will be the leader. You are responsible for doing the right thing at the right time. If 
+you prefer to work on a team or lean on others for support and advice, then starting a business may 
+not be for you. 
+ 
+DO YOU VALUE PREDICTABILITY OR DIVERSITY? 
+Business owners will encounter all different types of people through their staff, customers, and vendors. 
+You must be people-oriented and able to manage conflict in order to navigate these relationships 
+successfully. 
+ 
+IMPORTANT EVALUATIVE STEPS 
+YOUR BUSINESS PROPOSITION 
+It is important to understand and clearly define your unique proposition for potential customers. You may have a 
+concept that is so different from anything else on the market that it commands immediate attention, but usually 
+businesses are successful by employing the following tactics: 
+• Provide something attractive or advantageous by taking an existing product and adding an innovative aspect 
+to that product 
+• Developing an idea that will successfully fill a niche market 
+• Develop new markets or promotional techniques for existing goods 
+WRITING YOUR BUSINESS PLAN 
+A business plan precisely defines your business idea, identifies your goals, and serves as your company's resume. The 
+basic components include a current and pro forma (future projection) balance sheet, an income statement, and a cash 
+flow analysis. Because it provides specific and organized information about your company (including how you will repay 
+borrowed money), a good business plan is a crucial part of any loan application. A number of local agencies such as the 
+University of Houston Small Business Development Center (UHSBDC) and SCORE provide business planning guidance. 
+4 STEPS TO STARTING A BUSINESS 
+
+KNOW ALL YOUR EXPENSES 
+You should know all of your expenses, both one-time startup expenses and ongoing cash requirements. You should 
+itemize each purchase and expense and research its realistic cost. You should also consider- equipment, insurance, 
+business filings, stationery, signage, furniture, supplies, inventory, accounting and legal services, bank fees, salaries, 
+benefits, etc. For help as you think about expenses, review the Managing Your Cash Workbook. 
+ 
+SECURE NECESSARY CAPITAL 
+This could be in any form, including bank loans, personal savings, family contributions, etc. Staff at the Houston 
+Business Solutions Center can help you identify the right type of financing and the right lender for you while working 
+with you to package your loan application. 
+ 
+ESTABLISHING A BUSINESS BANK ACCOUNT 
+Establish a business checking account that is separate from any personal accounts you may have. Shop for the bank 
+and services that best suit your needs. Consider large national banks and smaller local banks, as each has different 
+strengths to offer to small businesses. Ask about necessary permits or licenses you may need to demonstrate proof of 
+an operational business. 
+ 
+SETTING UP YOUR ACCOUNTING SYSTEM 
+You will not know if you are making or losing money, over- or under-stocking inventory, etc. without maintaining records 
+about your sales, inventory, expenses, and cash flow. These records will also allow you to compare your actual results 
+to your projections and they will be necessary to file taxes at the end of each year. Visit www.sba.gov/starting_business/ 
+index.html or meet with a Houston Business Solutions Center staff member for assistance. 
+ 
+ASSESS YOUR REAL ESTATE NEEDS 
+Determine the type of space you need: square feet, property physical condition, layout suitability, traffic flow, parking, 
+use requirements, utility requirements, and cost. Pay particular attention to how the cost/square footage compares with 
+other comparable locations. If leasing, determine which entity is responsible for obtaining permits for leasehold 
+improvements and property modifications - the property owner or manager, or the business owner. 
+ 
+IDENTIFY YOUR VENDORS 
+Identify those companies or individuals from whom you will buy the products and services you need. Consider their 
+reliability carefully. Determine what proof of an operational business vendors need in order to sell products at a 
+wholesale price (as applicable). Remember, in Houston/Harris County there is no such thing as a government-issued 
+“wholesalers’ license”. Whether or not you receive a wholesale price from a supplier is solely the end result of a 
+negotiation between the supplier and the business. 
+ 
+ASSESS YOUR PERSONAL NEEDS 
+Identify other positions at the company that you will need to fill, as applicable. Establish clear job descriptions and clear 
+required qualifications for these positions. You can contact the Houston Business Solutions Center, the  Texas Workforce 
+Commission, or other agencies for hiring assistance. 
+ 
+UTILIZE NETWORKING OPPORTUNITIES 
+Identify classes, workshops, or one-on-one business counseling assistance that will help you better understand how to 
+start and run your business. Take advantage of opportunities to promote your business via free and low cost methods. 
+Print business cards with a logo, email address, and if you have a website, include the website URL and/or QR Code. 
+ 
+USE SOCIAL MEDIA TO MARKET YOUR BUSINESS 
+A multitude of free and low cost social media outlets exist for you to promote your business - including but not limited to 
+Facebook, Twitter, LinkedIn, Google+ and others. Mass email companies such as Constant Contact, MailChimp, and 
+VerticalResponse can help you craft an online marketing effort (some fees may apply). 
+ 
+CONSIDER FRANCHISING 
+A franchise is a business model that involves one business owner licensing trademarks and methods to an independent 
+entrepreneur. Sometimes, franchises are referred to as chains. There are two primary forms of franchising- Product/ 
+Trade Name Franchising: Franchisor owns the right to the name or trademark and sells that right to a franchisee. 
+Business Format Franchising: Franchisor and franchisee have an ongoing relationship, and the franchisor often provides 
+a full range of services, including site selection, training, product supply, marketing plans and even assistance in obtaining 
+financing - (from www.sba.gov). 
+5 
+STEPS TO STARTING A BUSINESS 
+
+REGISTERING YOUR 
+BUSINESS 
+This section is designed to provide tips on how to obtain the appropriate permits and licenses for establishing a 
+business in Houston and surrounding areas. For up-to-date information
+[...truncated]
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

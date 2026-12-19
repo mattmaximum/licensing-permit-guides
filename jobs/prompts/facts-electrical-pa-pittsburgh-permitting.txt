@@ -1,0 +1,643 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: electrical-pa
+TOPICS TO EXTRACT: electrical contractor licensing (city-level in Philadelphia and Pittsburgh; NO state license yet), electrical permits, verifying a contractor, and the upcoming state licensure under Act 108 of 2026
+SOURCE FILE: electrical-pa-pittsburgh-permitting
+SOURCE URL: https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Permitting - Pittsburgh, PA
+
+Skip to main content
+
+opens in new tab or window
+
+Quick Links:
+
+Quick Links
+
+Weather Response
+311
+Contact
+Facebook
+Twitter
+Youtube
+
+English Select this as your preferred language
+Chinese (Simplified) - 中文 Select this as your preferred language
+Spanish - español Select this as your preferred language
+Arabic - العربية Select this as your preferred language
+French - français Select this as your preferred language
+Nepali - नेपाली Select this as your preferred language
+Portuguese - português Select this as your preferred language
+Pashto - پښتو Select this as your preferred language
+Russian - Русский язык Select this as your preferred language
+Uzbek - أۇزبېك ﺗﻴﻠی Select this as your preferred language
+Swahili Select this as your preferred language
+Hebrew - עִברִית Select this as your preferred language
+Hindi - बहाना करना Select this as your preferred language
+Ukrainian - українська Select this as your preferred language
+Korean - 한국인 Select this as your preferred language
+
+English is your current preferred language.
+
+Chinese (Simplified) - 中文 Select this as your preferred language
+Spanish - español Select this as your preferred language
+Arabic - العربية Select this as your preferred language
+French - français Select this as your preferred language
+Nepali - नेपाली Select this as your preferred language
+Portuguese - português Select this as your preferred language
+Pashto - پښتو Select this as your preferred language
+Russian - Русский язык Select this as your preferred language
+Uzbek - أۇزبېك ﺗﻴﻠی Select this as your preferred language
+Swahili Select this as your preferred language
+Hebrew - עִברִית Select this as your preferred language
+Hindi - बहाना करना Select this as your preferred language
+Ukrainian - українська Select this as your preferred language
+Korean - 한국인 Select this as your preferred language
+
+Open Search
+
+Menu
+
+Resident Services
+
+Trash & Recycling
+
+Collection Schedule and Newsletter
+Curbside Pick Up
+Commercial Recycling
+Special Event Recycling
+Drop-Off Info & Additional Resources
+Environmental Enforcement
+
+311
+
+Contacting 311
+
+A - Z: Frequently Visited
+Americans with Disabilities Act (ADA) & Disability Rights
+
+Disability Resources Center
+City County Task Force on Disabilities
+Make an Accommodations Request
+City County Building & Website Accessibility
+File a Grievance
+OEP News
+A.D.A. Frequently Asked Questions
+
+Snow Removal
+
+Snow Response Updates
+Snow & Ice
+
+Road Maintenance
+
+Traffic Calming
+Street Maintenance
+Paving Schedule
+Potholes
+Road Safety
+Snow Removal
+
+Food Programs
+
+After School Feeding Program
+Summer Food Program
+BigBurgh
+
+Pets & Animals
+
+Dog License
+Animal Control
+
+Community Programming
+
+Civic Leadership Academy
+Love Your Block
+City Cuts
+Snow Angels
+
+Immigrant and Refugee Affairs
+Tree Resources
+
+Tree Planting
+Request Tree Work
+Forestry Division
+
+Recreation & Events
+
+CitiParks - Department of Parks & Recreation
+
+Our Parks
+Recreation Centers
+For Kids
+For Seniors
+Tennis
+Aquatics
+Outdoor Activities
+CitiSports
+Schenley Skating Rink
+Our Greenways
+Park Permits
+Special Events
+City Farms Garden Program
+
+Park Facilities
+
+The Neill Log House
+
+Stewardship & Gardening
+
+Adopt-A-Lot Program
+City Farms Garden Program
+Community Garden Plots
+Greenways Stewardship Program
+Help-A-Lot Program
+
+Special Events
+
+Art on Braddock
+Black History Month
+Dollar Bank Cinema in the Park
+Community Festival Program Grant
+Summer Concert Series
+Farmers Markets
+Community Footraces
+Independence Day Celebration
+Annual Gingerbread House Competition
+Holidays At The City-County Building
+Juneteenth Celebrations
+Pistons in the Park Car Cruise-In
+Summer Guide
+Summer Soul Line Dancing
+Contact Special Events
+
+Events
+
+Pittsburgh Cultural Activities
+
+Film & Event Management
+
+Important Documents
+Special Event & Block Party Permitting
+Film Permits
+Public Demonstration Permits
+Special Events Committee
+Public Event Calendar
+
+City Government
+
+The Mayor
+
+Biography
+The Mayor's Cabinet
+Press Releases
+Contact Mayor O'Connor
+Letters of Support Requests
+Executive Orders
+Office of Immigrant and Refugee Affairs
+City-County Building
+Mayors of Pittsburgh
+Proclamation Requests
+Pittsburgh America 250 City Art Poster Project
+
+City Controller
+
+About the Controller
+Fiscal Focus PGH
+Audits & Reports
+Unclaimed Property
+Campaign Finances
+Disclosure of Interest Reports
+Prevailing Wage for Public Work Projects
+
+The City Council
+
+Districts
+Clerk's Office
+Neighborhoods & Wards
+Legislative Information
+Council Budget Office
+City Council Contacts
+
+Finance & Budget
+
+Announcements
+Campaign Finances
+Dog Licenses
+Fee Schedule
+Management & Budget
+New Business Registration
+Real Estate
+Real Estate Tax Certification Letter
+Taxes
+
+Boards, Authorities, Commissions
+
+Member Rosters
+Agendas & Minutes
+List of Boards, Authorities, Commissions
+
+Legal Services
+
+Department of Law
+Office of Equal Protection
+Commission on Human Relations
+Ethics Hearing Board
+Office of Municipal Investigations
+City Ordinances
+File a Claim with Law
+Right to Know
+
+Jobs
+
+Careers
+Human Resources and Civil Service
+Internships
+
+City Information
+
+Number Directory
+City Press Release Archive
+City Channel Pittsburgh
+Pittsburgh's Flag & Great Seal
+
+Safety
+
+Police
+
+Police Zones
+Police Officer Recruitment
+File a Police Report
+Submit a Tip
+Submit a Silent Complaint
+Compliment an Officer
+Police Data Portal
+Branches
+About Police
+
+Fire
+
+Fire Station Location Map
+About Bureau of Fire
+Firefighter Recruitment
+Girls Firefighter Camp
+Citizens Fire Academy
+Fire Safety Programs
+Fire Permit Information
+Annual Reports
+Bureau of Fire Contacts
+
+Animal Care & Control
+
+For Pet Owners
+Dog Licenses
+Spay/Neuter Program
+Stray Animals
+Rodent Baiting Program
+Beekeeping and Farm Animal Permits
+Living with Wildlife
+Animal Control FAQs
+Contact Animal Control
+
+Emergency Medical Services
+
+Ambulance Division
+Rescue Division
+Special Programs
+Special Event Operations
+Training Division
+Annual Reports
+EMS Contacts
+Privacy Practices
+Become a Paramedic
+Freedom House EMT Training
+
+Office of Community Health and Safety
+
+Health and Safety Resources
+Meet the Staff
+Community Office Hours
+Join Our Team
+Community Engagement
+Announcements & Press Releases
+Newsletter
+Contact Form
+
+Public Safety
+
+Emergency Management and Homeland Security
+Office of Film & Event Management
+Park Rangers
+Nighttime Economy
+Office of Community Services & Violence Prevention
+Public Safety Contacts
+
+Alerts
+
+Public Safety Blotter
+Public Safety Press Releases
+Emergency Updates
+Public Safety Press Release Archive
+
+Business & Development
+
+City Planning
+
+About City Planning
+City Planning Meeting Calendar
+City Planning Public Notices
+Commissions & Boards
+City Planning Programs
+City Planning Projects
+Development Review
+Historic Preservation
+Housing
+Neighborhood Planning
+Master & Neighborhood Plans
+Public Art Program
+Sustainability
+Letters of Support
+
+Mobility and Infrastructure
+
+About Mobility and Infrastructure
+Maps
+Plans
+Transportation Development Review
+Right-of-Way Management
+
+Permits, Licenses, and Inspections
+
+Permitting
+Licensing
+Enforcement
+OneStopPGH Permit Center
+References, Resources, and Forms
+Appeals
+About PLI
+PLI Contacts
+PLI Fees
+PLI Training and Development
+
+Digital Equity In Pittsburgh
+
+Community Collaborations
+Media and Information Resources
+
+PGH Lab
+
+Home
+Benefits
+Alumni
+PGH Lab FAQ
+Contact PGH Lab
+Program Rules & Regulations
+Publications
+
+Public Works
+
+About Public Works
+Contact Public Works
+Environmental Services
+Architecture Division
+Street Maintenance Bureau
+Forestry Division
+
+Geographic Information Systems, Mapping & Open Data
+
+Geographic Information System (GIS) & Mapping
+PGH Open Data
+Related Links & Resources
+
+Procurement
+
+Welcome to Beacon
+Beacon FAQs
+Bid Opportunities
+Current Contracts
+Procurement Resources
+City Buying Plan
+Certified Vendor List
+
+Small Business Resources
+
+OneStopPGH Tips for Small Businesses
+Startup Resources
+
+Select the Escape key to close the menu. Focus will then be set to the first menu item.
+
+Search
+
+Home
+/
+
+Business & Development /
+
+Permits, Licenses, and Inspections
+
+/
+
+Permitting
+
+In This Section
+
+City Planning
+
+Mobility and Infrastructure
+
+Permits, Licenses, and Inspections
+
+Permitting
+
+EZ Permits (Pilot)
+
+Building & Development Application
+
+Electrical Permit
+
+Mechanical Permit
+
+Demolition Permit
+
+Suppression Systems Permit
+
+Fire Alarm
+
+Land Operations Permit
+
+Stormwater Permit
+
+Third Party Agencies and Special Inspections
+
+Plan Review Meeting
+
+Licensing
+
+Enforcement
+
+OneStopPGH Permit Center
+
+References, Resources, and Forms
+
+Appeals
+
+About PLI
+
+PLI Contacts
+
+PLI Fees
+
+PLI Training and Development
+
+Digital Equity In Pittsburgh
+
+PGH Lab
+
+Public Works
+
+Geographic Information Systems, Mapping & Open Data
+
+Procurement
+
+Small Business Resources
+
+Permitting
+
+Permit Configuration
+
+Permits, Licenses & Inspections (PLI) permit applications and associated requirements are configured based on permit type, structure type, work type, and work scope. Please see Work Not Requiring a Permit for work that can be performed without a PLI permit.
+
+Permit Type
+
+PLI regulates construction by issuing a separate permit for types of work and for each system type as follows: building, demolition, land operations, signs, electrical systems, mechanical systems (including fuel gas), fire alarm systems, and suppression systems permits. PLI also issues permits that do not include construction as follows: occupancy only, and occupant load placard permits. Please note that Allegheny County Health Department Plumbing Division is responsible for plumbing permits.
+
+The following types of work require a permit:
+
+To construct, enlarge, alter, repair, move, demolish or change the occupancy of a building, structure, and facility.
+
+To erect, install, enlarge, alter, repair, remove, convert or replace any electrical, gas, mechanical, or plumbing system.
+
+Structure Type
+
+Residential Structures and Commercial Structures types are defined as the following.
+
+Residential – single-family :
+
+Applicable to detached single-family dwellings and townhouses that are 3 stories or less in height regulated by the International Residential Code.
+
+Applicable to structures accessory to the dwelling.
+
+Not applicable if other uses beyond the dwelling unit are present in the structure.
+
+Residential – two-family :
+
+Applicable to detached two-family dwellings that are 3 stories or less in height regulated by the International Residential Code .
+
+Applicable to structures accessory to the dwelling.
+
+Not applicable if other uses beyond the dwelling units are present in the structure.
+
+Commercial – all other uses :
+
+Applies to structures regulated by the International Building Code;
+
+Applicable to attached single-family and two-family dwellings and accessory structures;
+
+Applicable to detached single-family and two-family dwellings that more than 3 stories in height and accessory structures;
+
+Applicable to dwelling units in mixed-use structure (contains non-residential uses);
+
+Applicable to non-residential uses.
+
+Work Type
+
+Work Types are defined generally as:
+
+New Construction : applicable for new buildings.
+
+Addition / Alteration : applicable for existing buildings and accessory structures.
+
+Minor Alteration : applicable for existing buildings with a valid Certificate of Occupancy . Single-family dwellings and townhouses do not require Certificates of Occupancy.
+
+Work Scope
+
+Work Scope is specific for each structure type, permit type, and work type.
+
+Permit Process
+
+The permit process consists of the following steps:
+
+Application Submission
+
+Application Review
+
+Permit Issuance
+
+Permit Inspections
+
+Permit Completion
+
+last updated: 10/05/2026
+
+Back to top
+
+Site Footer
+
+Contact Us
+
+The City of Pittsburgh
+
+The City-County Building
+
+414 Grant Street
+
+Pittsburgh, PA 15219
+
+ADA Entrance - Ross Street
+
+View On Map
+
+412-255-2621
+
+Frequently Requested Numbers
+
+Site Footer
+
+Share & Connect
+
+Like us on Facebook
+
+Follow us on X
+
+Watch us on YouTube
+
+Site Footer
+
+Get Involved
+
+Careers
+
+Internships
+
+EngagePGH
+
+Explore Pittsburgh
+
+Website Disclaimers | Accessibility | Sitemap
+
+© 2026 City of Pittsburgh, PA | Powered by Granicus
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

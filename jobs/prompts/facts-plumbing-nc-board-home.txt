@@ -1,0 +1,563 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: plumbing-nc-board-home
+SOURCE URL: https://nclicensing.org/
+
+=== SOURCE TEXT (cleaned) ===
+Home - North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors
+
+Skip to Content
+
+State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors
+
+Search for:
+
+HOME
+
+CONSUMERS
+
+Complaint Info.
+
+Consumer Awareness
+
+Public Relations
+
+LICENSING
+
+Applicant Information
+
+License Renewal
+
+Forms
+
+Education
+
+Online Services
+
+Online Application
+
+Interpretations
+
+NEWS
+
+News Guide
+
+Trade Talk
+
+Attorney’s Report
+
+Consent Agrmts.
+
+Letter of Caution
+
+Resolution Agrmnts.
+
+Newsletter Archives
+
+GENERAL
+
+Board Laws & Rules
+
+Members & Staff
+
+Field Reps & Regions
+
+Contact Us
+
+Other Links
+
+FAQ
+
+LICENSE SEARCH
+
+If you are interested in obtaining a license or the latest update on the State Building Code
+
+go to the Applicant Information page.
+
+The State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors is a professional occupational licensing board that was created by the North Carolina General Assembly in 1931. The Board is comprised of 7 members serving at the pleasure of the Governor, with 13 staff members and retained legal counsel performing a wide range of daily activities. It is a self-supporting quasi-state agency operating solely on revenue generated from fees approved by the State of North Carolina and does not receive any State or Federal funding from income taxes, property taxes, or other sources.
+
+Board Purpose
+
+- To protect the public health, safety, and welfare by prescribing the standard of competence, experience, and efficiency of applicants for licensure by examination.
+
+- To enforce the statutory requirements of General Statutes Chapter 87, Article 2 (Board Laws) and 21 North Carolina Administrative Code, Chapter 50 (Board Rules).
+
+- To hold open hearing for the benefit of the licensee and the general public.
+
+Mission Statement
+
+- Ensure applicants meet minimum qualifications to be licensed for contracting in plumbing, HVAC, fuel gas piping, and fire sprinkler trades.
+
+- Hold licensed contractors accountable for complying with Board Laws and Rules.
+
+- Assist licensed plumbing, HVAC, fuel gas piping, and fire sprinkler contractors in providing competent workmanship to the general public.
+
+- Manage Board funds in a responsible, fiscal manner that provides a balanced budget and necessary emergency operating fund.
+
+The State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors is a professional occupational licensing board that was created by the North Carolina General Assembly in 1931. The Board is comprised of 7 members serving at the pleasure of the Governor, with 13 staff members and retained legal counsel performing a wide range of daily activities. It is a self-supporting quasi-state agency operating solely on revenue generated from fees approved by the State of North Carolina and does not receive any State or Federal funding from income taxes, property taxes, or other sources.
+
+Board Purpose
+
+- To protect the public health, safety, and welfare by prescribing the standard of competence, experience, and efficiency of applicants for licensure by examination.
+
+- To enforce the statutory requirements of General Statutes Chapter 87, Article 2 (Board Laws) and 21 North Carolina Administrative Code, Chapter 50 (Board Rules).
+
+- To hold open hearing for the benefit of the licensee and the general public.
+
+Mission Statement
+
+- Ensure applicants meet minimum qualifications to be licensed for contracting in plumbing, HVAC, fuel gas piping, and fire sprinkler trades.
+
+- Hold licensed contractors accountable for complying with Board Laws and Rules.
+
+- Assist licensed plumbing, HVAC, fuel gas piping, and fire sprinkler contractors in providing competent workmanship to the general public.
+
+- Manage Board funds in a responsible, fiscal manner that provides a balanced budget and necessary emergency operating fund.
+
+BOARD OFFICE HOURS (except holidays)
+
+Office closed for lunch daily 12:00 - 12:30 pm
+
+Monday - Friday: 8:00 am - 12:00 pm
+
+12:30 pm - 4:00 pm
+
+HOLIDAY CLOSURE SCHEDULE
+
+Board Holidays 2026 Schedule
+
+January 1
+
+New Year's Day
+
+January 19
+
+Martin Luther King Day
+
+April 3
+
+Good Friday
+
+May 25
+
+Memorial Day
+
+July 3
+
+Independence Day
+
+September 7
+
+Labor Day
+
+November 11
+
+Veterans Day
+
+November 25
+
+Office closes at 12:00 Noon
+
+November 26 & 27
+
+Thanksgiving
+
+December 21-25
+
+Christmas
+
+Board Meetings 2026 Schedule
+
+February 12Public Hearing 8:30
+
+Board Office
+
+1109 Dresser Ct.
+
+Raleigh, NC
+
+May 14
+
+Holiday Inn Express 351 Vineyards Crossing Lexington, NC
+
+August 13
+
+Board Office
+
+1109 Dresser Ct.
+
+Raleigh, NC
+
+November 5
+
+Hampton Inn 155 Sugarloaf Rd. Hendersonville, NC
+
+All meeting start times
+
+8:30 AM
+
+Formal Hearings 2026 Schedule
+
+January 7
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+February 11 (Note: Starts at 2:00 pm)
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+March 17 - Cnclld
+
+Hampton Inn
+2320 S. 17th St.
+Wilmington, NC
+
+April 16
+
+Holiday Inn
+3005 W. Gate City Blvd.
+Greensboro, NC
+
+May 13
+
+Holiday Inn Express 351 Vineyards Crossing Lexington, NC
+
+June 10
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+July 8
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+August 12
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+September 9
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+October 14
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+November 4
+
+Hampton Inn 155 Sugarloaf Rd. Hendersonville, NC
+
+December 9
+
+Board Office
+1109 Dresser Ct.
+Raleigh, NC
+
+All hearing start times
+
+8:30 AM
+
+CONTACT US
+
+919-875-3612
+
+Get directions to our Raleigh office
+
+Email Us
+
+If you are interested in obtaining a license, please visit the Applicant Information
+
+page and review the information available there before submitting questions about the available licenses, experience requirements, application forms, exam materials, or anything else pertaining to the application and examination process.
+
+ATTENTION: If you have questions about the required experience, applications, examinations, or obtaining a license please visit the Licensing > For Applicants page of this site first. We have made every attempt to include all the necessary information there for your review.
+
+Using this form will send your information and questions or comments to the State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors. If you are trying to contact any other state agency, please do an internet search for their website and confirm that you have landed on the correct page for their agency.
+
+Company
+This field is for validation purposes and should be left unchanged.
+
+Name *
+
+First
+
+Last
+
+Email *
+
+Phone *
+
+Questions or Comments *
+
+Image Captcha
+Please prove you are human by selecting the car . Please prove you are human by selecting the car.
+1
+2
+3
+
+Submit
+
+Accessibility Statement: The State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors (the Board) is committed to providing a website that is accessible to the widest possible audience, regardless of technology or ability. We are actively working to increase the accessibility and usability of our website and in doing so adhere to many of the available standards and guidelines. We have worked to make our website as fully conformant as possible. Despite our best efforts, some limitations may exist, including but not limited to third-party content such as widgets that may not be fully accessible as well as older content which many not be optimized for screen readers. Please contact us if you encounter any barriers. We welcome feedback to help improve our accessibility.
+
+Disclaimer: The State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors (the Board) has made every effort to insure the accuracy of the information provided on its web site. However, due to the possibility of data entry errors, omissions, unauthorized modification of the data, transmission errors, HTML browser incompatibilities, changes made since the last update to the web site or other aspects of electronic communication that are beyond the Board's control, the Board does not guarantee the accuracy of the information provided on its web site and is not liable for reliance on this information. Please contact the Board at 919-875-3612 if you have any questions concerning the information on this site, or if you need additional information.
+
+Copyright © 2022-2026 NC State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors
+
+English
+
+English
+
+Deutsch
+
+Español
+
+Français
+
+Italiano
+
+Polski
+
+Svenska
+
+Suomi
+
+Português
+
+Română
+
+Slovenščina
+
+Slovenčina
+
+Nederlands
+
+Dansk
+
+Ελληνικά
+
+Čeština
+
+Magyar
+
+Lietuvių
+
+Latviešu
+
+Eesti
+
+Hrvatski
+
+Gaeilge
+
+Български
+
+Norsk
+
+Türkçe
+
+Bahasa Indonesia
+
+Português (Brasil)
+
+日本語
+
+한국어
+
+简体中文
+
+العربية
+
+Русский
+
+हिन्दी
+
+Українська
+
+Srpski
+
+English (UK)
+
+فارسی
+
+עברית
+
+Македонски
+
+ไทย
+
+Tiếng Việt
+
+Accessibility Adjustments
+
+Powered by
+
+OneTap
+
+Statement
+
+Hide Toolbar
+
+Back
+
+Accessibility Commitment for North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors
+
+SEO Notice : Your site is set to No Index and will not appear in search engines. You can change the Search engine visibility from here .
+
+Dismiss this notice.
+
+At North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors , we are committed to making our digital presence as accessible and inclusive as reasonably possible for all users, including individuals with disabilities. Our goal is to improve the usability of https://nclicensing.org and to support a more accessible experience for everyone, regardless of their abilities or the technologies they use.
+Our Approach to Accessibility
+
+We aim to align with the Web Content Accessibility Guidelines (WCAG), which define internationally recognized standards for digital accessibility. While full compliance cannot always be guaranteed, we strive to implement improvements where feasible and regularly review accessibility-related aspects of our website. Accessibility is an ongoing process, and we are committed to improving the experience over time as technologies, standards, and user needs evolve.
+Accessibility Features
+
+To support accessibility, https://nclicensing.org may utilize tools such as the OneTap accessibility toolbar. This interface provides users with a range of helpful features, including:
+
+Adjustable text size and contrast settings
+
+Highlighting of links and text for better visibility
+
+Full keyboard navigation of the toolbar interface
+
+Quick launch via keyboard shortcut: Alt + . (Windows) or ⌘ + . (Mac)
+
+Please note the following:
+
+The availability and effectiveness of these features depend on the website's configuration and ongoing maintenance.
+
+While we strive to ensure accessibility, we cannot guarantee that every part of https://nclicensing.org will be fully accessible at all times. Some content may be provided by third parties or affected by technical constraints beyond our immediate control.
+
+Feedback and Contact
+
+We welcome your feedback. If you experience any accessibility barriers or have suggestions for improvement, please contact us: Email: information@nclicensing.org We are committed to reviewing all inquiries and aim to respond within 3–5 business days. If you require assistance accessing any part of this website, we are happy to provide support through alternative channels upon request. Last updated: February 27, 2026
+
+How long do you want to hide the toolbar?
+
+Hide Toolbar Duration
+
+Only for this session
+
+24 hours
+
+A Week
+
+Not Now
+Hide Toolbar
+
+Select your accessibility profile
+
+Vision Impaired Mode
+
+Enhances website's visuals
+
+Vision Impaired Mode
+
+Seizure Safe Profile
+
+Clear flashes & reduces color
+
+Seizure Safe Profile
+
+ADHD Friendly Mode
+
+Focused browsing, distraction-free
+
+ADHD Friendly Mode
+
+Blindness Mode
+
+Reduces distractions, improves focus
+
+Blindness Mode
+
+Epilepsy Safe Mode
+
+Dims colors and stops blinking
+
+Epilepsy Safe Mode
+
+Content Modules
+
+Font Size
+
++
+
+Default
+
+-
+
+Readable Font
+
+Line Height
+
++
+
+Default
+
+-
+
+Cursor
+
+Letter Spacing
+
+Align Text
+
+Font Weight
+
+Color Modules
+
+Light Contrast
+
+High Contrast
+
+Monochrome
+
+Orientation Modules
+
+Reading Line
+
+Reading Mask
+
+Hide Images
+
+Highlight Content
+
+Stop Animations
+
+Highlight Links
+
+Skip To Content
+
+Choose...
+Main Content
+Navigation
+Footer
+
+Reset Settings
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

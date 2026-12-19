@@ -1,0 +1,109 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: plumbing-nc
+TOPICS TO EXTRACT: plumbing contractor licensing in North Carolina (state board), exam eligibility and fees, renewal, local permits, and license verification
+SOURCE FILE: plumbing-nc-license-search
+SOURCE URL: https://public.nclicensing.org/Public/Search
+
+=== SOURCE TEXT (cleaned) ===
+🐴 Verify License Search - State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors
+
+Skip to main content
+
+State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors
+
+State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors
+
+Searches
+
+Find License Near Me
+
+Verify License Search
+
+CE Class Search
+
+Online Services
+
+New License Application
+
+Book Orders
+
+Request License Copy
+
+Request License Verification
+
+Request License Roster
+
+Request Examinee Listing Order
+
+Request Closed Complaint
+
+File a Complaint
+
+Log in
+
+Verify License Search
+
+Note: All fields are optional, but at least one must be entered
+
+Classification Type
+
+Plumbing Class I Contractor
+Plumbing Class II Contractor
+Restricted Limited Plumbing Contractor
+Heating Group 3 - Class I Contractor
+Heating Group 3 - Class II Contractor
+Heating Group 2 Contractor
+Heating Group 1 - Class I Contractor
+Heating Group 1 - Class II Contractor
+Fuel Piping Contractor
+Fuel Piping Class I Technician
+Fuel Piping Class II Technician
+Fire Sprinkler Installation Contractor
+Fire Sprinkler Inspection Contractor
+Fire Sprinkler Inspection Technician
+Heating Group 3 Class I Technician
+Heating Group 3 Class II Technician
+Heating Group 1 Class I Technician
+Heating Group 1 Class II Technician
+Heating Group 2 Technician
+Plumbing Class I Technician
+Plumbing Class II Technician
+Residential Fire Sprinkler Installation Contractor
+Residential Fire Sprinkler Design Contractor
+Fire Sprinkler Maintenance Technician
+
+License Number
+
+Company Name
+
+First Name
+
+Last Name
+
+Phone Number
+
+Include like sounding names
+
+Street Address
+
+Zip
+
+City
+
+State
+
+© 2026 - ARL Systems, LLC.
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

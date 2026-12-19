@@ -90,5 +90,33 @@
   }
  ],
  "outcome": "in_progress",
- "updated": "2026-12-19T19:36:53Z"
+ "updated": "2026-12-19T19:36:53Z",
+ "new_sites_research": {
+  "decision": "research/decision-104.md",
+  "electrical-pa": {
+   "sources": 7,
+   "lookup": "li.phila.gov/contractor-lookup (resolves)",
+   "local_only": true
+  },
+  "contractor-tx": {
+   "sources": 6,
+   "lookup": "city registration (no state license exists)",
+   "local_only": true
+  },
+  "plumbing-nc": {
+   "sources": 7,
+   "lookup": "public.nclicensing.org/Public/Search (resolves)",
+   "local_only": false
+  },
+  "fact_jobs": 20
+ },
+ "audit_progress": {
+  "claims_total": 122,
+  "audited": 27,
+  "supported": 11,
+  "partial": 9,
+  "unsupported": 5,
+  "missing_condition": 2,
+  "as_of": "2026-12-19T20:40Z"
+ }
 }

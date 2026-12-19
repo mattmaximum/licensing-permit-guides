@@ -1,0 +1,212 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: contractor-tx
+TOPICS TO EXTRACT: general contractor licensing/registration in Texas cities (there is NO state general-contractor license), building permits, and how to select/verify a contractor
+SOURCE FILE: contractor-tx-austin-select
+SOURCE URL: https://www.austintexas.gov/development-services/how-select-contractor
+
+=== SOURCE TEXT (cleaned) ===
+How to Select a Contractor | Austin Development Services | AustinTexas.gov
+
+Skip to main content
+
+Call 3-1-1
+
+Translate
+
+Select your language
+English Español Français Kiswahili Tiếng Việt اردو العربية پښتو नेपाली हिंदी မြန်မာ ትግርኛ 简体中文 繁體中文 한국어
+
+Menu Home
+
+Services
+
+Departments
+
+Living in Austin Housing Homeowner resources
+Renter resources
+Affordable housing
+Home repair programs
+
+Utility and waste Trash, recycling, and composting
+Collection schedule
+Pay a utility bill
+Austin Energy
+Austin Water
+
+Public Health Immunizations
+Health screening services
+Disease prevention
+Senior services hub
+
+Public Safety Austin Police
+Austin Fire
+Austin Municipal Court
+Emergency preparedness
+
+Pets and animals Austin Animal Services
+Volunteer at Animal Center
+Animal protection
+
+Business support Starting a business
+Small business resources
+Permits and regulations Permits
+Inspections
+City code and ordinances
+Plan review
+
+Doing business with the City City contracts
+Small and minority business resources
+Economic Development
+Taxes
+Green business and sustainability
+
+Around town Events
+Parks and recreation Parks
+Pools and splash pads
+Golf ATX
+Recreation centers and programs
+
+Austin Public Library
+Arts and culture Museums and cultural centers
+Cultural arts funding
+Public art
+Music and entertainment
+
+Transportation Austin-Bergstrom International Airport
+Bike map
+Street maintenance map
+Urban trails
+CapMetro
+
+Public records Open public data portal
+Submit a public information request
+
+City government City Council
+Boards and commissions
+City Manager's office
+Find your district
+
+Get involved Ways to participate
+Join a board or commission
+Attend a City Council meeting
+Volunteer
+
+Contact the City
+
+Search
+
+Sort:
+Relevance A - Z Z - A
+
+Publish Date
+
+Min
+
+Max
+
+Popular Searches
+
+Adopt a pet
+
+Pay online
+
+Austin Development Services
+Browse this department:
+-Select-
+
+Home
+
+Directory of Services
+
+Permits
+
+Inspections
+
+Codes, Resources, Tools
+
+Forms and Applications
+
+Contact
+
+Austin Development Services
+How To Select a Contractor
+
+How to Select a Contractor
+
+This page provides some helpful tips and topics to consider when selecting a contractor for your project. While we hope you find it useful, the City of Austin cannot recommend a particular contractor.
+Here are some things to take into consideration when choosing a contractor:
+Use only licensed trade contractors and request proof of a current license and insurance. Trade contractors must be licensed by the State of Texas and must be registered with the City of Austin before performing any work. The following trades require a license: Electricians
+Plumbers
+Mechanical Contractors
+Irrigation Contractors
+Right-of-Way Contractors
+Fire Line Contractors
+
+A State of Texas license is not required to be a General Contractor for a Building Permit.
+Obtain at least three bids from different contractors for the same work and carefully compare the bids. The lowest bid may not always be the best value.
+Do not allow work to begin until all parties have reviewed and signed a written agreement or contract that details what, where, how, time span, costs, and payment schedule of your project.
+Review and accept the written scheduled delivery of the completely finished product, including necessary details and specifications.
+Full payment in advance of the project is not advisable . A small retainer fee or payment for necessary materials may be appropriate prior to the start of the project. If necessary, establish a payment schedule that follows the project schedule.
+Additions or alterations to your home contrary to city code may affect title transfers or insurance requirements should you ever decide to sell your home. Therefore, be cautious of contractors who state no permits or inspections are required. You can view our Work Exempt from Permits webpage to determine if permits are required.
+All contractors are required to obtain the permits for their own work; thus, be wary of a contractor who asks you to obtain a permit on their behalf. Trade contractors are responsible for submitting their own applications for standalone trade work.
+Request and verify references, and request to see a list or photos of projects similar to yours.
+Check with the Better Business Bureau for any complaint records on your contractor.
+Before construction for your project begins, request proof of an “Active” building permit and any required trade permits. You can confirm if the permits were issued and Active by visiting our Austin Build + Connect (AB+C) Public Search . To learn how to search for the permit, view the AB+C Manual .
+During the course of your project, monitor your contractor’s inspection records. You can stay up to date with the status of inspections for the permit by visiting our Austin Build + Connect (AB+C) Public Search . To learn how to search for the permit, view the AB+C Manual .
+
+To confirm the trade contractor has an active license in the State of Texas, visit the applicable websites:
+
+Texas Department of Licensing and Regulation
+Electricians for Electrical Permit
+
+Texas State Board of Plumbing Examiners
+Plumbers for Plumbing Permit
+
+Texas Department of Licensing and Regulation
+Mechanical Contractors for Mechanical Permit
+
+Texas Department of Licensing and Regulation
+Electricians for Electrical Permit
+
+Texas State Board of Plumbing Examiners
+Plumbers for Plumbing Permit
+
+Texas Department of Licensing and Regulation
+Mechanical Contractors for Mechanical Permit
+
+TCEQ Occupational Licenses
+Irrigation Contractors for Plumbing Permit
+
+City of Austin Right-of-Way Contractors
+Right-of-Way Contractors for Driveway/Sidewalk Permit
+
+Texas Department of Insurance
+Fire Line Contractor for Fire Line Permit
+
+Visit Austin
+Get Information or Assistance
+Provide Website Feedback
+Report Fraud, Waste, or Abuse
+City Council Message Board
+
+City Directory
+Careers
+Public Records
+Legal Notice
+Privacy Notice
+
+© 2026 The City of Austin, Texas
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

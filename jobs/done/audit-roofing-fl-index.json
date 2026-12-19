@@ -1,0 +1,13 @@
+{
+ "id": "audit-roofing-fl-index",
+ "status": "ok",
+ "latency_s": 1161.0,
+ "chars": 639,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 11535,
+ "ts": "2026-12-19T20:25:23Z"
+}

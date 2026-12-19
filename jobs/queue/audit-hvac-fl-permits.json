@@ -1,12 +1,1 @@
-{
- "id": "audit-hvac-fl-permits",
- "type": "audit",
- "model": "qwen38-27b",
- "thinking": true,
- "max_tokens": 8000,
- "temperature": 0.3,
- "prompt_file": "jobs/prompts/audit-hvac-fl-permits.txt",
- "out": "jobs/audit/audit-hvac-fl-permits.out",
- "notes": "",
- "queued_ts": 1797708095
-}
+{"id": "audit-hvac-fl-permits", "type": "audit", "model": "qwen38-27b", "thinking": true, "max_tokens": 16000, "temperature": 0.3, "prompt_file": "jobs/prompts/audit-hvac-fl-permits.txt", "out": "jobs/audit/audit-hvac-fl-permits.out", "notes": "", "queued_ts": 1797708095}

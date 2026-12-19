@@ -1,0 +1,440 @@
+You are extracting verifiable facts from an official government source for a public educational website about licensing and permits. The website states facts only with citations to saved official sources, so every fact you extract must be backed by a verbatim quote.
+
+SITE: electrical-pa
+TOPICS TO EXTRACT: electrical contractor licensing (city-level in Philadelphia and Pittsburgh; NO state license yet), electrical permits, verifying a contractor, and the upcoming state licensure under Act 108 of 2026
+SOURCE FILE: electrical-pa-dli-contractor-licensing
+SOURCE URL: https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/
+
+=== SOURCE TEXT (cleaned) ===
+Contractor Licensing | Department of Labor and Industry | Commonwealth of Pennsylvania
+
+Skip to agency navigation
+
+Skip to main content
+
+Official website
+
+Official website
+
+of the Commonwealth of Pennsylvania
+
+Translate
+
+Services
+
+Agency Directory
+
+Your Government
+
+The Governor
+
+Lt. Governor
+
+Legislation
+
+Courts
+
+State House
+
+State Senate
+
+Attorney General
+
+Auditor General
+
+Treasurer
+
+Visit PA
+
+News
+
+The .gov means it's official.
+
+Local, state, and federal government websites often end in .gov. Commonwealth of Pennsylvania government websites and email systems use "pennsylvania.gov" or "pa.gov" at the end of the address. Before sharing sensitive or personal information, make sure you're on an official state website.
+
+Department of Labor and Industry
+
+Newsroom
+
+Programs and Services
+
+Employment and Workforce Development
+
+PennSERVE & AmeriCorps
+
+PA CareerLink®
+
+Job Training
+
+Grants
+
+Workforce Opportunity Tax Credit (WOTC)
+
+WARN
+
+Apprenticeship & Training
+
+Workforce Innovation and Opportunity Act (WIOA)
+
+Workforce Development Resources
+
+Trade Adjustment Assistance (TAA)
+
+Local Workforce Development Boards (LWDBs)
+
+PA Workforce Development Board
+
+Strategic Early Warning Network (SEWN)
+
+Unemployment
+
+Pennsylvania Shared-Work Program
+
+Federal Programs
+
+For Employers
+
+UC Benefit Appeals
+
+Unemployment Compensation FAQs
+
+UC Benefit Secure Chat Registration
+
+Workers' Compensation
+
+Publications
+
+Workers' Compensation Office of Adjudication (WCOA)
+
+WCAIS
+
+Workers' Compensation Claim
+
+SWIF District Offices
+
+Workers' Compensation Insurance
+
+Health Care Services Review
+
+State Workers' Insurance Fund
+
+Workers' Compensation Appeals Board
+
+Labor Management Relations
+
+Mediation
+
+General Safety
+
+Pennsylvania Labor Relations Board
+
+Industrial Board
+
+Fee Schedules
+
+Bureau of Occupational and Industrial Safety
+
+Labor Law Compliance
+
+Disability and Vocational Rehabilitation
+
+Blindness and Visual Services
+
+ODHH
+
+Vocational Rehabilitation
+
+Employment
+
+CTI at HGAC
+
+OVR Summer Academy
+
+Workplace & Public Safety
+
+Tier II (PATTS) System
+
+Make a Payment
+
+EPCRA FAQs
+
+Resources
+
+Claimants, Workers, & Job Seekers
+
+Unemployment - Claimants
+
+Workers' Compensation Insurance Search Form
+
+OVR Resources
+
+Workforce Development
+
+Social Security for Public Employees
+
+For Employers and Educators
+
+OVR Resources
+
+Mandatory Postings
+
+Labor Management Relations
+
+Unemployment Compensation Tax Services
+
+Workers' Compensation for Employers
+
+Business Services
+
+Research and Historical Data
+
+Publications
+
+Forms and Documents
+
+Workforce Development
+
+Office of Vocational Rehabilitation
+
+Mediation Services
+
+Occupational & Industrial Safety
+
+Labor Law
+
+Workers' Compensation
+
+Unemployment Compensation Forms
+
+Subpoenas and Records Requests
+
+Compliance, Laws and Regulations
+
+Labor Management Relations
+
+UCC Certification FAQs
+
+ODHH
+
+Social Security Act
+
+Misclassified Workers
+
+Right to Know
+
+UC Tax Law
+
+OVR Policies
+
+Community Reentry
+
+For Providers
+
+Workforce Statistics (CWIA)
+
+Glossary
+
+Program Summaries and FAQs
+
+Monthly News Releases
+
+Products
+
+LMI Data Dashboards
+
+External Resources
+
+Departments and Offices
+
+Health and Disabilities
+
+Office of Disability Determination
+
+Office for the Deaf and Hard of Hearing
+
+Bureau of Blindness and Visual Services
+
+OVR Office Directory
+
+Workers & Employers
+
+Occupational and Industrial Safety
+
+Office of Unemployment Compensation
+
+Bureau of Labor Law Compliance
+
+Unemployment Tax Services
+
+Workers' Compensation
+
+Office of Equal Opportunity
+
+Account Logins
+
+Notices
+
+Accessibility Advisory Board
+
+Elevator Safety Board
+
+Industrial Board
+
+Employment First
+
+Advisory Council for the Deaf & Hard of Hearing
+
+​​​​​​​​​​​PA State Board of Vocational Rehabilitation
+
+Advisory Committee for the Blind of Pennsylvania
+
+State Workers’ Insurance Board (SWIB)
+
+Pennsylvania Labor Relations Board
+
+Minimum Wage Advisory Board
+
+L&I Early Learning Center - Request for Proposal (RFP)
+
+File a Fraud Report
+
+About Us
+
+Past Secretaries of L&I
+
+Boards
+
+Guide to Services
+
+Federal Correspondence
+
+Contact L&I
+
+Contact Unemployment Compensation
+
+Agencies
+
+Department of Labor and Industry
+
+Programs and Services
+
+Labor Management Relations
+
+Bureau of Occupational and Industrial Safety
+
+Uniform Construction Code
+
+Contractor Licensing
+
+Contractor Licensing
+
+&nbsp;</h1>\r\n<p>The Commonwealth of Pennsylvania currently has no licensure or certification requirements for most construction contractors (or their employees).</p>\r\n<p>Please note the following regarding state and local requirements pertaining to certain contractors (and their employees).</p>\r\n<h3><b>MANUFACTURED HOUSING INSTALLERS (Certification):</b></h3>\r\n<p>The Pennsylvania Manufactured Housing Improvement Act (Act 158 of 2004) requires that all manufactured homes installed in the Commonwealth be subject to certain provisions of the law and regulations that are intended to assure proper installation of every manufactured home. If you have questions about this program, please visit Pennsylvania's Department of Community &amp; Economic Development <a href=\"https://dced.pa.gov/housing-and-development/manufactured-housing/\">'Manufactured Housing'</a> web pages for information.</p>\r\n<h3><b>HOME IMPROVEMENT CONTRACTORS (Registration):</b></h3>\r\n<p>On July 1, 2009, the Home Improvement Consumer Protection Act (Senate Bill 100) took effect. This law requires most home improvement contractors to register with the Pennsylvania Attorney General’s Office. Additionally, these contractors must maintain minimum insurance coverage and utilize contracts that comply with a number of consumer protection requirements specified in this law. The Attorney General’s Bureau of Consumer Protection is responsible for enforcement of these requirements. If you have questions about this contractor registration program, please call 717- 772-2425 or click on the following link for web-based information:</p>\r\n<p><a href=\"https://www.attorneygeneral.gov/resources/home-improvement-contractor-registration/\">Home Improvement Contractor Registration</a></p>\r\n<h3><b>CRANE OPERATORS (Licensure):</b></h3>\r\n<p>The Crane Operator Licensure Act (Act 100 of 2008; HB 647) was signed into law in 2008. This act establishes a Crane Operators Board and licensure requirements for crane operators. The Bureau of Professional and Occupational Affairs at the PA Department of State administers this licensure program. Here are various means that crane operators can contact the Bureau:</p>\r\n<p>State Board of Crane Operators<br>\r\nP.O. Box 2649<br>\r\nHarrisburg, PA 17105-2649<br>\r\n<br>\r\nPhone: (717) 783-1404<br>\r\nFax: (717) 705-5540<br>\r\nE-mail: <a href=\"mailto:RA-CraneOperators@pa.gov\">RA-CraneOperators@pa.gov</a></p>\r\n<h3><b>ASBESTOS AND LEAD REMOVAL (Certification):</b></h3>\r\n<p>In order to comply with federal mandates, the State of Pennsylvania certifies contractors and workers that perform asbestos and lead removal services. These certifications are issued by the Certification, Accreditation and Licensing Division at the Department of Labor and Industry. If you have questions about asbestos or lead certification, please call 717-772-3396, email <a href=\"mailto:calbois@pa.gov\">CALBOIS@pa.gov</a>, or click on one of the following links for web-based information:</p>\r\n<p><a href=\"/content/copapwp-pagov/en/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/asbestos-occupations.html\">Asbestos Certification</a><br>\r\n<a href=\"/content/copapwp-pagov/en/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/lead-occupations.html\">Lead Certification</a></p>\r\n<h3><b>MUNICIPAL CERTIFICATION AND LICENSURE:</b></h3>\r\n<p>Some of Pennsylvania’s 2,562 municipalities have established local licensure or certification requirements for contractors or construction trades people. Typically, these requirements pertain to home improvement contractors, electrical contractors (or electricians), and plumbing contractors (or plumbers). Since the Commonwealth has no jurisdiction in this matter, the Department maintains no records concerning municipalities that have established licensure or certification requirements. This information can only be obtained by contacting the municipality where construction work will occur.</p>\r\n"}}">
+
+The Commonwealth of Pennsylvania currently has no licensure or certification requirements for most construction contractors (or their employees).
+
+Please note the following regarding state and local requirements pertaining to certain contractors (and their employees).
+
+MANUFACTURED HOUSING INSTALLERS (Certification):
+
+The Pennsylvania Manufactured Housing Improvement Act (Act 158 of 2004) requires that all manufactured homes installed in the Commonwealth be subject to certain provisions of the law and regulations that are intended to assure proper installation of every manufactured home. If you have questions about this program, please visit Pennsylvania's Department of Community & Economic Development 'Manufactured Housing' web pages for information.
+
+HOME IMPROVEMENT CONTRACTORS (Registration):
+
+On July 1, 2009, the Home Improvement Consumer Protection Act (Senate Bill 100) took effect. This law requires most home improvement contractors to register with the Pennsylvania Attorney General’s Office. Additionally, these contractors must maintain minimum insurance coverage and utilize contracts that comply with a number of consumer protection requirements specified in this law. The Attorney General’s Bureau of Consumer Protection is responsible for enforcement of these requirements. If you have questions about this contractor registration program, please call 717- 772-2425 or click on the following link for web-based information:
+
+Home Improvement Contractor Registration
+
+CRANE OPERATORS (Licensure):
+
+The Crane Operator Licensure Act (Act 100 of 2008; HB 647) was signed into law in 2008. This act establishes a Crane Operators Board and licensure requirements for crane operators. The Bureau of Professional and Occupational Affairs at the PA Department of State administers this licensure program. Here are various means that crane operators can contact the Bureau:
+
+State Board of Crane Operators
+
+P.O. Box 2649
+
+Harrisburg, PA 17105-2649
+
+Phone: (717) 783-1404
+
+Fax: (717) 705-5540
+
+E-mail: RA-CraneOperators@pa.gov
+
+ASBESTOS AND LEAD REMOVAL (Certification):
+
+In order to comply with federal mandates, the State of Pennsylvania certifies contractors and workers that perform asbestos and lead removal services. These certifications are issued by the Certification, Accreditation and Licensing Division at the Department of Labor and Industry. If you have questions about asbestos or lead certification, please call 717-772-3396, email CALBOIS@pa.gov , or click on one of the following links for web-based information:
+
+Asbestos Certification
+
+Lead Certification
+
+MUNICIPAL CERTIFICATION AND LICENSURE:
+
+Some of Pennsylvania’s 2,562 municipalities have established local licensure or certification requirements for contractors or construction trades people. Typically, these requirements pertain to home improvement contractors, electrical contractors (or electricians), and plumbing contractors (or plumbers). Since the Commonwealth has no jurisdiction in this matter, the Department maintains no records concerning municipalities that have established licensure or certification requirements. This information can only be obtained by contacting the municipality where construction work will occur.
+
+Return to top
+
+Proudly founded in 1681 as a place of tolerance and freedom.
+
+Commonwealth of Pennsylvania Social Media Follow on Facebook
+
+Commonwealth of Pennsylvania Social Media Follow on X
+
+Commonwealth of Pennsylvania Social Media Follow on Bluesky
+
+Commonwealth of Pennsylvania Social Media Follow on Threads
+
+Commonwealth of Pennsylvania Social Media Follow on Instagram
+
+Commonwealth of Pennsylvania Social Media Follow on TikTok
+
+Commonwealth of Pennsylvania Social Media Follow on YouTube
+
+Commonwealth of Pennsylvania Social Media Follow on Flickr
+
+Commonwealth of Pennsylvania Social Media Follow on WhatsApp
+
+Top services
+
+Register to Vote
+
+Find a DMV
+
+Get a Birth Certificate
+
+Join the Veterans Registry
+
+PAyback
+
+PA.gov
+
+Careers & Internships
+
+PennWatch
+
+Right-to-Know Law
+
+Copyright © 2026 Commonwealth of Pennsylvania. All rights reserved.
+
+Accessibility
+
+Privacy & Disclaimers
+
+Translation Disclaimer
+
+Security
+
+Social Media Policy & Disclaimer
+=== END SOURCE TEXT ===
+
+Extract every fact relevant to the topics. Output a JSON array. Each element:
+{"fact": "<one-sentence fact in plain language>", "quote": "<verbatim continuous excerpt from the SOURCE TEXT above that supports this fact>", "topic": "<licenses|permits|process|red-flags|checklist>"}
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the SOURCE TEXT above. Do not edit, do not merge fragments from different places, do not fix typos. Trimming leading/trailing whitespace is fine.
+- The fact must be fully derivable from the quote alone.
+- Include legal thresholds exactly as stated: dollar limits, hour requirements, time limits, deadlines.
+- Government/administrative fees and insurance minimums stated by the source ARE in scope. What a contractor charges customers is NOT.
+- Prefer facts a homeowner or hiring party would need: who licenses, who permits, how to verify, what changes, deadlines.
+- If the source contains no relevant facts, output [].
+Output ONLY the JSON array. No markdown, no commentary.

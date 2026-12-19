@@ -1,0 +1,1 @@
+{"id": "audit-site-process", "type": "audit", "model": "qwen38-27b", "thinking": true, "max_tokens": 16000, "temperature": 0.3, "prompt_file": "jobs/prompts/audit-site-process.txt", "out": "jobs/audit/audit-site-process.out", "notes": "", "queued_ts": 1797708095}

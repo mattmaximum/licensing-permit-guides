@@ -187,9 +187,20 @@
    "result": "cycles/013-result.md",
    "delegations": 2,
    "ended": "2026-12-19T16:55:08Z"
+  },
+  {
+   "n": 14,
+   "type": "improve",
+   "target": "hvac-fl+roofing-fl plain-language (worst page each)",
+   "delta_achieved": true,
+   "delta_note": "roof permits 3->1 (site 10->8); hvac index 2->1 (site 9->8)",
+   "scorecard": "cycles/014-after-{hvac,roof}.json",
+   "result": "cycles/014-result.md",
+   "delegations": 2,
+   "ended": "2026-12-19T16:58:39Z"
   }
  ],
- "improve_cycles_done": 7,
+ "improve_cycles_done": 8,
  "explore_cycles_done": 2,
  "improve_since_last_explore": 4,
  "last_consecutive_no_delta": 0,
@@ -269,5 +280,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T16:55:08Z"
+ "updated": "2026-12-19T16:58:39Z"
 }

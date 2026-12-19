@@ -1,0 +1,52 @@
+[
+  {
+    "fact": "Trade Licenses in Pittsburgh are issued to individuals rather than companies to verify their qualifications for performing trade work.",
+    "quote": "Trade Licenses are issued for the purpose of verifying an individual's qualifications for performing trade work. Trade Licenses are issued to individuals , not to companies.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The City of Pittsburgh requires an Electrical Trade License to perform electrical work within the city limits.",
+    "quote": "The City of Pittsburgh requires an Electrical Trade License to perform electrical work within the City of Pittsburgh.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Applicants for a new Electrical Trade License must provide a valid government-issued photo ID, proof of passing a certified standardized test, and documentation of at least six years of combined experience and education.",
+    "quote": "New Licensees:\n\nValid Government Issued Photo ID\n\nA copy of proof of passing the certified standardized test ( details below ).\n\nA resume or documentation establishing a minimum of six (6) years of a combination of experience and education.",
+    "topic": "process"
+  },
+  {
+    "fact": "Renewing an Electrical Trade License requires a valid government-issued photo ID and proof of completing eight hours of Continuing Education Units within the previous twelve months from the renewal date.",
+    "quote": "Renewal:\n\nValid Government Issued Photo ID\n\nProof of completing eight (8) hours of Continuing Education Units within the previous twelve (12) months from the license renewal date.",
+    "topic": "process"
+  },
+  {
+    "fact": "All license applications for Pittsburgh trade licenses must be submitted through the OneStopPGH platform or in person at the OneStopPGH counter located at 412 Boulevard of the Allies.",
+    "quote": "All license applications must be submitted through the OneStopPGH platform linked here , or in-person at the OneStopPGH counter at 412 Boulevard of the Allies.",
+    "topic": "process"
+  },
+  {
+    "fact": "The National Standard Master Electrical Exam version T16 references the 2020 Edition of the National Electrical Code and Ugly's Electrical References.",
+    "quote": "The National Standard Master Electrical - T16\n\nExam references the NFPA 70®: National Electrical Code® (NEC®), 2020 Edition; and Ugly's Electrical References (any edition).",
+    "topic": "process"
+  },
+  {
+    "fact": "The National Standard Master Electrical Exam version G16 references the 2017 Edition of the National Electrical Code and Ugly's Electrical References.",
+    "quote": "The National Standard Master Electrical - G16\n\nExam references the NFPA 70®: National Electrical Code® (NEC®), 2017 Edition; and Ugly's Electrical References (any edition).",
+    "topic": "process"
+  },
+  {
+    "fact": "The National Standard Master Electrical Exam version F16 references the 2014 Edition of the National Electrical Code and Ugly's Electrical References.",
+    "quote": "The National Standard Master Electrical - F16\n\nExam references the NFPA 70®: National Electrical Code® (NEC®), 2014 Edition; and Ugly's Electrical References (any edition).",
+    "topic": "process"
+  },
+  {
+    "fact": "The Department of Permits, Licenses, and Inspections accepts all exam versions that meet the requirement through the ICC, provided the applicant chooses the version covering the most recent code year adopted by the Pennsylvania Uniform Construction Code.",
+    "quote": "PLI will accept all exam versions that meet the requirement through the ICC; the applicant should choose the exam that covers the most recent code year adopted by the Pennsylvania Uniform Construction Code (“UCC”).",
+    "topic": "process"
+  },
+  {
+    "fact": "The Department of Permits, Licenses, and Inspections will also accept previous versions of the electrical exam or a passing score letter from a Pittsburgh-proctored exam for evaluation by the License Officer.",
+    "quote": "PLI will also accept previous versions of this exam, or a passing score letter from the Pittsburgh-proctored exam , to be evaluated by the License Officer.",
+    "topic": "process"
+  }
+]

@@ -1,0 +1,518 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: site/permits.html (published at https://mattmaximum.github.io/licensing-permit-guides/site/permits.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Permits for plumbing work are issued by the local city or county permit office, not by the state licensing board. The Texas State Board of Plumbing…">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/site/permits.html">
+  <title>Permits — Texas Plumbing Licensing &amp; Permit Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Texas Plumbing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Plumbing Permits in Texas: When a Permit Is Needed and How to Pull One</h1>
+
+    <section aria-labelledby="who-issues">
+      <h2 id="who-issues">Who issues plumbing permits?</h2>
+      <p>Permits for plumbing work are issued by the local city or county permit office, not by the state licensing board. The Texas State Board of Plumbing Examiners (TSBPE) licenses people, but it does not issue work permits. For example, the City of Austin Development Services Department (DSD) lists various stand-alone plumbing trade permits on its <a href="https://www.austintexas.gov/development-services/types-permits">types of permits page</a>.</p>
+      <p>Plumbing permitting is administered locally, with cities running their own permit and inspection programs. Rules and requirements differ by jurisdiction, as illustrated in the <a href="#other-metros">examples for other major Texas metros</a> below.</p>
+    </section>
+
+    <section aria-labelledby="austin-example">
+      <h2 id="austin-example">Worked example: City of Austin</h2>
+      <p>The City of Austin Development Services Department (DSD) lists the following stand-alone plumbing trade permits: Plumbing Repairs, Plumbing Change Out, Plumbing Auxiliary Water, Plumbing Irrigation, Plumbing Service Line, Plumbing New Construction in ETJ, Plumbing Repairs in ETJ, and Grease Interceptor Replacement. You can review these on the <a href="https://www.austintexas.gov/development-services/types-permits">Austin DSD types of permits page</a>.</p>
+      <p>Austin requires contractor registration before applying for these permits, as noted on the <a href="https://www.austintexas.gov/development-services/types-permits">Austin DSD types of permits page</a>.</p>
+      <p>An Interior Remodel building permit is required in Austin if changes affect structural components and/or plumbing fixtures are new or relocated. This rule is detailed on the <a href="https://www.austintexas.gov/development-services/types-permits">Austin DSD types of permits page</a>.</p>
+      <p>Austin offers a "Do I Need A Permit?" interactive tool to help determine whether a project needs a permit, available on the <a href="https://www.austintexas.gov/development-services/types-permits">Austin DSD types of permits page</a>.</p>
+      <p>For permit questions, you can contact Austin DSD at 512-978-4000 during business hours, as listed on the <a href="https://www.austintexas.gov/development-services/types-permits">Austin DSD types of permits page</a>.</p>
+    </section>
+
+    <section aria-labelledby="other-metros">
+      <h2 id="other-metros">Permit programs in other major Texas metros</h2>
+      <ul>
+        <li>Houston: The <a href="https://www.houstontx.gov/business/plan/permits-inspections">City of Houston Business Portal's Permits and Inspections page</a> says licensed and registered contractors may apply for certain permits online, such as plumbing, electrical, and mechanical trade permits; the city also publishes a fee schedule for permit, license, and registration fees, and construction work requiring a permit is subject to inspection.</li>
+        <li>Dallas: The <a href="https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx">City of Dallas Permitting &amp; Inspections page</a> (Building Inspection) announces that effective June 1, 2026, all commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections, and plumbing and mechanical final inspections must be scheduled together.</li>
+        <li>San Antonio: The <a href="https://docsonline.sanantonio.gov/FileUploads/dsd/Plumbing_App09.pdf">City of San Antonio</a> publishes an official Plumbing, Gas &amp; Sewer Permit Application form (PDF) for its Development Services Department.</li>
+      </ul>
+      <p>Requirements differ by jurisdiction, so confirm with the local permit office before work starts.</p>
+    </section>
+
+    <section aria-labelledby="how-to-pull">
+      <h2 id="how-to-pull">How to pull a permit</h2>
+      <p>While specific procedures vary, here are general steps to consider when planning plumbing work:</p>
+      <ol>
+        <li>Find your local building or permit office. This is typically part of your city or county government.</li>
+        <li>Ask whether your specific job needs a permit. Describe the scope of work clearly to the permit office staff.</li>
+        <li>Follow that office's application steps. This may include submitting plans, paying fees, and scheduling inspections.</li>
+        <li>Note that the contractor may handle permitting on your behalf. If so, confirm this arrangement in writing to ensure everyone understands who is responsible for obtaining the permit.</li>
+      </ol>
+    </section>
+
+    <aside class="callout" role="note">
+      <h2>Important</h2>
+      <p>Requirements differ by city and county. Always confirm with your local permit office before work starts to ensure you are following the correct local rules.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: site-permits-01
+  page text: "Permits for plumbing work are issued by the local city or county permit office, not by the state licensing board. The Texas State Board of Plumbing Examiners (TSBPE) licenses people, but it does not issue work permits. For example, the City of Austin Development Services Department (DSD) lists various stand-alone plumbing trade permits on its types of permits page ."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits
+  audit verdict: PARTIAL
+  audit quote: "Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related"
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-permits-02
+  page text: "The City of Austin Development Services Department (DSD) lists the following stand-alone plumbing trade permits: Plumbing Repairs, Plumbing Change Out, Plumbing Auxiliary Water, Plumbing Irrigation, Plumbing Service Line, Plumbing New Construction in ETJ, Plumbing Repairs in ETJ, and Grease Interceptor Replacement. You can review these on the Austin DSD types of permits page ."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits
+  audit verdict: PARTIAL
+  audit quote: "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require a formal review by plan review staff."
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-permits-03
+  page text: "Austin requires contractor registration before applying for these permits, as noted on the Austin DSD types of permits page ."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits
+  audit verdict: PARTIAL
+  audit quote: "You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register."
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-permits-04
+  page text: "An Interior Remodel building permit is required in Austin if changes affect structural components and/or plumbing fixtures are new or relocated. This rule is detailed on the Austin DSD types of permits page ."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits
+  audit verdict: UNSUPPORTED
+  audit quote: "NONE"
+  reason: no quote provided
+- claim_id: site-permits-08
+  page text: "Dallas: The City of Dallas Permitting & Inspections page (Building Inspection) announces that effective June 1, 2026, all commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections, and plumbing and mechanical final inspections must be scheduled together."
+  cited hrefs: https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx
+  audit verdict: MISSING-CONDITION
+  audit quote: "Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final insp"
+  reason: verdict requires correction
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### src-local-plumbing-permit.html
+URL: https://www.austintexas.gov/development-services/types-permits
+Types of Permits | Austin Development Services | AustinTexas.gov
+
+Skip to main content
+
+Call 3-1-1
+
+Translate
+
+Select your language
+English Español Français Kiswahili Tiếng Việt اردو العربية پښتو नेपाली हिंदी မြန်မာ ትግርኛ 简体中文 繁體中文 한국어
+
+Menu Home
+
+Services
+
+Departments
+
+Living in Austin Housing Homeowner resources
+Renter resources
+Affordable housing
+Home repair programs
+
+Utility and waste Trash, recycling, and composting
+Collection schedule
+Pay a utility bill
+Austin Energy
+Austin Water
+
+Public Health Immunizations
+Health screening services
+Disease prevention
+Senior services hub
+
+Public Safety Austin Police
+Austin Fire
+Austin Municipal Court
+Emergency preparedness
+
+Pets and animals Austin Animal Services
+Volunteer at Animal Center
+Animal protection
+
+Business support Starting a business
+Small business resources
+Permits and regulations Permits
+Inspections
+City code and ordinances
+Plan review
+
+Doing business with the City City contracts
+Small and minority business resources
+Economic Development
+Taxes
+Green business and sustainability
+
+Around town Events
+Parks and recreation Parks
+Pools and splash pads
+Golf ATX
+Recreation centers and programs
+
+Austin Public Library
+Arts and culture Museums and cultural centers
+Cultural arts funding
+Public art
+Music and entertainment
+
+Transportation Austin-Bergstrom International Airport
+Bike map
+Street maintenance map
+Urban trails
+CapMetro
+
+Public records Open public data portal
+Submit a public information request
+
+City government City Council
+Boards and commissions
+City Manager's office
+Find your district
+
+Get involved Ways to participate
+Join a board or commission
+Attend a City Council meeting
+Volunteer
+
+Contact the City
+
+Search
+
+Sort:
+Relevance A - Z Z - A
+
+Publish Date
+
+Min
+
+Max
+
+Popular Searches
+
+Adopt a pet
+
+Pay online
+
+Austin Development Services
+Browse this department:
+-Select-
+
+Home
+
+Directory of Services
+
+Permits
+
+Inspections
+
+Codes, Resources, Tools
+
+Forms and Applications
+
+Contact
+
+Austin Development Services
+Types of Permits
+
+Types of Permits
+
+Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits. View the list of development-related permits to learn more information about each, including how to apply. For a list of work that does not require a permit, visit Work Exempt from Building Permits .
+The City of Austin Permitting and Development Center (PDC) offers appointments to help answer some of your development and permitting questions. Please visit our Appointments webpage to schedule a virtual or in-person appointment or to see a list of walk-in appointment types. Appointments are not available for all permitting and development services.
+Austin Development Services offers several services and permit types as walk-in, in-person services at the PDC .
+For a list of select permits that can be applied for through the AB+C Portal, visit the Austin Build + Connect (AB+C) webpage.
+If you are a homeowner or small business owner and need help navigating the development process, visit our Development Process Team .
+The " Do I Need A Permit? " interactive tool can help you determine if your project requires a permit and your next steps based on your jurisdiction, property type, and permitting needs.
+Call our new phone line at 512-978-4000 to reach DSD during business hours.
+
+Please note: The permits listed on this page or in each section may not encompass all permits required for your project. Additional permits may be required depending on the nature of your project and its location. If you have suggestions for this page or see information that needs to be updated, please notify DSD Communications .
+Alcoholic Beverage Permits Name
+Description
+How to Apply
+
+Alcoholic Beverage
+Certification from the City is required on a Texas Alcoholic Beverage Commission application in order to obtain a license to sell alcoholic beverages at a place of business located in the City of Austin.
+Email the completed application to DSDZoningSitePlan@austintexas.gov
+
+BYOB Permit
+Required when an establishment not licensed or permitted by the Texas Alcoholic Beverage Commission allows its patrons to bring their own alcoholic beverages onto the premises for consumption.
+Email completed application to DSDZoningSitePlan@austintexas.gov
+
+Austin Center for Events (Special Events) Permits Name
+Description
+How to Apply
+
+Special Event
+Required to conduct, manage, or operate a special event that:
+Has 50 or more attendees per day at a city facility (other than the Austin Convention Center, Long Center, City Hall, or Palmer Event Center)
+Impacts a city sidewalk, alley, walkway, or other City public right-of-way
+
+OR
+Is temporary, has 50 or more attendees per day, inconsistent with the permanent land use or occupancy level to which the property has been legally permitted, and includes one of the following: set up of temporary structures, including, but not limited to, tents, stages, or fences
+use of sound equipment in an area not fully enclosed by permanent, solid walls and roof
+providing food or beverages, including alcohol
+
+AB+C Portal
+
+Right-of-Way Street Event
+See Right-of-Way Management Permits
+
+Temporary Use
+See Temporary Use Permit
+
+Austin Fire Permit Name
+Description
+How to Apply
+
+Hazardous Materials Storage (Above Ground)
+Required for all businesses that are storing or using hazardous materials above ground.
+HazMat Permit
+
+Austin Public Health Permit Name
+Description
+How to Apply
+
+Pool, Spa, Public Interactive Water Feature, and Fountain
+Required to operate a public pool, semi-public pool, competitive event pool, therapy pool, spa, public interactive feature, or fountain (splash pad) in the City of Austin, Travis County, and Contracted Municipalities.
+AB+C Portal
+
+Austin Transportation and Public Works (Right-of-Way, Event and Banner) Permits Name
+Description
+How to Apply
+
+Driveways
+Required for new, modification, repair, or demolition of curb, gutter, or driveway approach (apron) in the right-of-way.
+AB+C Portal
+
+Excavation
+Required for any kind of excavation (removing or otherwise disturbing soil).
+AB+C Portal
+
+Lamppost Banner
+Required for vertical banners installed on streetlight lampposts in defined districts Downtown and around Austin.
+Lamppost Banner Application Portal
+
+Over-the-Street Banner
+Required for banners installed on high-visibility roadways.
+Street Banner Application Portal
+
+Right-of-Way Film
+Required for performing student or commercial filming activities in the right-of-way, including b-roll footage, still photography, blocking, directing, impeding, or rerouting of any/all traffic modes.
+AB+C Portal
+
+Right-of-Way Parking Space
+Required for temporarily loading or unloading non-construction materials or placing a temporary storage device in the right-of-way.
+AB+C Portal
+
+Right-of-Way Street Event
+Required for events requiring the use of City of Austin Right-of-Way (streets, sidewalks, parking spaces, bridges, alleys, and any public easements).
+AB+C Portal
+
+Right-of-Way Vendor
+Required for performing stationary vending (sell, offer for sale, exchange, or take orders for merchandise) at a specific location in the right-of-way.
+AB+C Portal
+
+Sidewalks
+Required for new, modification, repair, or demolition of sidewalk in the right-of-way.
+AB+C Portal
+
+Sidewalk Cafes and Street Patios
+Required for businesses that would like to place a temporary seating area or other activities on the sidewalk or parking spaces in front of your building.
+AB+C Portal
+
+Temporary Use of Right-of-Way (TURP)
+Required for any above-ground construction (such as building repairs) that requires closing or barricading a portion of the right-of-way.
+AB+C Portal
+
+Valet Parking
+Required for performing valet operations (temporary zone, permanent zone, or serving as an Operator) in the right-of-way.
+AB+C Portal
+
+Walkway
+Required for the new construction, modification, repair, or demolition of a walkway intersecting with the right-of-way.
+AB+C Portal
+
+Austin Water Permits Name
+Description
+How to Apply
+
+On-Site Sewage Facilities (Septic Tanks)
+Required for On-Site Sewage Facilities (septic tanks) located within the City of Austin full purpose jurisdiction and annexed areas.
+Email completed documents to OSSF
+
+Wastewater Discharge Permits
+Required to discharge any industrial wastewater into the City's wastewater collection system. The City issues different permits based on the nature of the business and the volume and characteristics of the wastewater to be discharged.
+Contact the Pretreatment Program office as soon as possible at 512-972-1060 (option #5) and mail the completed application to:
+City of Austin / Austin Water – Utility Compliance Services Division / Office of Industrial Waste
+3907 S. Industrial Drive, Suite 100
+Austin, TX 78744-1070
+
+Water/Wastewater Tap
+Required for:
+Permanent water and/or wastewater service and the installation of a permanent water meter
+Permanent installation of a reclaimed water service line and meter
+Temporary hydrant-mounted water meter
+Temporary truck-mounted water meter
+
+AB+C Portal
+
+Commercial Building and Trade Permits Name
+Description
+How to Apply
+
+Annual Permit
+This stand-alone permit does not require formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+Stand-Alone Building Permit Web Form
+
+Boat Dock
+Required for new boat docks or to modify, repair, or demolish existing boat docks under or next to the water in Lake Austin, Lady Bird Lake, or Lake Walter E. Long. Requires an approved site plan or site plan exemption.
+Commercial Building Permit Web Form
+
+Building Permit
+Required to erect, construct, enlarge, alter, repair, improve, or convert any building or structure within the City's zoning jurisdiction or in a Municipal Utility District (MUD) if the consent agreement between the MUD and the City requires insurance of a permit prior to construction.
+Commercial Building Permit Web Form
+
+Demolition
+Required for all total demolitions and qualifying partial demolitions that remove more than half of exterior walls.
+Commercial Total Demolition Permit Web Form
+
+Driveway/Sidewalk
+See Right-of-Way Management Permits
+
+Electrical Auxiliary Power (inside City)
+Required for any generation facility that interfaces with Austin Energy's distribution system and is in their service area.
+Commercial Building Permit Web Form
+
+Electrical Auxiliary Power in ETJ
+This stand-alone permit is for electrical auxiliary power work in the ETJ that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical New Construction in ETJ
+This stand-alone permit is for electrical new construction work in the ETJ that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+Stand-Alone Trade Permit Web Form
+
+Electrical Repairs
+This stand-alone permit is for electrical repair work that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Special Inspections
+This stand-alone permit is for electrical special inspections that do not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Temporary Loop
+This stand-alone permit is for an electrical temporary loop that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Upgrade
+This stand-alone permit is for electrical upgrade work that does not require a formal review by 
+[...truncated]
+
+### official-dallas-permits.html
+URL: https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx
+Permitting & Inspections
+
+default
+
+Page Content
+​​Plan Review & Field Service Inspections Homepage
+
+Permitting is is responsible for ensuring construction meets all applicable City Codes and ​regulations.
+
+​
+Plumbing Inspection Update!
+Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.
+This requirement is being implemented to improve inspection efficiency, reduce duplicate site visits, and maximize available inspection resources. Due to current staffing shortages among plumbing and mechanical inspectors across all districts, coordinating these inspections will help ensure timely service and better allocation of inspection staff.
+
+Commercial
+
+Residential
+
+DallasNow
+
+Commercial Dashboard
+Residential Dashboard
+
+Pre-Development
+Q-Team
+Engineering
+Fire Protection
+Forms
+Certificate of Occupancy
+
+FAQS
+
+View All FAQs
+
+When is a building permit needed and where can I get one?
+Can I get a permit at a Building Inspection District Office?
+What model codes are currently adopted?
+What are the Fees for Fire Alarm Plans Review?
+How do I register with the City as a Fire Sprinkler Contractor?
+What are the fees for fire sprinkler permits?
+
+DallasNow
+
+All permits are submitted through DallasNow
+Visit DallasNow
+
+Resources
+
+View All Resources
+
+Building Construction Code
+Development Code
+Code Interpretation
+Inspection Code Directory
+City Code
+SB 840 & 15 Screening Form/General Info
+
+How Are We Doing?
+We welcome you to share your feedback and would like to hear about your customer service experience with our staff.
+
+Take the Customer Service Feedback Survey
+
+Title
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

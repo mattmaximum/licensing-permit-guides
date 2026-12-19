@@ -1,0 +1,12 @@
+{
+ "id": "c102-fix-hvac-fl-permits",
+ "type": "rewrite",
+ "model": "qwen38-27b",
+ "thinking": false,
+ "max_tokens": 6000,
+ "temperature": 0.3,
+ "prompt_file": "/home/hermes/overnight-licensing-site/jobs/prompts/c102-fix-hvac-fl-permits.txt",
+ "out": "jobs/audit/c102-fix-hvac-fl-permits.out",
+ "notes": "",
+ "queued_ts": 1797715973
+}

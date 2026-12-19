@@ -1,0 +1,13 @@
+{
+ "id": "audit-site-process",
+ "status": "ok",
+ "latency_s": 1081.9,
+ "chars": 1103,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 12954,
+ "ts": "2026-12-19T21:22:48Z"
+}

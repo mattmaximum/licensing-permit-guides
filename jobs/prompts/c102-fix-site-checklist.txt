@@ -1,0 +1,889 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: site/checklist.html (published at https://mattmaximum.github.io/licensing-permit-guides/site/checklist.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Six checks drawn from the official sources linked below; informational only, not legal advice.">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/site/checklist.html">
+  <title>Before you hire — checklist — Texas Plumbing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .checklist {
+      list-style: none;
+      counter-reset: check;
+      padding: 0;
+      margin: 1.5rem 0;
+      display: grid;
+      gap: 1rem;
+    }
+    .checklist li {
+      counter-increment: check;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      background: #fafbfc;
+    }
+    .checklist li::before {
+      content: counter(check) ".";
+      font-weight: 700;
+      margin-right: 0.5rem;
+      color: #57606a;
+    }
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .check-row input[type="checkbox"] {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      min-height: 24px;
+      cursor: pointer;
+      margin: 0;
+    }
+    .check-row label {
+      font-weight: 600;
+      font-size: 1.05rem;
+      cursor: pointer;
+    }
+    .why {
+      margin: 0.5rem 0 0.5rem 3.25rem;
+      color: #444;
+      font-size: 0.95rem;
+    }
+    .sources {
+      margin: 0.25rem 0 0 3.25rem;
+      font-size: 0.9rem;
+    }
+    .sources a {
+      color: #0969da;
+      text-decoration: underline;
+      margin-right: 0.5rem;
+    }
+    .progress {
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin: 1rem 0;
+      color: #1f2328;
+    }
+    .actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: 1.5rem 0;
+    }
+    .actions button {
+      padding: 0.6rem 1.2rem;
+      font-size: 1rem;
+      border: 1px solid #8c959f;
+      border-radius: 6px;
+      background: #f6f8fa;
+      cursor: pointer;
+    }
+    .actions button:hover {
+      background: #eaeef2;
+    }
+    input:focus,
+    a:focus,
+    button:focus {
+      outline: 3px solid #0969da;
+      outline-offset: 2px;
+    }
+    @media print {
+      .site-nav,
+      .actions,
+      .site-footer,
+      .progress {
+        display: none !important;
+      }
+      .check-row input[type="checkbox"] {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 16px;
+        height: 16px;
+        border: 2px solid #000;
+        border-radius: 2px;
+        background: #fff;
+        margin: 0;
+      }
+      .checklist li {
+        break-inside: avoid;
+        border-color: #999;
+        background: #fff;
+      }
+      .sources a {
+        color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Texas Plumbing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Before you hire: a printable checklist</h1>
+    <p>Six checks drawn from the official sources linked below; informational only, not legal advice.</p>
+
+    <p class="progress" id="progress" aria-live="polite">0 of 6 checks done</p>
+
+    <ol class="checklist">
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c1">
+          <label for="c1">Verify the plumber's license</label>
+        </div>
+        <p class="why">Look up the license/registration record before hiring.</p>
+        <p class="sources">Source: <a href="https://tsbpe.texas.gov/find-a-licenseregistration/">TSBPE license search</a></p>
+      </li>
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c2">
+          <label for="c2">Get the scope of work and estimate in writing</label>
+        </div>
+        <p class="why">Written details protect you if the job goes wrong; be wary of large upfront payments.</p>
+        <p class="sources">Source: <a href="https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams">Texas Attorney General home-improvement guidance</a></p>
+      </li>
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c3">
+          <label for="c3">Ask who pulls the permit</label>
+        </div>
+        <p class="why">The licensed plumber (or you, as owner-builder where allowed) should obtain the permit required for the work.</p>
+        <p class="sources">Sources: <a href="https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx">City of Dallas permitting &amp; inspections</a> <a href="https://www.houstontx.gov/business/plan/permits-inspections">City of Houston permits &amp; inspections</a></p>
+      </li>
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c4">
+          <label for="c4">Confirm inspection requirements</label>
+        </div>
+        <p class="why">Permitted plumbing work typically involves rough and final inspections.</p>
+        <p class="sources">Sources: <a href="https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx">City of Dallas permitting &amp; inspections</a> <a href="https://www.houstontx.gov/business/plan/permits-inspections">City of Houston permits &amp; inspections</a></p>
+      </li>
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c5">
+          <label for="c5">Watch for scam signs</label>
+        </div>
+        <p class="why">Cash-only demands, missing written contracts, and large deposits are warning signs.</p>
+        <p class="sources">Source: <a href="https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html">TDI contractor scam signs</a></p>
+      </li>
+      <li>
+        <div class="check-row">
+          <input type="checkbox" id="c6">
+          <label for="c6">Know how to file a complaint</label>
+        </div>
+        <p class="why">Complaints about licensed plumbers go to TSBPE.</p>
+        <p class="sources">Source: <a href="https://tsbpe.texas.gov/file-a-complaint/">TSBPE file a complaint</a></p>
+      </li>
+    </ol>
+
+    <div class="actions">
+      <button type="button" id="print-btn">Print this checklist</button>
+      <button type="button" id="reset-btn">Reset</button>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+  <script>
+    (function () {
+      var STORAGE_KEY = "hire-checklist-tx";
+      var boxes = Array.prototype.slice.call(document.querySelectorAll(".checklist input[type=checkbox]"));
+      var progress = document.getElementById("progress");
+
+      function readState() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function writeState(state) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function updateProgress() {
+        var done = boxes.filter(function (b) { return b.checked; }).length;
+        progress.textContent = done + " of 6 checks done";
+      }
+
+      function restore() {
+        var state = readState();
+        boxes.forEach(function (b) {
+          b.checked = !!state[b.id];
+        });
+        updateProgress();
+      }
+
+      boxes.forEach(function (b) {
+        b.addEventListener("change", function () {
+          var state = readState();
+          state[b.id] = b.checked;
+          writeState(state);
+          updateProgress();
+        });
+      });
+
+      document.getElementById("print-btn").addEventListener("click", function () {
+        window.print();
+      });
+
+      document.getElementById("reset-btn").addEventListener("click", function () {
+        boxes.forEach(function (b) { b.checked = false; });
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+        } catch (e) {}
+        updateProgress();
+      });
+
+      restore();
+    })();
+  </script>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: site-checklist-01
+  page text: "Verify the plumber's license Look up the license/registration record before hiring. Source: TSBPE license search"
+  cited hrefs: https://tsbpe.texas.gov/find-a-licenseregistration/
+  audit verdict: PARTIAL
+  audit quote: "Search by License Number"
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-checklist-03
+  page text: "Ask who pulls the permit The licensed plumber (or you, as owner-builder where allowed) should obtain the permit required for the work. Sources: City of Dallas permitting & inspections City of Houston permits & inspections"
+  cited hrefs: https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx, https://www.houstontx.gov/business/plan/permits-inspections
+  audit verdict: PARTIAL
+  audit quote: "Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits."
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-checklist-05
+  page text: "Watch for scam signs Cash-only demands, missing written contracts, and large deposits are warning signs. Source: TDI contractor scam signs"
+  cited hrefs: https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html
+  audit verdict: PARTIAL
+  audit quote: "Never pay the entire bill up front and be wary if a contractor asks for a large down payment."
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### src-tsbpe-license-search.html
+URL: https://tsbpe.texas.gov/find-a-licenseregistration/
+Select Search Type
+
+Logon
+
+Select Search Type
+
+Click on the type of search below to enter the search criteria.
+
+Press "Back" to return to the previous screen.
+
+Search by Name
+
+Search by Name for a Specified License Type
+
+Search by License Number
+
+Search by City
+
+Search by County
+
+© 2025 Tyler Technologies Version: 2.11.10.1046
+
+### official-dallas-permits.html
+URL: https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx
+Permitting & Inspections
+
+default
+
+Page Content
+​​Plan Review & Field Service Inspections Homepage
+
+Permitting is is responsible for ensuring construction meets all applicable City Codes and ​regulations.
+
+​
+Plumbing Inspection Update!
+Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.
+This requirement is being implemented to improve inspection efficiency, reduce duplicate site visits, and maximize available inspection resources. Due to current staffing shortages among plumbing and mechanical inspectors across all districts, coordinating these inspections will help ensure timely service and better allocation of inspection staff.
+
+Commercial
+
+Residential
+
+DallasNow
+
+Commercial Dashboard
+Residential Dashboard
+
+Pre-Development
+Q-Team
+Engineering
+Fire Protection
+Forms
+Certificate of Occupancy
+
+FAQS
+
+View All FAQs
+
+When is a building permit needed and where can I get one?
+Can I get a permit at a Building Inspection District Office?
+What model codes are currently adopted?
+What are the Fees for Fire Alarm Plans Review?
+How do I register with the City as a Fire Sprinkler Contractor?
+What are the fees for fire sprinkler permits?
+
+DallasNow
+
+All permits are submitted through DallasNow
+Visit DallasNow
+
+Resources
+
+View All Resources
+
+Building Construction Code
+Development Code
+Code Interpretation
+Inspection Code Directory
+City Code
+SB 840 & 15 Screening Form/General Info
+
+How Are We Doing?
+We welcome you to share your feedback and would like to hear about your customer service experience with our staff.
+
+Take the Customer Service Feedback Survey
+
+Title
+
+### official-houston-permits.html
+URL: https://www.houstontx.gov/business/plan/permits-inspections
+City of Houston eGovernment Center - Houston Business Portal - Plan a Business | City of Houston eGovernment Center
+
+Skip to main content
+
+Residents 311
+Animal Adoptions
+Trash/Recycling
+Health Department
+Housing
+Parks and Recreation
+Open Data
+Report Fraud/Waste
+View More Residents...
+
+Business Economic Development
+Permits/Building Codes
+Purchasing Division
+Business Opportunity
+View More Business...
+
+Visitors About Houston
+Calendar of Events
+Cultural Affairs
+Special Events Office
+Visitors/Tourism
+View More Visitors...
+
+Government Office of the Mayor Mayor's Divisions
+
+City Controller
+City Council
+Departments
+Agenda of City Council
+Boards/Commissions
+Code of Ordinances
+View More Govt...
+
+Services 311 Submit a 311 Request
+Check 311 Case Status
+
+Parking Citation
+Pay a Traffic Ticket
+Water Bills
+View More Services...
+
+Contact / Search
+
+Residents 311
+Animal Adoptions
+Trash/Recycling
+Health Department
+Housing
+Parks and Recreation
+Open Data
+Report Fraud/Waste
+View More Residents...
+
+Business Economic Development
+Permits/Building Codes
+Purchasing Division
+Business Opportunity
+View More Business...
+
+Visitors About Houston
+Calendar of Events
+Cultural Affairs
+Special Events Office
+Visitors/Tourism
+View More Visitors...
+
+Government Office of the Mayor Mayor's Divisions
+
+City Controller
+City Council
+Departments
+Agenda of City Council
+Boards/Commissions
+Code of Ordinances
+View More Govt...
+
+Services 311 Submit a 311 Request
+Check 311 Case Status
+
+Parking Citation
+Pay a Traffic Ticket
+Water Bills
+View More Services...
+
+Contact / Search
+
+Houston Business Portal
+Plan a Business
+
+Houston Business Portal > Plan a Business > Permits and Inspections
+
+Layout Canvas
+
+Houston Business Portal
+Plan a Business: Permits and Inspections
+
+Hou Permitting Center | Tips for Applying for Permits | Resources
+
+HOUSTON PERMITTING CENTER
+
+The Houston Permitting Center , located in downtown Houston, provides a centralized location for the issuance of a majority of City of Houston permits and licenses, including building, commercial, fire, and food dealers permits.
+
+City Fee Schedule
+
+The City fee schedule displays all permit, license, and registration fees established by authority of the City of Houston Code of Ordinances. Visit the City of Houston Fee Schedule web page to review all fees.
+
+Building Permits
+
+The Building Code Enforcement enforces the City of Houston Construction Codes for both residential and commercial construction.
+
+Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits. Additionally, customers may schedule inspections, view inspection history, check the status of submitted plans, and search for permits sold within the last three years.
+
+Visit the Building Code Enforcement Home Page.
+
+Inspections & Certificates of Occupancy
+
+The building code states that "All construction or work for which a permit is required shall be subject to inspection by the building official and all such construction or work shall remain accessible and exposed for inspection purposes until approved by the building official".
+
+A Certificate of Occupancy must be obtained before a commercial building or an individual lease space within a commercial building may be occupied, or if changes to an existing occupancy classification are made. If no Certificate of Occupancy is posted the owner or agent may be given a 10-day notice to make an application and pay inspection fees. If the owner or agent fails to comply, citations may be issued each day until the application is made and fees are paid.
+
+Visit the Inspections of Certificates of Occupancy page
+
+Back to Top
+
+TIPS ON APPLYING FOR PERMITS
+
+Start Early
+
+Apply well in advance of the date you wish to start any business activity that may require a license. It can take time to get a license or permit issued, especially if you need a permit that requires inspections or approvals from multiple City departments (e.g., Public Works, Solid Waste, Fire, Planning, ARA) or qualifying professional exams.
+
+Take Steps in the Right Order
+
+Knowing what is required to obtain the permits you need will save time, money and aggravation. For example, know what documents you will need to submit with the application and prepare them in advance. If the permit you need requires multiple agency approvals or both City and State approvals, you should get them in the order indicated.
+
+Know the Rules
+
+It is your responsibility to become familiar with the laws, rules, regulations and administrative procedures that affect the operation of your business. Not every business activity is “licensed”, meaning your business activities could be regulated by a government agency even though you don’t actually receive a permit or license to operate.
+
+Back to Top
+
+Find additional permitting resources below:
+
+Harris County Engineering Department Permits Division
+
+City of Houston Fair Housing Information
+
+Do you need additional advice or guidance? These organizations may be able to assist you:
+
+Building Code Enforcement
+
+Plan A Business Links
+
+Choose a Business Structure
+
+Choose a Location
+
+Create a Business Plan
+
+Employees
+
+Finance Your Business
+
+Permits and Inspections
+
+Business Portal Links
+
+Houston Business Portal
+
+Plan a Business
+
+Start a Business
+
+Manage a Business
+
+Grow a Business
+
+Resources
+
+Contact City Hall
+
+City Hall
+
+901 Bagby, Second Floor
+
+Houston, TX 77002
+
+Edit this area for your Department or Division
+
+text and graphic
+
+Supplemental Links, Graphics, Etc.
+
+Link 1
+
+Link 2
+
+Link 3
+
+Link 4
+
+Link 5
+
+Link 6
+
+This is a supplemental area for links or graphics,
+
+or the option to leave blank.
+
+Dept / Division Social Media
+
+Subscribe to City of Houston Newsroom
+This is your area for social media links or other graphics or links.
+
+Home • 311 • CONTACT / SEARCH • FAQ • Privacy Policy • Web Accessibility • CitizensNet
+
+© 2026 City of Houston. All rights reserved.
+
+### official-tdi-scam-signs.html
+URL: https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html
+Do you know the signs of a contracting scam?
+
+Skip to Top Main Navigation
+Skip to Left Navigation
+Skip to Content Area
+Skip to Footer
+
+TDI Topics A-Z
+DWC Topics A-Z
+
+TDI Topics A to Z
+DWC Topics A to Z
+
+Insurance
+
+State Fire Marshal
+
+Workers' Compensation
+
+Insurance
+
+Home
+
+Agents / Adjusters
+
+Businesses
+
+Companies
+
+Consumers
+
+Español
+
+Health Providers
+
+State Fire Marshal
+
+Home
+
+Investigations
+
+Inspections
+
+Licensing
+
+Outreach / Education
+
+TEXFIRS
+
+PPC / ISO
+
+Workers' Compensation
+
+Home
+
+Employees
+
+Español
+
+Employers
+
+Safety
+
+Health Care Providers
+
+Carriers
+
+Media / Public
+
+Home
+
+Consumer information
+
+Storms
+
+Do you know the signs of a contracting scam?
+
+Main Menu
+
+About TDI
+
+Commissioner of Insurance
+
+Plain language resources
+
+Executive staff contacts
+
+Commissioner's orders
+
+Disciplinary orders
+
+Fraud case dispositions
+
+Boards and committees
+
+Bulletins
+
+Rules
+
+Public hearings
+
+Legal updates
+
+Data calls
+
+Forms
+
+Reports
+
+News
+
+Calendar
+
+Jobs
+
+Contact us
+
+Do you know the signs of a contracting scam?
+
+Español
+
+Should you sign a waiver to let someone inspect your roof? Or a pay a large down payment to schedule repairs? The Texas Department of Insurance has tips to help recognize and avoid common contracting scams.
+
+We all want our homes repaired quickly, but take the time to check out a contractor. Some research and calls can save you money and help you avoid a scam.
+
+Common contracting scams
+
+The scam: A contractor asks you to sign something before giving you an estimate of repairs.
+What to do: Read it carefully. Make sure it’s not a contract, or you could get stuck paying a bill without ever seeing an estimate.
+
+The scam: A contractor asks you to sign a contract with blank sections.
+What to do: Don’t do it. The contractor could fill in the blank sections later with higher costs or different work.
+
+The scam: Contractor offers to waive your deductible or “work it into the bid.”
+What to do: Hire a different contractor. It’s illegal for a contractor to offer to waive a deductible or promise a rebate for it. The deductible is your responsibility, and your insurance company may ask for proof you paid it.
+
+The scam: Contractor asks for a large down payment or a full payment up front.
+What to do: Never pay the entire bill up front and be wary if a contractor asks for a large down payment. When a disaster is declared, it’s against the law for contractors from outside your area to ask for payment before they start work.
+
+Select a good contractor
+
+To avoid these and other scams:
+
+Get bids in writing and use local companies when possible. The bid should include the company’s name, phone number, and address.
+
+Call the Better Business Bureau and the contractor’s references.
+
+Ask for the contractor’s certificate of insurance and bond certification. Call the companies listed to verify the coverage.
+
+Verify a plumber’s license and check complaints with the Texas State Board of Plumbing Examiners . Other types of contractors, including electricians, may be licensed through the Texas Department of Licensing and Regulation .
+
+Ask the contractor to tell you if they contact your insurance company about additional work or costs.
+
+Pay with a check or credit card instead of cash. It creates a record of your payments to the contractor.
+
+Report possible contracting scams to local law enforcement.
+
+Visit www.TDI.texas.gov for more tips to avoid scams, information on insurance coverage for storm damage, and what to do if you disagree with your insurance company’s decision. TDI’s Help Line is open from 8 a.m. to 5 p.m. Central time, Monday to Friday: 800-252-3439 .
+
+Questions? Call us at 800-252-3439.
+
+Last updated:
+7/15/2025
+
+About TDI
+
+About us
+
+News and tips
+
+Insurance Commissioner
+
+Plain language resources
+
+Reports and presentations
+
+Boards and committees
+
+Calendar
+
+Connect
+
+Contact us
+
+Report fraud
+
+Public hearings / meetings
+
+InsurED webinars
+
+Request public records
+
+Apply for a job
+
+Office of Public Insurance Counsel
+
+Do more online
+
+File a complaint
+
+Look up a company or agent
+
+See if a company has complaints
+
+Search company filings
+
+Life insurance policy locator
+
+Download data sets
+
+Report market conduct issues
+
+Rules, bulletins, filings
+
+Proposed and adopted rules
+
+Commissioner bulletins
+
+Commissioner orders
+
+Data calls and surveys
+
+Disciplinary orders and fraud cases
+
+TWIA form, rate filings
+
+Insurance laws
+
+Español
+
+Consumidores
+
+Acerca de TDI
+
+Comisionada de seguros
+
+Comuníquese con nosotros
+
+Reporte el fraude
+
+Office of Public Insurance Counsel
+
+Texas Department of Insurance 1601 Congress Avenue, Austin, TX 78701 | PO Box 12030, Austin, TX 78711 | 512-676-6000 | 800-578-4677
+
+Accessibility
+
+Compact with Texans
+
+Privacy / Security
+
+Linking
+
+Texas Homeland Security
+
+Texas.gov
+
+Texas Veterans Portal
+
+TRAIL
+
+To Report Fraud
+
+State Auditor's Office Hotline: 800-TX-AUDIT
+
+Texas State Spending
+
+Viewers / PDF Reader
+
+Back to Top
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

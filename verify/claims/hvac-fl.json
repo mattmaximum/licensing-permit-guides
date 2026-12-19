@@ -1,15 +1,15 @@
 {
  "site": "hvac-fl",
- "generated_at": "2026-12-19T21:02:44Z",
+ "generated_at": "2026-12-19T21:23:33Z",
  "claims_total": 33,
- "claims_supported": 3,
- "claims_supported_pct": 9.1,
+ "claims_supported": 9,
+ "claims_supported_pct": 27.3,
  "verdict_counts": {
-  "SUPPORTED": 3,
-  "PARTIAL": 3,
+  "SUPPORTED": 9,
+  "PARTIAL": 4,
   "UNSUPPORTED": 1,
   "MISSING-CONDITION": 0,
-  "NO-VERDICT": 26
+  "NO-VERDICT": 19
  },
  "claims": [
   {
@@ -156,8 +156,10 @@
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Consider the following when hiring a contractor to perform a home repair or remodel:",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-02",
@@ -166,8 +168,10 @@
    "hrefs": [
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Additionally, consider it a warning sign if a contractor uses high pressure sales tactics. A reputable contractor will recognize that you will need time to consider your options and needs. If you choose to finance the work done in your home, make sure you read and understand all of the loan documents before you sign them. Understand how much you will be required to pay up front, what your monthly payments will be and how much you will be required to pay over the life of the loan before signing. Research the company thoroughly before signing a contract or providing a deposit.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-03",
@@ -176,8 +180,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Never agree to a cash-only deal.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-04",
@@ -186,8 +192,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Ask for a written estimate and inspect the terms carefully before signing and agreeing to any offer.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-05",
@@ -197,8 +205,10 @@
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors",
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Get multiple estimates. Get at least three written, itemized estimates or bids on repairs or remodels.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-06",
@@ -207,8 +217,10 @@
    "hrefs": [
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Ask contractors to justify their bids by listing the work/materials that are included.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-red-flags-07",
@@ -219,8 +231,10 @@
     "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams",
     "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Check each contractor\u2019s address, license and complaint history by calling the Florida Department of Business and Professional Regulation (DBPR) at (850) 487-1395 or by visiting DBPR's website .",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "hvac-fl-sources-faq-01",

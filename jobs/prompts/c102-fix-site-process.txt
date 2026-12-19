@@ -1,0 +1,2099 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: site/process.html (published at https://mattmaximum.github.io/licensing-permit-guides/site/process.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Below is a typical sequence of steps homeowners may consider when hiring for plumbing work. This is a general walkthrough, not a legal checklist.">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/site/process.html">
+  <title>The process — Texas Plumbing Licensing &amp; Permit Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Texas Plumbing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>What hiring for plumbing work typically involves in Texas</h1>
+    <p>Below is a typical sequence of steps homeowners may consider when hiring for plumbing work. This is a general walkthrough, not a legal checklist.</p>
+    <ol>
+      <li>Get the scope of work and any quotes in writing. The Texas Attorney General advises getting detailed bids in writing. A partial payment schedule should specify what part of the job is done when a payment is due <a href="https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams">Texas Attorney General</a>.</li>
+      <li>Verify the contractor's license using the <a href="https://tsbpe.texas.gov/find-a-licenseregistration/">TSBPE public license/registration search</a>. The Texas State Board of Plumbing Examiners licenses plumbers in several tiers. These include Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, and Plumbing Inspector, as described on the <a href="https://tsbpe.texas.gov/license-types/">TSBPE license types page</a>.</li>
+      <li>Ask who will pull the permit. Permits come from the local city or county office. For example, the <a href="https://www.austintexas.gov/development-services/types-permits">City of Austin Development Services Department</a> offers stand-alone plumbing trade permits. These include Plumbing Repairs and Change Out. The city requires contractor registration before applying.</li>
+      <li>Confirm the work is performed by or under a properly licensed plumber, as required by the <a href="https://tsbpe.texas.gov/license-types/">TSBPE licensing framework</a>.</li>
+      <li>Expect local requirements such as contractor registration and possible inspections to vary by city. For instance, the <a href="https://www.austintexas.gov/development-services/types-permits">City of Austin DSD</a> requires contractor registration before permit application. Inspection rules vary by city. For example, Dallas requires plumbing and mechanical rough inspections to be scheduled. This is effective June 1, 2026. Dallas also requires finals to be scheduled together <a href="https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx">City of Dallas Permitting &amp; Inspections</a>. In Houston, all work for which a permit is required is subject to inspection <a href="https://www.houstontx.gov/business/plan/permits-inspections">City of Houston Permits and Inspections</a>. Confirm your jurisdiction's specific rules.</li>
+      <li>If something goes wrong, the TSBPE accepts complaints via its <a href="https://tsbpe.texas.gov/file-a-complaint/">complaint page</a>. You can also contact the board at <a href="https://tsbpe.texas.gov/">(512) 936-5200</a>.</li>
+    </ol>
+    <div class="callout">
+      <p><strong>Note:</strong> This is a typical shape of the process, not a legal checklist. Your city's specific rules govern permit and inspection requirements. Always confirm details with your local building department and the TSBPE.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+CLAIMS WITH PROBLEMS:
+- claim_id: site-process-01
+  page text: "Get the scope of work and any quotes in writing. The Texas Attorney General advises getting detailed bids in writing. A partial payment schedule should specify what part of the job is done when a payment is due Texas Attorney General ."
+  cited hrefs: https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams
+  audit verdict: PARTIAL
+  audit quote: "A partial payment schedule will usually specify what part of the job has been done when a partial payment is due."
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: site-process-03
+  page text: "Ask who will pull the permit. Permits come from the local city or county office. For example, the City of Austin Development Services Department offers stand-alone plumbing trade permits. These include Plumbing Repairs and Change Out. The city requires contractor registration before applying."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits
+  audit verdict: UNSUPPORTED
+  audit quote: "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require formal review by plan review staff. You must be registered as a contractor before you apply."
+  reason: quote not found verbatim in saved source
+- claim_id: site-process-04
+  page text: "Confirm the work is performed by or under a properly licensed plumber, as required by the TSBPE licensing framework ."
+  cited hrefs: https://tsbpe.texas.gov/license-types/
+  audit verdict: UNSUPPORTED
+  audit quote: "The Texas State Board of Plumbing Examiners is the state agency responsible for licensing plumbers in Texas and has the authority to issues licenses, endorsements, and registrations."
+  reason: verdict requires correction
+- claim_id: site-process-05
+  page text: "Expect local requirements such as contractor registration and possible inspections to vary by city. For instance, the City of Austin DSD requires contractor registration before permit application. Inspection rules vary by city. For example, Dallas requires plumbing and mechanical rough inspections to be scheduled. This is effective June 1, 2026. Dallas also requires finals to be scheduled together City of Dallas Permitting & Inspections . In Houston, all work for which a permit is required is subject to inspection City of Houston Permits and Inspections . Confirm your jurisdiction's specific rules."
+  cited hrefs: https://www.austintexas.gov/development-services/types-permits, https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx, https://www.houstontx.gov/business/plan/permits-inspections
+  audit verdict: MISSING-CONDITION
+  audit quote: "Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day."
+  reason: verdict requires correction
+- claim_id: site-process-06
+  page text: "If something goes wrong, the TSBPE accepts complaints via its complaint page . You can also contact the board at (512) 936-5200 ."
+  cited hrefs: https://tsbpe.texas.gov/file-a-complaint/, https://tsbpe.texas.gov/
+  audit verdict: PARTIAL
+  audit quote: "Mon - Fri: 7:30am - 4:30pm (512) 936-5200"
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### official-txag-home-improvement.html
+URL: https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams
+How to Avoid Home Improvement Scams | Office of the Attorney General
+
+Skip to main content
+
+Español
+
+About
+
+News
+
+Opinions
+
+Careers
+
+Contact Us
+
+Search
+
+Menu
+
+Keywords
+
+Search
+
+×
+
+Child Support
+
+Your Online Account
+
+Back to top of menu
+
+Your Online Account
+
+Paying and Receiving Child Support
+
+About Your Online Account
+
+Agency Partners
+
+Child Support Enforcement
+
+Pro­grams and Initiatives
+
+Child Support Guidelines Review
+
+Crime Victims
+
+Crime Victims’ Compensation Program
+
+Back to top of menu
+
+Crime Victims’ Compensation Program
+
+Victims of Crime
+
+Crime Victims’ Compensation Program
+
+How May We Help You?
+
+Advocate Resources
+
+Consumer Protection
+
+File a Consumer Complaint
+
+Back to top of menu
+
+File a Consumer Complaint
+
+Automotive Scams
+
+Common Scams
+
+Equifax
+
+Identity Theft
+
+Seniors and the Elderly
+
+Open Government
+
+2025 Texas Legislative Session Update
+
+Back to top of menu
+
+2025 Texas Legislative Session Update
+
+Governmental Bodies
+
+How to Request an Attorney General Opinion
+
+Members of the Public
+
+Open Meetings Act Suspension Updates
+
+Open Records Complaint
+
+Open Reports and Publications
+
+Job Listings
+
+All Divisions
+
+Opinions
+
+Initiatives
+
+File a Complaint
+
+About
+
+Contact us
+
+Español
+
+Search Keywords
+
+Search
+
+Breadcrumb
+
+Home
+
+Consumer Protection
+
+Home, Real Estate and Travel
+
+How to Avoid Home Improvement Scams
+
+How to Avoid Home Improve­ment Scams
+
+Scammers know you'll spend money to improve your home. Be sure you know how to protect yourself, and you should familiarize yourself with common home improvement issues.
+Door-to-Door Sales
+Be cautious when a salesperson appears at your door uninvited. Not all door-to-door contractors are scammers -- but many scammers do work from door to door. Home improvement scams often flourish in the wake of disasters, especially violent storms such as hurricanes and tornados. Some legitimate repair specialists may work door to door in these circumstances, but so do con artists.
+Learn more about Natural Emergency Scams and Door to Door Sales Scams .
+Choosing a Contractor
+Take time to choose the person who will work on your home. It is a good idea to choose a contractor with an established physical address. You should be sure you can find anyone who has done work on your house, in case problems arise.
+The best policy is to get bids from more than one person for any work you are going to have done on your house. Get the bids in writing, and look for detail about exactly what will be done. Depending on the nature of the work, you may wish to specify the kinds (grade or thickness) of materials that will be used.
+Beware of the "low-ball" bidder whose price is much lower than everyone else's. Question the quality of the materials that will be used and the work that will be done. A very low bidder may not plan to include all the specific tasks you might expect, may use very cheap, inexperienced labor, or second-rate materials. Most of the legitimate bids will fall into a fairly close range.
+Seek references. Ask to speak to satisfied customers, and ask them if you can visit their homes to inspect the work done by a contractor you are seriously considering. If you are hiring the kind of worker who must be licensed by the state (such as an electrician), contact the licensing agency to check the person's credentials and inquire about complaints.
+The Texas Department of Licensing and Regulation (TDLR) is a state regulatory agency that currently oversees over twenty types of businesses, industries, trades and occupations. The agency is responsible for issuing licenses, conducting inspections, investigating complaints, assessing penalties, setting rules and standards and holding hearings.
+Verify any claims the contractor makes about energy savings or increased security, home value, or other added advantages to the improvements you are buying.
+Be Smart about Contracts
+Most home repair and remodeling work is performed under contract. Legitimate businesses will usually insist on having a contract for their own protection, and a well written contract should protect the homeowner, too.
+DO NOT sign a contract with blanks in it. It happens: the blanks get filled in later, and the new terms are not likely to be in the consumer's favor.
+DO NOT sign a contract until you have carefully read and understood every word of it. Sometimes it can be difficult to get out of a signed contract.
+DO NOT allow anyone to rush you into signing a contract. The sales person should be willing to leave the contract with you so you can read it carefully on your own time. If anyone rushes you or tries to make you sign on the spot, or will not leave a copy for you to study, you should be suspicious of that person and the contract.
+Make sure everything promised to you is in the written contract. Insist on a written contract that specifically states what the contractor will do, when the work will start, and when it will be completed. Make sure the contract includes everything the salesperson or contractor promised and spells out the cost of special orders and materials.
+Be aware that most contractors will not allow you to change your mind for free about what you want done or how you want it done. Often a contractor will require a service charge for changing the work order, and this should be covered in the contract.
+Get and keep copies of everything you sign at the time you sign it.
+Be Careful: Contractor Liens
+Any contract you sign for work on your homestead must contain the following warning:
+"Important Notice: You and your contractor are responsible for meeting the terms and conditions of this contract. If you sign this contract and you fail to meet the terms and conditions of this contract, you may lose your legal ownership rights in your home. Know your rights and duties under the law."
+When you sign a contract for home improvements on your homestead, the contractor can legally place a lien on the homestead. If you sign a contract containing the language quoted above and you fail to make the payments, the company can take away your home. Therefore, it is extremely important that you understand exactly what your obligations will be under the contract, and that you are confident you can meet those obligations. If you have any questions or doubts, consult an attorney before you sign the contract.
+If there will be a lien on your home, make sure a notary is present to witness your signature. A notary other than the salesperson must be present to witness you sign the document creating the lien. It should be a warning to you if the salesperson does not have a notary present or if he says he will take care of the notarization later.
+If your contractor fails to pay the subcontractors and suppliers, YOU are responsible, even though you have not contracted directly with the subcontractor or supplier. Under Texas law, if a subcontractor or supplier who furnishes labor or materials for the construction of improvements on a property is not paid, the property may be subject to a lien for the unpaid amount.
+If your homestead improvement exceeds $5,000 in cost, the contractor is required by law to deposit your payments in a construction account at a financial institution. Ask the contractor for written verification of the existence of the construction account. Monitor deposits and disbursements to subcontractors, laborers, and vendors. Access to the account record should be included as a requirement in your written construction contract.
+Paying for the Work
+In most circumstances a contractor will ask for partial payment in advance, and provided that you have taken the precautions recommended above, you should expect to provide a part of the cost before the work begins (except in certain cases after a disaster). However, it is notorious that scammers involved in door-to-door rip-offs will ask for payment in full in advance, and then abscond without completing (sometimes without even starting) the job.
+Even with a reputable business and a sound written contract in place, you should not pay in full until the work is complete and you have inspected it yourself and found it satisfactory. A partial payment schedule will usually specify what part of the job has been done when a partial payment is due. Inspect the work and make sure the contractor has met the schedule before you make your payment.
+If you are asked to sign a certificate of completion, do not do so until all the work is completely finished, the site is cleaned up, and you are satisfied.
+If the job is expensive enough that you will need to finance it, be sure to shop around for the best terms on the financing. This is separate from taking bids on the cost of the work. In choosing your source of financing, you should consider the rate of interest, finance charges and the terms of the pay-out. As with any financing agreement, you should calculate the entire cost of interest and charges over the term of the loan.
+A home improvement company may offer financing, but this is not necessarily the best option, even though it may seem easy to arrange the financing and the work contract at the same time. Be aware that some contractors will have you sign a credit contract to pay a certain price for the work plus a finance charge, then immediately sell the right to collect on the contract for 20-50% less than the contract price. That usually means you could have gotten the work done for 20-50% less by paying cash or arranging financing yourself.
+If you are asked to sign a credit check application, read the form carefully and make sure it does not bind you to anything. Make sure it really is a credit check and not a contract. If you do not understand everything in the document, do not sign it until you have had someone else explain it to you.
+Mold Remediation
+Not all water and mold damage is covered by your residential property insurance policy. Most of the homeowner's insurance policies sold in Texas are known as HO-A policies. In general, HO-A policies only cover sudden and accidental water leaks and do not cover damage resulting from continuous or repeated leakage. Many do not cover remediation of mold; those that do generally have a cap on coverage.
+CLUE Database and the Effect of Filing Claims
+Some homeowners who have filed claims for mold or water damage later experience difficulty in renewing or obtaining new insurance coverage for their homes. Contact the Texas Department of Insurance (TDI) for possible assistance if you have difficulty finding an insurer.
+Comprehensive Loss Underwriting Exchange (“CLUE”) is a national database that tracks claims filed on properties. The database tracks both the claims history of your house and on claims filed a homeowner. In general, property claims filed with insurers are recorded in the CLUE database. In some cases, insurers may have reported inquiries about how to file a mold claim, even when no claim was made. Home buyers may request a building's CLUE report. Claims on your property may prevent potential buyers from obtaining homeowners insurance. This in turn may limit your ability to sell the property. Therefore consider carefully whether to file repair claims on your home.
+Under federal law, you can challenge incorrect information in your CLUE report. If you are denied homeowners coverage because of a CLUE report, you are entitled to receive the report free. Contact the Equifax Insurance Consumer Center at (800) 456-6004. You do not have to report mold problems to your insurance company if you pay for the remediation. However in order to accept a claim, your policy may require you to report water damage to your insurance company within a set time (generally 30 days) after you discover or should have discovered the damage.
+Making an Insurance Claim
+In general, your insurer must begin an investigation within fifteen days after you file a written claim. The company may ask you for more information, and has another fifteen days after you send the information before it must accept or reject the claim. If the 
+[...truncated]
+
+### src-local-plumbing-permit.html
+URL: https://www.austintexas.gov/development-services/types-permits
+Types of Permits | Austin Development Services | AustinTexas.gov
+
+Skip to main content
+
+Call 3-1-1
+
+Translate
+
+Select your language
+English Español Français Kiswahili Tiếng Việt اردو العربية پښتو नेपाली हिंदी မြန်မာ ትግርኛ 简体中文 繁體中文 한국어
+
+Menu Home
+
+Services
+
+Departments
+
+Living in Austin Housing Homeowner resources
+Renter resources
+Affordable housing
+Home repair programs
+
+Utility and waste Trash, recycling, and composting
+Collection schedule
+Pay a utility bill
+Austin Energy
+Austin Water
+
+Public Health Immunizations
+Health screening services
+Disease prevention
+Senior services hub
+
+Public Safety Austin Police
+Austin Fire
+Austin Municipal Court
+Emergency preparedness
+
+Pets and animals Austin Animal Services
+Volunteer at Animal Center
+Animal protection
+
+Business support Starting a business
+Small business resources
+Permits and regulations Permits
+Inspections
+City code and ordinances
+Plan review
+
+Doing business with the City City contracts
+Small and minority business resources
+Economic Development
+Taxes
+Green business and sustainability
+
+Around town Events
+Parks and recreation Parks
+Pools and splash pads
+Golf ATX
+Recreation centers and programs
+
+Austin Public Library
+Arts and culture Museums and cultural centers
+Cultural arts funding
+Public art
+Music and entertainment
+
+Transportation Austin-Bergstrom International Airport
+Bike map
+Street maintenance map
+Urban trails
+CapMetro
+
+Public records Open public data portal
+Submit a public information request
+
+City government City Council
+Boards and commissions
+City Manager's office
+Find your district
+
+Get involved Ways to participate
+Join a board or commission
+Attend a City Council meeting
+Volunteer
+
+Contact the City
+
+Search
+
+Sort:
+Relevance A - Z Z - A
+
+Publish Date
+
+Min
+
+Max
+
+Popular Searches
+
+Adopt a pet
+
+Pay online
+
+Austin Development Services
+Browse this department:
+-Select-
+
+Home
+
+Directory of Services
+
+Permits
+
+Inspections
+
+Codes, Resources, Tools
+
+Forms and Applications
+
+Contact
+
+Austin Development Services
+Types of Permits
+
+Types of Permits
+
+Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits. View the list of development-related permits to learn more information about each, including how to apply. For a list of work that does not require a permit, visit Work Exempt from Building Permits .
+The City of Austin Permitting and Development Center (PDC) offers appointments to help answer some of your development and permitting questions. Please visit our Appointments webpage to schedule a virtual or in-person appointment or to see a list of walk-in appointment types. Appointments are not available for all permitting and development services.
+Austin Development Services offers several services and permit types as walk-in, in-person services at the PDC .
+For a list of select permits that can be applied for through the AB+C Portal, visit the Austin Build + Connect (AB+C) webpage.
+If you are a homeowner or small business owner and need help navigating the development process, visit our Development Process Team .
+The " Do I Need A Permit? " interactive tool can help you determine if your project requires a permit and your next steps based on your jurisdiction, property type, and permitting needs.
+Call our new phone line at 512-978-4000 to reach DSD during business hours.
+
+Please note: The permits listed on this page or in each section may not encompass all permits required for your project. Additional permits may be required depending on the nature of your project and its location. If you have suggestions for this page or see information that needs to be updated, please notify DSD Communications .
+Alcoholic Beverage Permits Name
+Description
+How to Apply
+
+Alcoholic Beverage
+Certification from the City is required on a Texas Alcoholic Beverage Commission application in order to obtain a license to sell alcoholic beverages at a place of business located in the City of Austin.
+Email the completed application to DSDZoningSitePlan@austintexas.gov
+
+BYOB Permit
+Required when an establishment not licensed or permitted by the Texas Alcoholic Beverage Commission allows its patrons to bring their own alcoholic beverages onto the premises for consumption.
+Email completed application to DSDZoningSitePlan@austintexas.gov
+
+Austin Center for Events (Special Events) Permits Name
+Description
+How to Apply
+
+Special Event
+Required to conduct, manage, or operate a special event that:
+Has 50 or more attendees per day at a city facility (other than the Austin Convention Center, Long Center, City Hall, or Palmer Event Center)
+Impacts a city sidewalk, alley, walkway, or other City public right-of-way
+
+OR
+Is temporary, has 50 or more attendees per day, inconsistent with the permanent land use or occupancy level to which the property has been legally permitted, and includes one of the following: set up of temporary structures, including, but not limited to, tents, stages, or fences
+use of sound equipment in an area not fully enclosed by permanent, solid walls and roof
+providing food or beverages, including alcohol
+
+AB+C Portal
+
+Right-of-Way Street Event
+See Right-of-Way Management Permits
+
+Temporary Use
+See Temporary Use Permit
+
+Austin Fire Permit Name
+Description
+How to Apply
+
+Hazardous Materials Storage (Above Ground)
+Required for all businesses that are storing or using hazardous materials above ground.
+HazMat Permit
+
+Austin Public Health Permit Name
+Description
+How to Apply
+
+Pool, Spa, Public Interactive Water Feature, and Fountain
+Required to operate a public pool, semi-public pool, competitive event pool, therapy pool, spa, public interactive feature, or fountain (splash pad) in the City of Austin, Travis County, and Contracted Municipalities.
+AB+C Portal
+
+Austin Transportation and Public Works (Right-of-Way, Event and Banner) Permits Name
+Description
+How to Apply
+
+Driveways
+Required for new, modification, repair, or demolition of curb, gutter, or driveway approach (apron) in the right-of-way.
+AB+C Portal
+
+Excavation
+Required for any kind of excavation (removing or otherwise disturbing soil).
+AB+C Portal
+
+Lamppost Banner
+Required for vertical banners installed on streetlight lampposts in defined districts Downtown and around Austin.
+Lamppost Banner Application Portal
+
+Over-the-Street Banner
+Required for banners installed on high-visibility roadways.
+Street Banner Application Portal
+
+Right-of-Way Film
+Required for performing student or commercial filming activities in the right-of-way, including b-roll footage, still photography, blocking, directing, impeding, or rerouting of any/all traffic modes.
+AB+C Portal
+
+Right-of-Way Parking Space
+Required for temporarily loading or unloading non-construction materials or placing a temporary storage device in the right-of-way.
+AB+C Portal
+
+Right-of-Way Street Event
+Required for events requiring the use of City of Austin Right-of-Way (streets, sidewalks, parking spaces, bridges, alleys, and any public easements).
+AB+C Portal
+
+Right-of-Way Vendor
+Required for performing stationary vending (sell, offer for sale, exchange, or take orders for merchandise) at a specific location in the right-of-way.
+AB+C Portal
+
+Sidewalks
+Required for new, modification, repair, or demolition of sidewalk in the right-of-way.
+AB+C Portal
+
+Sidewalk Cafes and Street Patios
+Required for businesses that would like to place a temporary seating area or other activities on the sidewalk or parking spaces in front of your building.
+AB+C Portal
+
+Temporary Use of Right-of-Way (TURP)
+Required for any above-ground construction (such as building repairs) that requires closing or barricading a portion of the right-of-way.
+AB+C Portal
+
+Valet Parking
+Required for performing valet operations (temporary zone, permanent zone, or serving as an Operator) in the right-of-way.
+AB+C Portal
+
+Walkway
+Required for the new construction, modification, repair, or demolition of a walkway intersecting with the right-of-way.
+AB+C Portal
+
+Austin Water Permits Name
+Description
+How to Apply
+
+On-Site Sewage Facilities (Septic Tanks)
+Required for On-Site Sewage Facilities (septic tanks) located within the City of Austin full purpose jurisdiction and annexed areas.
+Email completed documents to OSSF
+
+Wastewater Discharge Permits
+Required to discharge any industrial wastewater into the City's wastewater collection system. The City issues different permits based on the nature of the business and the volume and characteristics of the wastewater to be discharged.
+Contact the Pretreatment Program office as soon as possible at 512-972-1060 (option #5) and mail the completed application to:
+City of Austin / Austin Water – Utility Compliance Services Division / Office of Industrial Waste
+3907 S. Industrial Drive, Suite 100
+Austin, TX 78744-1070
+
+Water/Wastewater Tap
+Required for:
+Permanent water and/or wastewater service and the installation of a permanent water meter
+Permanent installation of a reclaimed water service line and meter
+Temporary hydrant-mounted water meter
+Temporary truck-mounted water meter
+
+AB+C Portal
+
+Commercial Building and Trade Permits Name
+Description
+How to Apply
+
+Annual Permit
+This stand-alone permit does not require formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+Stand-Alone Building Permit Web Form
+
+Boat Dock
+Required for new boat docks or to modify, repair, or demolish existing boat docks under or next to the water in Lake Austin, Lady Bird Lake, or Lake Walter E. Long. Requires an approved site plan or site plan exemption.
+Commercial Building Permit Web Form
+
+Building Permit
+Required to erect, construct, enlarge, alter, repair, improve, or convert any building or structure within the City's zoning jurisdiction or in a Municipal Utility District (MUD) if the consent agreement between the MUD and the City requires insurance of a permit prior to construction.
+Commercial Building Permit Web Form
+
+Demolition
+Required for all total demolitions and qualifying partial demolitions that remove more than half of exterior walls.
+Commercial Total Demolition Permit Web Form
+
+Driveway/Sidewalk
+See Right-of-Way Management Permits
+
+Electrical Auxiliary Power (inside City)
+Required for any generation facility that interfaces with Austin Energy's distribution system and is in their service area.
+Commercial Building Permit Web Form
+
+Electrical Auxiliary Power in ETJ
+This stand-alone permit is for electrical auxiliary power work in the ETJ that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical New Construction in ETJ
+This stand-alone permit is for electrical new construction work in the ETJ that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+Stand-Alone Trade Permit Web Form
+
+Electrical Repairs
+This stand-alone permit is for electrical repair work that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Special Inspections
+This stand-alone permit is for electrical special inspections that do not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Temporary Loop
+This stand-alone permit is for an electrical temporary loop that does not require a formal review by plan review staff. You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.
+AB+C Portal
+
+Electrical Upgrade
+This stand-alone permit is for electrical upgrade work that does not require a formal review by 
+[...truncated]
+
+### official-plumbing-tx.html
+URL: https://tsbpe.texas.gov/license-types/
+License Types – Texas State Board of Plumbing Examiners
+
+Skip to content
+
+Need Help? Ask Kevin
+
+Facebook
+
+Mon - Fri: 7:30am - 4:30pm
+
+(512) 936-5200
+
+Need Help? Ask Kevin
+
+Online Login
+
+Public License Search
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Public License Search
+
+Quick Links:
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Menu
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Online Login
+
+Quick Links:
+
+Printable Forms
+
+Career Opportunities
+
+License Types
+
+The Texas State Board of Plumbing Examiners is the state agency responsible for licensing plumbers in Texas and has the authority to issues licenses, endorsements, and registrations. Below is general information about licensing. You can click on the name of the license, endorsement, or registration you are interested in to get more detailed information.
+
+Licenses
+
+There are four types of plumbing licenses: Tradesman Plumber-Limited , Journeyman Plumber , Master Plumber , and Plumbing Inspector . To obtain a license, you must meet all eligibility requirements, take and pass an examination, and pay a fee. Licenses renew annually. When you are issued your license for the first time, you will be assigned a random expiration date anywhere from 6-18 months from the date you passed your licensure exam…unless you are a Plumbing Inspector. All licensees must complete six hours of continuing professional education to be eligible to renew.
+
+You may hold both a Journeyman and a Master Plumber License at the same time. When you receive your Master License, it is automatically assigned an expiration date that matches the expiration date of your Journeyman License. When you renew your licenses, you only have to pay the renewal fee for the Master License. You may also hold a Plumbing Inspector License in addition to your Journeyman or Master Plumber License, or both. However, your Plumbing Inspector License will renew in January instead of syncing up with the expiration date of your other license(s). If you hold all three licenses, and you are an unaffiliated Plumbing Inspector, you have to pay the renewal fee for both the Master and Plumbing Inspector Licenses. If you hold all three licenses, and you are an affiliated Plumbing Inspector, you only have to pay the renewal fee for the Plumbing Inspector License.
+
+IMPORTANT: You cannot renew a license, registration, or endorsement that has been expired for more than two years . Instead, you must reinstate it. When your license or registration goes into reinstate, it is like you never held that license or registration at all. Therefore, reinstating your license requires registering as a Plumber’s Apprentice and applying for and passing all applicable exams. To take an exam, you must meet all CURRENT eligibility requirements even if those requirements were not in effect the first time you obtained your license. For example, if you received your Journeyman Plumber License prior to February 1, 2010, and did not complete an Apprenticeship program, you would be required to take the 48-hour training program in order to be eligible to take the Journeyman Plumber Examination.
+
+Endorsements
+
+There are three types of endorsements : Medical Gas Piping Installation, Multipurpose Residential Fire Protection Sprinkler Specialist, and Water Supply Protection Specialist. An endorsement is a certification that you can add to a Journeyman, Master, or Plumbing Inspector License. To obtain an endorsement, you must meet all eligibility requirements, take and pass an examination, and pay a fee. Endorsements renew once every three years. When you obtain an endorsement for the first time, it is automatically assigned an expiration date that matches the expiration date of the license you added the endorsement to.
+
+Individuals who hold the Medical Gas Piping Installation Endorsement must complete at least two hours of continuing professional education to be eligible to renew.
+
+Registrations
+
+There are four types of registrations: Plumber’s Apprentice , Drain Cleaner-Restricted, Drain Cleaner, and Residential Utilities Installer . The Drain Cleaner-Restricted, Drain Cleaner, and Residential Utilities Installer Registrations function just like an endorsement because they are certifications that you can add to a Plumber’s Apprentice Registration. To obtain a registration, you must meet all eligibility requirements, fill out an application, and pay a fee. Registrations renew annually. When you are issued your Apprentice Registration for the first time, you will be assigned a random expiration date anywhere from 6-18 months from the date your application was approved. When you obtain an additional registration for the first time, it is automatically assigned an expiration date that matches the expiration date of your Apprentice Registration. Individuals who hold the Drain Cleaner-Restricted, Drain Cleaner, or Residential Utilities Installer Registration must complete six hours of continuing education to be eligible to renew.
+
+CPE Providers
+
+Apply / Renew Online
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Military Benefits
+
+Printable Forms
+
+Provider Login
+
+Public License/Registration Search
+
+Update Your Address
+
+Next Board Meeting
+
+TBD
+
+Visit this page for more information.
+
+Agency Policies
+
+Accessibility
+Privacy, Security & Linking Policy
+Open Records
+Telework
+Compact with Texans
+
+Texas Resources
+
+Texas.gov
+Texas Veterans Portal
+Report Fraud
+Where the Money Goes
+
+Contact Us
+
+Mon – Fri: 7:30am – 4:30pm
+(512) 936-5200
+
+Facebook
+
+Copywrite © 2026 TEXAS STATE BOARD OF PLUMBING EXAMINERS
+
+### official-dallas-permits.html
+URL: https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx
+Permitting & Inspections
+
+default
+
+Page Content
+​​Plan Review & Field Service Inspections Homepage
+
+Permitting is is responsible for ensuring construction meets all applicable City Codes and ​regulations.
+
+​
+Plumbing Inspection Update!
+Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.
+This requirement is being implemented to improve inspection efficiency, reduce duplicate site visits, and maximize available inspection resources. Due to current staffing shortages among plumbing and mechanical inspectors across all districts, coordinating these inspections will help ensure timely service and better allocation of inspection staff.
+
+Commercial
+
+Residential
+
+DallasNow
+
+Commercial Dashboard
+Residential Dashboard
+
+Pre-Development
+Q-Team
+Engineering
+Fire Protection
+Forms
+Certificate of Occupancy
+
+FAQS
+
+View All FAQs
+
+When is a building permit needed and where can I get one?
+Can I get a permit at a Building Inspection District Office?
+What model codes are currently adopted?
+What are the Fees for Fire Alarm Plans Review?
+How do I register with the City as a Fire Sprinkler Contractor?
+What are the fees for fire sprinkler permits?
+
+DallasNow
+
+All permits are submitted through DallasNow
+Visit DallasNow
+
+Resources
+
+View All Resources
+
+Building Construction Code
+Development Code
+Code Interpretation
+Inspection Code Directory
+City Code
+SB 840 & 15 Screening Form/General Info
+
+How Are We Doing?
+We welcome you to share your feedback and would like to hear about your customer service experience with our staff.
+
+Take the Customer Service Feedback Survey
+
+Title
+
+### official-houston-permits.html
+URL: https://www.houstontx.gov/business/plan/permits-inspections
+City of Houston eGovernment Center - Houston Business Portal - Plan a Business | City of Houston eGovernment Center
+
+Skip to main content
+
+Residents 311
+Animal Adoptions
+Trash/Recycling
+Health Department
+Housing
+Parks and Recreation
+Open Data
+Report Fraud/Waste
+View More Residents...
+
+Business Economic Development
+Permits/Building Codes
+Purchasing Division
+Business Opportunity
+View More Business...
+
+Visitors About Houston
+Calendar of Events
+Cultural Affairs
+Special Events Office
+Visitors/Tourism
+View More Visitors...
+
+Government Office of the Mayor Mayor's Divisions
+
+City Controller
+City Council
+Departments
+Agenda of City Council
+Boards/Commissions
+Code of Ordinances
+View More Govt...
+
+Services 311 Submit a 311 Request
+Check 311 Case Status
+
+Parking Citation
+Pay a Traffic Ticket
+Water Bills
+View More Services...
+
+Contact / Search
+
+Residents 311
+Animal Adoptions
+Trash/Recycling
+Health Department
+Housing
+Parks and Recreation
+Open Data
+Report Fraud/Waste
+View More Residents...
+
+Business Economic Development
+Permits/Building Codes
+Purchasing Division
+Business Opportunity
+View More Business...
+
+Visitors About Houston
+Calendar of Events
+Cultural Affairs
+Special Events Office
+Visitors/Tourism
+View More Visitors...
+
+Government Office of the Mayor Mayor's Divisions
+
+City Controller
+City Council
+Departments
+Agenda of City Council
+Boards/Commissions
+Code of Ordinances
+View More Govt...
+
+Services 311 Submit a 311 Request
+Check 311 Case Status
+
+Parking Citation
+Pay a Traffic Ticket
+Water Bills
+View More Services...
+
+Contact / Search
+
+Houston Business Portal
+Plan a Business
+
+Houston Business Portal > Plan a Business > Permits and Inspections
+
+Layout Canvas
+
+Houston Business Portal
+Plan a Business: Permits and Inspections
+
+Hou Permitting Center | Tips for Applying for Permits | Resources
+
+HOUSTON PERMITTING CENTER
+
+The Houston Permitting Center , located in downtown Houston, provides a centralized location for the issuance of a majority of City of Houston permits and licenses, including building, commercial, fire, and food dealers permits.
+
+City Fee Schedule
+
+The City fee schedule displays all permit, license, and registration fees established by authority of the City of Houston Code of Ordinances. Visit the City of Houston Fee Schedule web page to review all fees.
+
+Building Permits
+
+The Building Code Enforcement enforces the City of Houston Construction Codes for both residential and commercial construction.
+
+Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits. Additionally, customers may schedule inspections, view inspection history, check the status of submitted plans, and search for permits sold within the last three years.
+
+Visit the Building Code Enforcement Home Page.
+
+Inspections & Certificates of Occupancy
+
+The building code states that "All construction or work for which a permit is required shall be subject to inspection by the building official and all such construction or work shall remain accessible and exposed for inspection purposes until approved by the building official".
+
+A Certificate of Occupancy must be obtained before a commercial building or an individual lease space within a commercial building may be occupied, or if changes to an existing occupancy classification are made. If no Certificate of Occupancy is posted the owner or agent may be given a 10-day notice to make an application and pay inspection fees. If the owner or agent fails to comply, citations may be issued each day until the application is made and fees are paid.
+
+Visit the Inspections of Certificates of Occupancy page
+
+Back to Top
+
+TIPS ON APPLYING FOR PERMITS
+
+Start Early
+
+Apply well in advance of the date you wish to start any business activity that may require a license. It can take time to get a license or permit issued, especially if you need a permit that requires inspections or approvals from multiple City departments (e.g., Public Works, Solid Waste, Fire, Planning, ARA) or qualifying professional exams.
+
+Take Steps in the Right Order
+
+Knowing what is required to obtain the permits you need will save time, money and aggravation. For example, know what documents you will need to submit with the application and prepare them in advance. If the permit you need requires multiple agency approvals or both City and State approvals, you should get them in the order indicated.
+
+Know the Rules
+
+It is your responsibility to become familiar with the laws, rules, regulations and administrative procedures that affect the operation of your business. Not every business activity is “licensed”, meaning your business activities could be regulated by a government agency even though you don’t actually receive a permit or license to operate.
+
+Back to Top
+
+Find additional permitting resources below:
+
+Harris County Engineering Department Permits Division
+
+City of Houston Fair Housing Information
+
+Do you need additional advice or guidance? These organizations may be able to assist you:
+
+Building Code Enforcement
+
+Plan A Business Links
+
+Choose a Business Structure
+
+Choose a Location
+
+Create a Business Plan
+
+Employees
+
+Finance Your Business
+
+Permits and Inspections
+
+Business Portal Links
+
+Houston Business Portal
+
+Plan a Business
+
+Start a Business
+
+Manage a Business
+
+Grow a Business
+
+Resources
+
+Contact City Hall
+
+City Hall
+
+901 Bagby, Second Floor
+
+Houston, TX 77002
+
+Edit this area for your Department or Division
+
+text and graphic
+
+Supplemental Links, Graphics, Etc.
+
+Link 1
+
+Link 2
+
+Link 3
+
+Link 4
+
+Link 5
+
+Link 6
+
+This is a supplemental area for links or graphics,
+
+or the option to leave blank.
+
+Dept / Division Social Media
+
+Subscribe to City of Houston Newsroom
+This is your area for social media links or other graphics or links.
+
+Home • 311 • CONTACT / SEARCH • FAQ • Privacy Policy • Web Accessibility • CitizensNet
+
+© 2026 City of Houston. All rights reserved.
+
+### src-tsbpe-complaint.html
+URL: https://tsbpe.texas.gov/file-a-complaint/
+File a Complaint – Texas State Board of Plumbing Examiners
+
+Skip to content
+
+Need Help? Ask Kevin
+
+Facebook
+
+Mon - Fri: 7:30am - 4:30pm
+
+(512) 936-5200
+
+Need Help? Ask Kevin
+
+Online Login
+
+Public License Search
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Public License Search
+
+Quick Links:
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Menu
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Online Login
+
+Quick Links:
+
+Printable Forms
+
+Career Opportunities
+
+File a Complaint
+
+Click here to download a PDF version of the General Complaint Form.
+
+CPE Providers
+
+Apply / Renew Online
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Military Benefits
+
+Printable Forms
+
+Provider Login
+
+Public License/Registration Search
+
+Update Your Address
+
+Next Board Meeting
+
+TBD
+
+Visit this page for more information.
+
+Agency Policies
+
+Accessibility
+Privacy, Security & Linking Policy
+Open Records
+Telework
+Compact with Texans
+
+Texas Resources
+
+Texas.gov
+Texas Veterans Portal
+Report Fraud
+Where the Money Goes
+
+Contact Us
+
+Mon – Fri: 7:30am – 4:30pm
+(512) 936-5200
+
+Facebook
+
+Copywrite © 2026 TEXAS STATE BOARD OF PLUMBING EXAMINERS
+
+### src-tsbpe-home.html
+URL: https://tsbpe.texas.gov/
+Texas State Board of Plumbing Examiners – Licensing and regulation of the plumbing trade for the State of Texas.
+
+Skip to content
+
+Need Help? Ask Kevin
+
+Facebook
+
+Mon - Fri: 7:30am - 4:30pm
+
+(512) 936-5200
+
+Need Help? Ask Kevin
+
+Online Login
+
+Public License Search
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Menu
+
+About
+
+About the TSBPE
+
+Customer Service Survey
+
+Apply / Renew Online
+
+Printable Forms
+
+Law & Rules
+
+Law & Rules Overview
+
+Proposed Rule Amendments
+
+Board Members
+
+Agency Reports
+
+Open Meetings
+
+Board Meeting Archive
+
+Townhall Meeting Series
+
+Career Opportunities
+
+TSBPE Facebook
+
+License Types
+
+License Types Overview
+
+Responsible Master Plumber
+
+Master Plumber
+
+Journeyman Plumber
+
+Tradesman Plumber-Limited
+
+Plumbing Inspector
+
+Apprentice Registration
+
+Other Registrations
+
+Endorsements
+
+Training and Education
+
+Training and Education Overview
+
+CPE Providers
+
+Exam Training
+
+Provider Login
+
+Contact
+
+Contact the TSBPE
+
+Update Your Address
+
+File a Complaint
+
+Inspector Affiliation Update
+
+Public License Search
+
+Quick Links:
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Menu
+
+Printable Forms
+
+CPE Providers
+
+Career Opportunities
+
+Open Meetings
+
+Online Login
+
+Quick Links:
+
+Printable Forms
+
+Career Opportunities
+
+Slide
+
+Slide
+
+Plumber Service Announcement: Be Vigilant for Counterfeit Plumbing Products
+
+The Texas State Board of Plumbing Examiners encourages consumers, plumbing professionals, and industry suppliers to remain vigilant when purchasing plumbing products and materials.
+
+Read More »
+
+The Texas State Board of Plumbing Examiners Warmly Welcomes Thomas “Justin” MacDonald as its New Board Chair
+
+As we usher in a new era under Chairman MacDonald, we also bid a fond farewell to outgoing Chairman Frank S. Denton.
+
+Read More »
+
+The TSBPE Empowers Ask Kevin Chatbot with Deep Plumbing Code Expertise and Powerful Image Interpretation
+
+The TSBPE has launched a new version of Ask Kevin that can answer code-related questions and analyze user-submitted photos for plumbing related-issues.
+
+Read More »
+
+Need to File a Complaint?
+Submit a complaint by printing out a fillable PDF
+document.
+
+Download Form
+
+Printable Forms
+
+CPE Providers
+
+Contact
+
+Townhall Meeting Series
+
+Free Licensee List
+
+Find-a-Plumber
+
+Stop Human Trafficking
+
+Fingerprint Information
+
+How-To Guides
+
+Apply / Renew Online
+
+Military Benefits
+
+Find a License / Registration
+
+Update Your Address
+
+Recently Moved?
+Change your address without having to login to the Online Licensing System.
+
+Next Board Meeting
+
+TBD
+
+Visit this page for more information.
+
+Agency Policies
+
+Accessibility
+Privacy, Security & Linking Policy
+Open Records
+Telework
+Compact with Texans
+
+Texas Resources
+
+Texas.gov
+Texas Veterans Portal
+Report Fraud
+Where the Money Goes
+
+Contact Us
+
+Mon – Fri: 7:30am – 4:30pm
+(512) 936-5200
+
+Facebook
+
+Copywrite © 2026 TEXAS STATE BOARD OF PLUMBING EXAMINERS
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

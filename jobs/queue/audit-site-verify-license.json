@@ -1,1 +1,0 @@
-{"id": "audit-site-verify-license", "type": "audit", "model": "qwen38-27b", "thinking": true, "max_tokens": 16000, "temperature": 0.3, "prompt_file": "jobs/prompts/audit-site-verify-license.txt", "out": "jobs/audit/audit-site-verify-license.out", "notes": "", "queued_ts": 1797708095}

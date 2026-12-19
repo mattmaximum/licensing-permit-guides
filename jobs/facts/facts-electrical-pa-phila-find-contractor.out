@@ -1,0 +1,61 @@
+[
+  {
+    "fact": "Contractors in Philadelphia are licensed by the Department of Licenses and Inspections (L&I).",
+    "quote": "Contractors are licensed by the Department of Licenses and Inspections (L&I) .",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Electricians in Philadelphia must possess a Philadelphia trade license.",
+    "quote": "Plumbers, electricians, fire suppression contractors, and complete demolition contractors must have a Philadelphia trade license .",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Contractors who do not work exclusively on existing one-or-two-family residences and are not in the exempt trades must obtain a contractor license.",
+    "quote": "Unless they work only on existing one-or-two-family residences, other contractors who do construction, demolition, and repair work need a contractor license .",
+    "topic": "licenses"
+  },
+    "fact": "Contractors working only on existing one-or-two-family dwellings who are not plumbers, electricians, fire suppression workers, or complete demolition contractors must register as Home Improvement Contractors with the PA Attorney General’s Office.",
+    "quote": "Contractors who only work on existing one-or-two-family dwellings and are not plumbers, electricians, fire suppression workers, or complete demolition contractors must register as Home Improvement Contractors with the PA Attorney General’s Office .",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Hiring parties should verify that contractors have obtained the required permits from L&I and posted them on the property before work begins.",
+    "quote": "Once you hire a contractor, make sure that they have the required permits from L&I and have posted those permits on your property before they begin work.",
+    "topic": "permits"
+  },
+  {
+    "fact": "L&I provides an online tool that lists all actively licensed contractors in Philadelphia along with any licensing violations they have.",
+    "quote": "You can find a licensed contractor using L&I’s online tool. The tool contains a listing of all actively licensed contractors in Philadelphia and any licensing violations they have.",
+    "topic": "process"
+  },
+  {
+    "fact": "Registered Pennsylvania Home Improvement Contractors can be found by searching the PA Attorney General’s database or calling 1 (888) 520-6680.",
+    "quote": "Find a registered Pennsylvania Home Improvement Contractor by searching the PA Attorney General’s database or calling 1 (888) 520-6680.",
+    "topic": "process"
+  },
+  {
+    "fact": "L&I offers a permit lookup tool to verify if a hired contractor has obtained the required permits.",
+    "quote": "After you hire a contractor, you can check that they’ve obtained the required permits by using L&I’s permit lookup tool.",
+    "topic": "process"
+  },
+  {
+    "fact": "The City’s Atlas tool can be used to find information on permits and violations associated with a specific address.",
+    "quote": "Use the City’s Atlas tool to find information on the permits and violations associated with an address.",
+    "topic": "process"
+  },
+  {
+    "fact": "Property owners should check for complaints filed with the Better Business Bureau when researching a contractor's reputation.",
+    "quote": "Checking for complaints filed with the Better Business Bureau.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Property owners should request references from contractors to verify their reputation.",
+    "quote": "Checking contractors’ references.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Property owners should obtain more than one bid for a job when selecting a contractor.",
+    "quote": "Getting more than one bid for the job.",
+    "topic": "checklist"
+  }
+]

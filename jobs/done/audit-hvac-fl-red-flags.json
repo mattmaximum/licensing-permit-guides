@@ -1,0 +1,13 @@
+{
+ "id": "audit-hvac-fl-red-flags",
+ "status": "ok",
+ "latency_s": 1050.4,
+ "chars": 1539,
+ "attempt": 2,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "empty-with-thinking -> retried thinking-off",
+ "type": "audit",
+ "completion_tokens": 12860,
+ "ts": "2026-12-19T21:11:58Z"
+}

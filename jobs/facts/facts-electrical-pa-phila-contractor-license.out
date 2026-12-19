@@ -1,0 +1,101 @@
+[
+  {
+    "fact": "Individuals who perform electrical work in Philadelphia, including low-voltage wiring, are required to hold an Electrical Contractor License.",
+    "quote": "You need this license to do electrical work in Philadelphia. This includes low-voltage wiring.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Applicants for a Philadelphia Electrical Contractor License must possess a Business Income and Receipts Tax ID and a Commercial Activity License.",
+    "quote": "Other licenses and registrations\n\nBusiness Income and Receipts Tax ID (BIRT)\n\nCommercial Activity License",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Applicants must provide a Certificate of Insurance with a minimum General Liability coverage of $500,000 per occurrence.",
+    "quote": "General Liability: $500,000 per occurrence",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Applicants must provide a Certificate of Insurance with a minimum Automobile Liability coverage of $300,000.",
+    "quote": "Automobile Liability Insurance: $300,000",
+    "topic": "checklist"
+  },
+    "fact": "Applicants must provide a Certificate of Insurance with Worker’s Compensation coverage of $100,000 each accident and $100,000 each employee, with a $500,000 policy limit.",
+    "quote": "Worker’s Compensation:\n\n$100,000 each accident\n\n$100,000 each employee\n\n$500,000 policy limit",
+    "topic": "checklist"
+  },
+  {
+    "fact": "To qualify for the license, an applicant must have a minimum of four years of employment doing electrical work for a company licensed through a local or state jurisdiction.",
+    "quote": "To qualify, you must have a minimum of four years employment doing electrical work for a company licensed through a local or state jurisdiction.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Two years of education in the electrical field can substitute for up to two years of practical experience required for the license.",
+    "quote": "Completion of two years of education in the electrical field is equal to one year practical experience. Education can substitute for up to two years of practical experience.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Applicants must submit proof of successful completion of the Philadelphia Electrical Contractor Examination, which is administered by the International Code Council.",
+    "quote": "You must have proof of successful completion of the Philadelphia Electrical Contractor Examination. This exam is administered by the International Code Council .",
+    "topic": "process"
+  },
+  {
+    "fact": "The Philadelphia Electrical Contractor Examination must reference the current version of the Philadelphia Code, or the application must be submitted within 12 months of passing the exam.",
+    "quote": "The exam must reference the current version of the Philadelphia Code and associated standards or your application must be submitted within 12 months of successful completion of the exam.",
+    "topic": "process"
+  },
+  {
+    "fact": "Applicants must provide proof of completing at least eight hours of coursework in the current or later edition of NFPA 70 within the 12 months preceding application.",
+    "quote": "You must provide proof of completion for at least eight hours of coursework in the current or later edition of NFPA 70. The exam provider must be approved by the PA Department of Labor and Industry.\n\nYou must complete these courses within the 12 month period preceding application.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Self-employed applicants must submit a statement of current or prospective employment on company letterhead signed by the employer.",
+    "quote": "If you are not self-employed, submit a statement of current or prospective employment. This statement must be on company letterhead and signed by the employer.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Applicants must be current on all City of Philadelphia taxes to obtain the license.",
+    "quote": "You must be current on all City of Philadelphia taxes.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Electrical contractors who install, upgrade, or repair electric vehicle chargers must hold a valid certification from the Electric Vehicle Infrastructure Training Program (EVITP).",
+    "quote": "Electrical contractors who install, upgrade, or repair electric vehicle (EV) chargers must have a valid certification from the Electric Vehicle Infrastructure Training Program (EVITP).",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Beginning July 1, 2026, any contractor listed on a permit application that includes an electric vehicle charger must have a valid EVITP certification on file with their electrical contractor license.",
+    "quote": "Beginning July 1, 2026 , the contractor listed on any permit application that includes an electric vehicle charger must have a valid Electric Vehicle Infrastructure Training Program (EVITP) certification on file with their electrical contractor license.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The initial license fee for a Philadelphia Electrical Contractor License is $262, which includes a non-refundable $60 application fee.",
+    "quote": "License fee\n\n$ 262\n\nA non-refundable application fee of $60 is applied to the license fee. The balance of the license fee is due once your application is approved.",
+    "topic": "process"
+  },
+  {
+    "fact": "The renewal fee for a Philadelphia Electrical Contractor License is $202.",
+    "quote": "Renewal fee\n\n$ 202",
+    "topic": "process"
+  },
+  {
+    "fact": "If a license is renewed more than 60 days after the due date, a penalty of 1.5% of the license fee is charged for each month since the license expired.",
+    "quote": "If you renew your license more than 60 days after the due date, you will be charged 1.5% of the license fee for each month since the license expired.",
+    "topic": "process"
+  },
+  {
+    "fact": "Applications for the Electrical Contractor License can be submitted online using the eCLIPSE system.",
+    "quote": "You can apply online using eCLIPSE .",
+    "topic": "process"
+  },
+  {
+    "fact": "In-person applications require an appointment at the Permit and License Center located at 1401 John F. Kennedy Blvd., MSB, Public Service Concourse, Philadelphia, PA 19102.",
+    "quote": "You need an appointment to visit the Permit and License Center in person.\n\nPermit and License Center\n\n1401 John F. Kennedy Blvd.\n\nMSB, Public Service Concourse\n\nPhiladelphia, PA 19102",
+    "topic": "process"
+  },
+  {
+    "fact": "The Permit and License Center is open from 8 a.m. to 3:30 p.m. Monday through Friday, closing at noon on the last Wednesday of each month.",
+    "quote": "Office hours: 8 a.m. to 3:30 p.m., Monday through Friday\n\nOffices close at noon on the last Wednesday of each month.",
+    "topic": "process"
+  }
+]

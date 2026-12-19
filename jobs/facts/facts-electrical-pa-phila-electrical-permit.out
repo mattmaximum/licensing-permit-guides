@@ -1,0 +1,121 @@
+[
+  {
+    "fact": "An Electrical Permit is required for work on electrical and communication systems, including installation, alteration, renewal, replacement, and repair.",
+    "quote": "You need an Electrical Permit for work on electrical and communication systems and components. This includes:\n\nInstallation.\n\nAlteration.\n\nRenewal.\n\nReplacement.\n\nRepair.",
+    "topic": "permits"
+  },
+  {
+    "fact": "The Department of Licenses and Inspections (L&I) is the entity that issues Electrical Permits in Philadelphia.",
+    "quote": "The Department of Licenses and Inspections (L&I) issues Electrical Permits.",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits, which do not require plan submission, are available for new construction, additions, or alterations on one-or-two-family dwellings with a connected load less than 200 amps and equipment rated 600 V or less.",
+    "quote": "Plans are not required for the following work:\n\nNew construction, additions, or alterations on one-or-two-family dwellings. The connected load must be less than 200 amps and all equipment rated 600 V or less.",
+    "topic": "permits"
+  },
+    "fact": "EZ permits are also available for service conductor installation with a connected load of 200 amps or less.",
+    "quote": "Service conductor installation with a connected load of 200 amps or less",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for alterations to interior wiring of commercial buildings or individual tenant spaces with a total floor area of less than 2,000 square feet.",
+    "quote": "Alterations to interior wiring of commercial buildings or individual tenant spaces of less than 2,000 sq. ft. in total floor area.",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for replacing general electrical equipment rated 600 volts or less in commercial buildings, provided no new wiring is added.",
+    "quote": "Replacing general electrical equipment rated 600 volts or less. (No new wiring.)",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for replacing fire alarm notification and initiating devices in commercial buildings, provided no new wiring or panels are added.",
+    "quote": "Replacing fire alarm notification and initiating devices. (No new wiring or panels.)",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for telecommunications work, including all low-voltage wiring such as data and security, but excluding fire alarm wiring.",
+    "quote": "Telecommunications, includes all low-voltage wiring (data, security, etc.) EXCEPT fire alarm wiring.",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for temporary wiring with an on-site power source for an approved use.",
+    "quote": "Temporary wiring with an on-site power source for an approved use.",
+    "topic": "permits"
+  },
+  {
+    "fact": "EZ permits are available for electrical vehicle charger stations that meet the EVC permit standard.",
+    "quote": "Electrical vehicle charger stations meeting the EVC permit standard .",
+    "topic": "permits"
+  },
+  {
+    "fact": "An Electrical Permit is not required for repairs related to regular maintenance, such as replacing lamps, circuit breakers, fuses, switches, and lighting fixtures to existing conditions.",
+    "quote": "Repairs related to regular maintenance. This includes minor repairs and maintenance work, including the replacement of lamps, circuit breakers and fuses; repairing or replacing switches, lamp sockets, ballasts, drop cords, receptacles and bulbs; taping bare joints; and replacing lighting fixtures to existing conditions.",
+    "topic": "permits"
+  },
+  {
+    "fact": "An Electrical Permit is not required for the connection of approved portable electrical equipment to approved permanently installed receptacles.",
+    "quote": "Connection of approved portable electrical equipment to approved permanently installed receptacles.",
+    "topic": "permits"
+  },
+  {
+    "fact": "An Electrical Permit is not required for the installation, alteration, or repair of electrical equipment of a regulated public utility used in the generation, transmission, distribution, or metering of electricity.",
+    "quote": "Installation, alteration or repair of electrical equipment of a regulated public utility used in the generation, transmission, distribution or metering of electricity.",
+    "topic": "permits"
+  },
+  {
+    "fact": "An Electrical Permit is not required for the removal of electrical wiring during the demolition of a structure.",
+    "quote": "Removal of electrical wiring in demolition of a structure.",
+    "topic": "permits"
+  },
+  {
+    "fact": "A Rough-in Permit allows for the installation of electrical cables, conduits, device boxes, recessed panels without breakers, and service equipment before the full permit is issued.",
+    "quote": "You can get a Rough-in Permit to install cables before the full permit is issued.\n\nThis includes:\n\nElectrical cables, conduits, device boxes, recessed panels (without breakers), and service equipment.",
+    "topic": "permits"
+  },
+  {
+    "fact": "To obtain a Rough-in Permit, an application for an Electrical Permit including plans and fees must first be submitted and accepted for review.",
+    "quote": "You must first submit an application for an Electrical Permit including plans and the associated fees. You must request and describe rough-in work on the permit application. Once the Electrical Permit application and associated plans are accepted for review, you must submit a separate application for the rough-in approval.",
+    "topic": "process"
+  },
+  {
+    "fact": "Rough-in approval cannot be obtained once the full Electrical Permit has been approved.",
+    "quote": "You cannot get rough-in approval once the full permit has been approved.",
+    "topic": "process"
+  },
+  {
+    "fact": "Rough-in approval lasts for 60 days and the work must not be concealed.",
+    "quote": "Rough-in approval lasts for 60 days and the work must not be concealed.",
+    "topic": "process"
+  },
+  {
+    "fact": "Any property owner or their authorized agent, such as a licensed electrical contractor, PA design professional, attorney, or licensed expediter, can apply for an Electrical Permit.",
+    "quote": "Any property owner or their authorized agent can apply for this license. Authorized agents may include:\n\nLicensed electrical contractor.\n\nPA design professional.\n\nAttorney.\n\nLicensed expediter.",
+    "topic": "process"
+  },
+  {
+    "fact": "The permit application must include the complete scope of work and current owner information, and if the property was recently sold, a copy of the settlement sheet or deed must be submitted.",
+    "quote": "The permit application must include the complete scope of work and current owner information.\n\nIf the property was recently sold, submit a copy of the settlement sheet or deed with the application.",
+    "topic": "process"
+  },
+  {
+    "fact": "Permit applications must be submitted under the legal address established by the Office of Property Assessment (OPA).",
+    "quote": "You must apply for all permits under the legal address established by the Office of Property Assessment (OPA).",
+    "topic": "process"
+  },
+  {
+    "fact": "A licensed electrical contractor must perform all electrical work and must have an active license, be current on all City of Philadelphia taxes, and have current insurance on file with L&I.",
+    "quote": "A licensed electrical contractor must perform all electrical work. The contractor must:\n\nHave an active license.\n\nBe current on all City of Philadelphia taxes.\n\nHave current insurance on file with L&I.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "If anyone other than the Electrical Contractor serves as the applicant, the application must include a signed statement on the Electrical Contractor’s letterhead affirming association with the project.",
+    "quote": "If anyone other than the Electrical Contractor serves as the applicant, the application must be accompanied by a signed statement on the Electrical Contractor’s letterhead affirming association with the project.",
+    "topic": "process"
+  },
+  {
+    "fact": "Beginning July 1, 2026, contractors listed on any permit application that includes an electric vehicle charger must have a valid Electric Vehicle Infrastructure Training certification.",
+    "quote": "Beginning July 1, 2026 , the contractor listed on any permit application that includes an electric vehicle charger must have a valid Electric Vehicle Infrastructure Train",
+    "topic": "licenses"
+  }
+]

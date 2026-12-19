@@ -116,6 +116,25 @@ def cmd_extract(site_dir):
            "claims_total": len(claims), "claims": claims}
     os.makedirs(os.path.join(W, "verify", "claims"), exist_ok=True)
     path = os.path.join(W, "verify", "claims", site_name(site_dir) + ".json")
+    # merge: carry over verdicts for claims whose (page, normalized text) is unchanged,
+    # so re-extracting after a fix does not wipe audits of untouched pages.
+    if os.path.exists(path):
+        try:
+            old = json.load(open(path))
+            oldmap = {(c.get("page"), re.sub(r"\s+", " ", c.get("text", "")).strip()): c
+                      for c in old.get("claims", [])}
+            carried = 0
+            for c in claims:
+                k = (c["page"], re.sub(r"\s+", " ", c["text"]).strip())
+                if k in oldmap:
+                    prev = oldmap[k]
+                    for f in ("verdict", "quote", "quote_verbatim", "note", "audited_at"):
+                        if f in prev:
+                            c[f] = prev[f]
+                    carried += 1
+            print(f"carried {carried} prior verdicts")
+        except Exception:
+            pass
     json.dump(out, open(path, "w"), indent=1)
     print(f"{len(claims)} claims across {len(set(c['page'] for c in claims))} pages -> {path}")
 

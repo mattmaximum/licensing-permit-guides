@@ -31,29 +31,10 @@
  "discord_channel_id": "1500218527947427920",
  "cycle_numbering": "run 3 cycles numbered from 101 per run-3 assignment",
  "delegation": {
-  "model": "qwen38-27b",
-  "endpoint": "http://192.168.88.222:8000/v1/chat/completions",
-  "key_source": "~/.hermes/config.yaml (read at call time; never print/log/commit)",
-  "thinking": "off for drafting; on(max_tokens 8000) for audits, fall back to off if empty",
-  "pool": {
-   "tool": "tools/delegate_pool.py",
-   "POOL_N": 4
-  },
-  "job_dirs": {
-   "queue": "jobs/queue",
-   "done": "jobs/done",
-   "prompts": "jobs/prompts",
-   "ledger": "jobs/ledger.jsonl"
-  },
-  "targets": {
-   "min_in_flight": 2,
-   "total_jobs": 80,
-   "busy_pct": 60
-  },
-  "calls": 2,
-  "failures": 0,
-  "reworks": 0,
-  "probe": "cycles/100-probe.json (19.2/30.4/58.4 tok/s at conc 1/2/4)"
+  "POOL_N": 4,
+  "secondary_pool": 2,
+  "secondary_dir": "jobs2",
+  "note": "second daemon (pid 3040116) runs facts-* from jobs2/queue in parallel with audits"
  },
  "sites": {
   "site1": {
@@ -108,15 +89,27 @@
    "lookup": "public.nclicensing.org/Public/Search (resolves)",
    "local_only": false
   },
-  "fact_jobs": 20
+  "fact_jobs": 20,
+  "fact_progress": {
+   "electrical-pa": {
+    "sources_done": 4,
+    "facts_verified": 66,
+    "pending": 3
+   },
+   "contractor-tx": {
+    "sources_done": 0,
+    "pending": 6
+   },
+   "plumbing-nc": {
+    "sources_done": 0,
+    "pending": 7
+   }
+  }
  },
  "audit_progress": {
   "claims_total": 122,
-  "audited": 27,
-  "supported": 11,
-  "partial": 9,
-  "unsupported": 5,
-  "missing_condition": 2,
-  "as_of": "2026-12-19T20:40Z"
+  "as_of": "2026-12-19T21:30Z",
+  "note": "site 24/49 audited, roofing-fl 37/40, hvac-fl 14/33; fixes queued per page; re-audit after splice",
+  "fix_jobs": 12
  }
 }

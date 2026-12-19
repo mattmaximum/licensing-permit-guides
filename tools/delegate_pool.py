@@ -28,9 +28,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from llm_key import get_endpoint
 
 W = "/home/hermes/overnight-licensing-site"
-QDIR = os.path.join(W, "jobs", "queue")
-IDIR = os.path.join(W, "jobs", "inflight")
-DDIR = os.path.join(W, "jobs", "done")
+_JD = os.environ.get("DELEGATE_JOBS_DIR")  # optional secondary jobs dir (queue2 etc.)
+if _JD:
+    QDIR = os.path.join(W, _JD, "queue")
+    IDIR = os.path.join(W, _JD, "inflight")
+    DDIR = os.path.join(W, _JD, "done")
+else:
+    QDIR = os.path.join(W, "jobs", "queue")
+    IDIR = os.path.join(W, "jobs", "inflight")
+    DDIR = os.path.join(W, "jobs", "done")
 PDIR = os.path.join(W, "jobs", "prompts")
 LEDGER = os.path.join(W, "jobs", "ledger.jsonl")
 MAX_LIFETIME_S = 4 * 3600 + 1800  # daemon self-exit safety

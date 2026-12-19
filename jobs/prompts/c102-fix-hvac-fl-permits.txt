@@ -1,0 +1,427 @@
+You are fixing audit findings on a public educational page about licensing and permits. An audit checked every cited claim on the page against the saved official source and found problems. For each claim below, produce a corrected version.
+
+PAGE: sites/hvac-fl/permits.html (published at https://mattmaximum.github.io/licensing-permit-guides/sites/hvac-fl/permits.html)
+
+CURRENT PAGE HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mechanical (HVAC) permits are issued by county building departments. For example, Orange County&#x27;s permit office publishes its mechanical permit…">
+  <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/hvac-fl/permits.html">
+  <title>Permits — FL HVAC Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida HVAC Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>HVAC and mechanical permits in Florida</h1>
+
+    <section aria-labelledby="who-issues">
+      <h2 id="who-issues">Who issues permits</h2>
+      <p>Mechanical (HVAC) permits are issued by county building departments. For example, Orange County's permit office publishes its <a href="https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx">mechanical permit requirements</a>.</p>
+    </section>
+
+    <section aria-labelledby="orange-example">
+      <h2 id="orange-example">Worked example: Orange County</h2>
+      <p>The following details are specific to Orange County, as published by the <a href="https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx">Orange County permit office</a>:</p>
+      <ul>
+        <li>If a homeowner is doing their own work, they must complete an Owner Builder Disclosure Statement.</li>
+        <li>A Notice of Commencement is required when the value of work exceeds the county's threshold.</li>
+        <li>The county needs the building class (new or existing), building type (residential, commercial, or mobile home), and type of work (new, alteration, addition, repair).</li>
+        <li>For new construction and additions, the building permit number is required.</li>
+        <li>For a change-out (such as an air-conditioner replacement), the county asks whether ductwork is involved.</li>
+        <li>Applications are reviewed for compliance.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="before-apply">
+      <h2 id="before-apply">Before you apply</h2>
+      <p>Ask the local building department whether the job requires a permit and follow that office's application process. Requirements differ by county, so always check with the specific jurisdiction where the work will take place (see <a href="https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx">Orange County's mechanical permit page</a> for one example).</p>
+    </section>
+
+    <aside class="callout" role="note">
+      <p>Requirements differ by county — confirm with your local building department before hiring or starting work.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+    <p>Sources checked: 2026-12-19</p>
+  </footer>
+</body>
+</html>
+
+
+CLAIMS WITH PROBLEMS:
+- claim_id: hvac-fl-permits-01
+  page text: "Mechanical (HVAC) permits are issued by county building departments. For example, Orange County's permit office publishes its mechanical permit requirements ."
+  cited hrefs: https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx
+  audit verdict: PARTIAL
+  audit quote: "If application information is complete and approved and all applicable fee payments were completed on Fast Track, the mechanical permit is issued to property owner or contractor and emailed to the con"
+  reason: quote is verbatim but supports only part of the claim
+- claim_id: hvac-fl-permits-03
+  page text: "Ask the local building department whether the job requires a permit and follow that office's application process. Requirements differ by county, so always check with the specific jurisdiction where the work will take place (see Orange County's mechanical permit page for one example)."
+  cited hrefs: https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx
+  audit verdict: PARTIAL
+  audit quote: "For questions, please call Permitting (Sub-Trades):"
+  reason: quote is verbatim but supports only part of the claim
+
+
+SAVED OFFICIAL SOURCES (the ONLY sources you may cite — their full cleaned text follows):
+### official-orangecounty-mechanical-permit.html
+URL: https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx
+Mechanical Permit
+
+Skip to main content
+
+Accessibility
+
+Language
+
+Payment Center
+
+Follow Us On
+
+Search our site
+
+Residents
+
+Visitors
+
+Businesses
+
+Employees
+
+About Us
+
+Site Map
+
+A To Z Index
+
+Accessibility
+
+Language
+
+Payment Center
+
+Browse Services
+
+Search our site
+
+Browse Services
+
+RESIDENTS
+
+Resident Home Page
+
+Animals & Pets
+
+Area Agencies
+
+Arts & Culture
+
+Community & Family Services
+
+Consumer Protection
+
+County Commission (BCC)
+
+Emergency & Safety
+
+Employment & Volunteerism
+
+Environment
+
+Health Services
+
+Get Involved
+
+Neighborhoods & Housing
+
+Open Government
+
+Orange County Library System
+
+Orange TV
+
+Parks
+
+Payment Center
+
+Permits & Licenses
+
+Sustainability
+
+Traffic & Transportation
+
+Visit Orlando
+
+Volunteer Opportunities
+
+Water, Garbage & Recycling
+
+VISITORS
+
+Visitors Home Page
+
+Arts and Culture
+
+Consumer Protection
+
+Convention Center
+
+County Commission (BCC)
+
+Emergency & Safety
+
+Environment
+
+Orange County Library System
+
+Orange County Regional History Center
+
+Parks
+
+Visit Orlando
+
+BUSINESSES
+
+Economic Development
+
+Business Resources
+
+Area Agencies
+
+Convention Center
+
+County Commission (BCC)
+
+Employment & Volunteerism
+
+Environment
+
+Health Services
+
+Open Government
+
+Payment Center
+
+Permits & Licenses
+
+Planning & Development
+
+Sustainability
+
+Traffic & Transportation
+
+Vendor Services
+
+Water, Garbage and Recycling
+
+EMPLOYEES
+
+Essential Employee Info: myOCHR
+
+Upload Your Benefits Documents
+
+Verification of Employment
+
+Career Opportunities
+
+Fire Rescue Careers
+
+Corrections Careers
+
+Job Descriptions
+
+New Hire Hub
+
+Employee Benefits
+
+Open Enrollment
+
+Retirement Benefits
+
+myOCWellness
+
+OC MINDMATTERS
+
+ABOUT US
+
+You are here: Permits
+|
+Mechanical Permit
+
+One-Stop
+
+Permitting Guide
+
+Fast Track
+
+Online Services
+
+Permitting Forms
+
+All Permit Types
+
+Permits & Licenses
+
+Mechanical Permits
+Submission requirements and instructions
+Process
+
+Complete and submit an application for a Mechanical Permit on Fast Track . See the Fast Track Training Videos for detailed instructions.
+
+Homeowners doing their own work are required to complete an
+
+Owner Builder Disclosure Statement . Please view the
+
+Owner-Builder Online Permitting instructions .
+
+An owner-builder may act as Contractor under Exemption to F.S. 489.103(7)(a) .
+
+Only a Licensed Contractor is allowed to give Power of Attorney to an agent. Power of Attorney must be original, site specific and notarized.
+
+If value of work exceeds $15,000, a Notice of Commencement is required.
+
+The following information is required for permit issuance:
+
+Building Class: New or Old
+
+Type of Building:
+
+Residential Commercial
+
+Mobile Home
+
+Type of Work: New, Alteration, Addition, or Repair.
+
+What is the value of the work being done? (include value of labor, material and equipment).
+
+If new construction or addition, we need to know the building permit number.
+
+What type of system is being installed? (split system, package unit, heat pump or straight cool).
+
+For AC installation.
+
+How many units are being installed?
+
+What is the tonnage per unit? (if installing multiple units, we need to know the total tonnage)
+
+For heating.
+
+How many units are being installed?
+
+What is the KW or BTU’s per unit? (if installing multiple units).
+
+If work is a Change-Out (replacing AC), does the work require ductwork? Yes or No.
+
+Are there going to be exhaust fans, dryer fans or range vents installed? If yes, how many?
+
+NOTE: For grease hoods, heat hoods, refrigeration, chill water refrigeration piping or other mechanical work please contact our office for additional requirements.
+
+Application is reviewed for compliance.
+
+If application information is complete and approved and all applicable fee payments were completed on Fast Track, the mechanical permit is issued to property owner or contractor and emailed to the contact information listed on the Fast Track permit application.
+
+Fees
+
+Fee Schedule .
+
+Contact Us
+
+For questions, please call Permitting (Sub-Trades):
+
+Phone: (407) 836-5564
+
+Email: eSubs@ocfl.net
+
+County Commission (BCC)
+
+Open Government
+
+Media Center
+
+Animals & Pets
+
+Convention Center
+
+Community & Family Services
+
+Culture & Parks
+
+Economic Development
+
+Emergency & Safety
+
+Employment & Volunteerism
+
+Environment
+
+Health Services
+
+Jail & Inmate Services
+
+Medical Examiner
+
+Neighborhoods & Housing
+
+Permits & Licenses
+
+Planning & Development
+
+Traffic & Transportation
+
+Vendor Services
+
+Water, Garbage & Recycling
+
+Zoning
+
+© 2026 Orange County Government, Florida
+
+Privacy & Terms
+
+· AI Disclaimer
+
+· Accessibility
+
+· Title VI
+
+· Browse Contacts
+
+· 311 Help & Info
+
+Follow Us On
+
+opens in a new tab
+pdf opens in a new tab
+video opens in a new tab
+
+TASK — for EACH claim, decide:
+- FIX: rewrite the claim so it is FULLY supported by the quoted saved source. Output the corrected list item as HTML (<li>...</li>), keeping a citation <a href="..."> link to the saved source URL. Narrow the claim to exactly what the source supports. Do not add facts, fees, prices or dollar amounts that the source does not state (legal thresholds stated by the source, e.g. dollar limits that are conditions, may be quoted).
+- REMOVE: if the source supports none of the claim, set action REMOVE and new_li_html to null.
+- If a claim cites a URL with NO saved copy (marked NOT-SAVED above), you may only FIX it by re-citing a saved source below, or REMOVE it.
+
+OUTPUT FORMAT — ONLY a JSON array, one object per claim, in the same order:
+[{"claim_id": "...", "action": "FIX" or "REMOVE", "new_li_html": "<li>...</li> or null", "quote": "<verbatim contiguous excerpt from the saved source text that fully supports new_li_html; empty string for REMOVE>", "source_url": "<the saved source URL cited in new_li_html>"}]
+
+RULES:
+- "quote" must be copied EXACTLY and CONTIGUOUSLY from the saved source text below. No edits, no merging fragments.
+- The claim must be fully derivable from the quote alone.
+- Keep the surrounding page style: plain <li> items, citation links like the rest of the page.
+- Do not change anything else on the page. Do not output the whole page.

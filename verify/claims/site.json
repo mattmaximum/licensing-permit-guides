@@ -1,15 +1,15 @@
 {
  "site": "site",
- "generated_at": "2026-12-19T21:02:43Z",
+ "generated_at": "2026-12-19T21:23:32Z",
  "claims_total": 49,
- "claims_supported": 1,
- "claims_supported_pct": 2.0,
+ "claims_supported": 9,
+ "claims_supported_pct": 18.4,
  "verdict_counts": {
-  "SUPPORTED": 1,
-  "PARTIAL": 1,
-  "UNSUPPORTED": 1,
-  "MISSING-CONDITION": 0,
-  "NO-VERDICT": 46
+  "SUPPORTED": 9,
+  "PARTIAL": 9,
+  "UNSUPPORTED": 4,
+  "MISSING-CONDITION": 2,
+  "NO-VERDICT": 25
  },
  "claims": [
   {
@@ -19,8 +19,10 @@
    "hrefs": [
     "https://tsbpe.texas.gov/find-a-licenseregistration/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Search by License Number",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-checklist-02",
@@ -29,8 +31,10 @@
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Get the bids in writing, and look for detail about exactly what will be done.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-checklist-03",
@@ -40,8 +44,10 @@
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-checklist-04",
@@ -51,8 +57,10 @@
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-checklist-05",
@@ -61,8 +69,10 @@
    "hrefs": [
     "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Never pay the entire bill up front and be wary if a contractor asks for a large down payment.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-checklist-06",
@@ -71,8 +81,10 @@
    "hrefs": [
     "https://tsbpe.texas.gov/file-a-complaint/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "File a Complaint \u2013 Texas State Board of Plumbing Examiners",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-index-01",
@@ -117,8 +129,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-02",
@@ -127,8 +141,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require a formal review by plan review staff.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-03",
@@ -137,8 +153,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-04",
@@ -147,8 +165,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "UNSUPPORTED",
+   "quote": "NONE",
+   "quote_verbatim": false,
+   "note": "no quote provided"
   },
   {
    "claim_id": "site-permits-05",
@@ -157,8 +177,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "The \" Do I Need A Permit? \" interactive tool can help you determine if your project requires a permit and your next steps based on your jurisdiction, property type, and permitting needs.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-06",
@@ -167,8 +189,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "Call our new phone line at 512-978-4000 to reach DSD during business hours.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-07",
@@ -177,8 +201,10 @@
    "hrefs": [
     "https://www.houstontx.gov/business/plan/permits-inspections"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "The City fee schedule displays all permit, license, and registration fees established by authority of the City of Houston Code of Ordinances. Visit the City of Houston Fee Schedule web page to review all fees. Building Permits The Building Code Enforcement enforces the City of Houston Construction Codes for both residential and commercial construction. Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits. Additionally, customers may schedule inspections, view inspection history, check the status of submitted plans, and search for permits sold within the last three years. Visit the Building Code Enforcement Home Page. Inspections & Certificates of Occupancy The building code states that \"All construction or work for which a permit is required shall be subject to inspection by the building official and all such construction or work shall remain accessible and exposed for inspection purposes until approved by the building official\".",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-08",
@@ -187,8 +213,10 @@
    "hrefs": [
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "MISSING-CONDITION",
+   "quote": "Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-permits-09",
@@ -197,8 +225,10 @@
    "hrefs": [
     "https://docsonline.sanantonio.gov/FileUploads/dsd/Plumbing_App09.pdf"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "BuildSA Portal Plumbing, Gas & Sewer Permit Application",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-process-01",
@@ -207,8 +237,10 @@
    "hrefs": [
     "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "A partial payment schedule will usually specify what part of the job has been done when a partial payment is due.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-process-02",
@@ -218,8 +250,10 @@
     "https://tsbpe.texas.gov/find-a-licenseregistration/",
     "https://tsbpe.texas.gov/license-types/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "SUPPORTED",
+   "quote": "There are four types of plumbing licenses: Tradesman Plumber-Limited , Journeyman Plumber , Master Plumber , and Plumbing Inspector .",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-process-03",
@@ -228,8 +262,10 @@
    "hrefs": [
     "https://www.austintexas.gov/development-services/types-permits"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "UNSUPPORTED",
+   "quote": "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require formal review by plan review staff. You must be registered as a contractor before you apply.",
+   "quote_verbatim": false,
+   "note": "quote not found verbatim in saved source"
   },
   {
    "claim_id": "site-process-04",
@@ -238,8 +274,10 @@
    "hrefs": [
     "https://tsbpe.texas.gov/license-types/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "UNSUPPORTED",
+   "quote": "The Texas State Board of Plumbing Examiners is the state agency responsible for licensing plumbers in Texas and has the authority to issues licenses, endorsements, and registrations.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-process-05",
@@ -250,8 +288,10 @@
     "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
     "https://www.houstontx.gov/business/plan/permits-inspections"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "MISSING-CONDITION",
+   "quote": "Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day.",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-process-06",
@@ -261,8 +301,10 @@
     "https://tsbpe.texas.gov/file-a-complaint/",
     "https://tsbpe.texas.gov/"
    ],
-   "verdict": "NO-VERDICT",
-   "note": "sidekick output missing for this claim"
+   "verdict": "PARTIAL",
+   "quote": "Mon - Fri: 7:30am - 4:30pm (512) 936-5200",
+   "quote_verbatim": true,
+   "note": ""
   },
   {
    "claim_id": "site-red-flags-01",

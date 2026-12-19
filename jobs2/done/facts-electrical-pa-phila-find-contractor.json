@@ -1,0 +1,13 @@
+{
+ "id": "facts-electrical-pa-phila-find-contractor",
+ "status": "ok",
+ "latency_s": 556.4,
+ "chars": 3711,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 874,
+ "ts": "2026-12-19T21:34:14Z"
+}

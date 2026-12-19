@@ -1,0 +1,13 @@
+{
+ "id": "audit-hvac-fl-process",
+ "status": "ok",
+ "latency_s": 1035.2,
+ "chars": 1733,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "",
+ "type": "audit",
+ "completion_tokens": 11874,
+ "ts": "2026-12-19T21:40:03Z"
+}

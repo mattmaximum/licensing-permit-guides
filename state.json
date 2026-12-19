@@ -129,11 +129,21 @@
    "result": "cycles/008-result.md",
    "delegations": 0,
    "ended": "2026-12-19T15:44:21Z"
+  },
+  {
+   "n": 9,
+   "type": "improve",
+   "target": "imp-shared-css (canonical shared/ + sync procedure)",
+   "delta_achieved": true,
+   "scorecard": "n/a (no site files touched)",
+   "result": "cycles/009-result.md",
+   "delegations": 0,
+   "ended": "2026-12-19T15:46:19Z"
   }
  ],
- "improve_cycles_done": 5,
+ "improve_cycles_done": 6,
  "explore_cycles_done": 2,
- "improve_since_last_explore": 2,
+ "improve_since_last_explore": 3,
  "last_consecutive_no_delta": 0,
  "sites": {
   "site1": {
@@ -196,5 +206,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T15:44:21Z"
+ "updated": "2026-12-19T15:46:19Z"
 }

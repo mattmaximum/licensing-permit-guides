@@ -80,3 +80,5 @@
 {"ts": "2026-12-19T15:42:48Z", "event": "heartbeat", "which": "h1", "discord_msg_id": "1583872122533707829", "channel": "1500218527947427920", "note": "connector was pending; connect action settled -> posted ok"}
 {"ts": "2026-12-19T15:42:48Z", "cycle": "008", "event": "orient", "elapsed_s": 4188, "elapsed_hm": "1h09m"}
 {"ts": "2026-12-19T15:45:06Z", "cycle": "008", "event": "result", "delta_achieved": true, "note": "a11y: focus-visible fix both sites; contrast/heading/alt/labels pass"}
+{"ts": "2026-12-19T15:45:53Z", "cycle": "009", "event": "orient", "elapsed_s": 4373, "elapsed_hm": "1h12m"}
+{"ts": "2026-12-19T15:46:19Z", "cycle": "009", "event": "result", "delta_achieved": true, "note": "shared/style.css canonical + sync README; byte-equal to both sites"}

@@ -18,7 +18,8 @@
   "detail": "Claim: This is a common best practice for clarity, but it is not a legal requirement. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 12,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-003"
  },
  {
   "id": "uv-site1-03",
@@ -28,7 +29,8 @@
   "detail": "Claim: Specific inspection rules and local variations are not detailed in the provided sources and should be confirmed with your local jurisdiction. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 13,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-003"
  },
  {
   "id": "uv-site1-04",
@@ -93,7 +95,8 @@
   "detail": "Claim: Whether a specific plumbing job requires a permit varies by jurisdiction and scope of work. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 19,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-003"
  },
  {
   "id": "explore-hvac-fl",

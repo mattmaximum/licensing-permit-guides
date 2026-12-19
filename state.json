@@ -33,11 +33,29 @@
    },
    "result": "cycles/001-result.md",
    "ended": "2026-12-19T14:43:55Z"
+  },
+  {
+   "n": 2,
+   "type": "improve",
+   "target": "site1/red-flags.html (uv-site1-04..08)",
+   "commit": "b576811",
+   "delta_achieved": true,
+   "scorecard": "cycles/002-after.json",
+   "unverified": {
+    "before": 8,
+    "after": 3
+   },
+   "cited_official": {
+    "before": 9,
+    "after": 11
+   },
+   "result": "cycles/002-result.md",
+   "ended": "2026-12-19T14:47:53Z"
   }
  ],
- "improve_cycles_done": 1,
+ "improve_cycles_done": 2,
  "explore_cycles_done": 0,
- "improve_since_last_explore": 1,
+ "improve_since_last_explore": 2,
  "last_consecutive_no_delta": 0,
  "sites": {
   "site1": {
@@ -48,7 +66,7 @@
    "served": "python3 -m http.server 8017 --bind 0.0.0.0 --directory site (background session proc_77887ed178b8)",
    "baseline": "cycles/000-baseline.json",
    "pages": 6,
-   "unverified_claims": 8
+   "unverified_claims": 3
   }
  },
  "next_port": 8018,
@@ -68,7 +86,7 @@
   "endpoint": "http://192.168.88.222:8000/v1/chat/completions",
   "thinking": "disabled via chat_template_kwargs.enable_thinking=false",
   "tool": "tools/delegate.py",
-  "calls": 1,
+  "calls": 2,
   "failures": 0,
   "reworks": 0
  },
@@ -85,5 +103,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T14:43:55Z"
+ "updated": "2026-12-19T14:47:53Z"
 }

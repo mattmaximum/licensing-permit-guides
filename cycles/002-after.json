@@ -1,0 +1,68 @@
+{
+ "site": "/home/hermes/overnight-licensing-site/site",
+ "generated_at": "2026-12-19T14:47:36Z",
+ "sources_dir": "/home/hermes/overnight-licensing-site/research/sources",
+ "pages": 6,
+ "page_list": [
+  "index.html",
+  "permits.html",
+  "process.html",
+  "red-flags.html",
+  "sources-faq.html",
+  "verify-license.html"
+ ],
+ "cited_official_sources": 11,
+ "cited_official_urls": [
+  "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx",
+  "https://docsonline.sanantonio.gov/FileUploads/dsd/Plumbing_App09.pdf",
+  "https://tsbpe.texas.gov/",
+  "https://tsbpe.texas.gov/file-a-complaint/",
+  "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "https://tsbpe.texas.gov/license-types/",
+  "https://www.austintexas.gov/development-services/types-permits",
+  "https://www.houstontx.gov/business/plan/permits-inspections",
+  "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html",
+  "https://www.tdlr.texas.gov/verify.htm",
+  "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
+ ],
+ "sources_saved": 24,
+ "cited_without_saved_copy": [],
+ "unverified_claims": 3,
+ "unverified_per_page": {
+  "process.html": 2,
+  "sources-faq.html": 1
+ },
+ "unverified_json_entries": 3,
+ "html_validation_errors": 0,
+ "html_validation_details": {
+  "index.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "permits.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "process.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "red-flags.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "sources-faq.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "verify-license.html": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "links_checked": 65,
+ "broken_links": 0,
+ "broken_link_details": [],
+ "overflow_390": [],
+ "overflow_check_skipped": false
+}

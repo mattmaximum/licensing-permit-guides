@@ -1,0 +1,82 @@
+[
+  {
+    "fact": "There are no license or registration requirements for commercial general contractors in San Antonio.",
+    "quote": "There are no license or registration requirements for commercial general contractors.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "A permit is required to perform limited repair and replacement work such as non-structural remodeling alterations, conversions, and modernizations.",
+    "quote": "You will need a permit to perform limited repair and replacement such as:\n\nNon-structural remodeling alterations\n\nConversions\n\nModernizations",
+    "topic": "permits"
+  },
+  {
+    "fact": "To receive a permit for limited repair and replacement work, you must be registered as a Home Improvement Contractor.",
+    "quote": "To receive a permit, you will need to be registered as a Home Improvement Contractor.",
+    "topic": "process"
+  },
+  {
+    "fact": "An FBI national background check is required for a Home Improvement Contractor license to be issued.",
+    "quote": "An FBI national background check will be required for a Home Improvement Contractor license to be issued.",
+    "topic": "process"
+  },
+  {
+    "fact": "The registration and renewal fee for a Home Improvement Contractor is $150 for two years.",
+    "quote": "Registration and renewal fee: $150 for two years",
+    "topic": "process"
+  },
+  {
+    "fact": "Home Improvement Contractors must maintain liability insurance with a minimum limit of $300,000 per occurrence for property damage and bodily injury.",
+    "quote": "$300,000 per occurrence (combined for property damage and bodily injury)",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Home Improvement Contractors must maintain liability insurance with a total policy limit of $600,000 for property damage and bodily injury coverage.",
+    "quote": "$600,000 (total amount the policy will pay for property damage and bodily injury coverage)",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Home Improvement Contractors must maintain liability insurance with a minimum limit of $300,000 for products and completed operations.",
+    "quote": "$300,000 for products and completed operations",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Registration as a Residential Building Contractor is required for new residential construction, structural alterations or remodeling, additions to residential structures, and foundation repairs or detached accessory buildings greater than 300 square feet.",
+    "quote": "You must be registered as a Residential Building Contractor for the following projects:\n\nNew residential construction\n\nAlterations or remodeling of existing homes that involve structural work\n\nAdditions to residential structures\n\nFoundation repairs or detached accessory buildings greater than 300 square feet",
+    "topic": "licenses"
+  },
+  {
+    "fact": "An FBI national background check is required for a Residential Building Contractor license to be issued.",
+    "quote": "An FBI national background check will be required for a Residential Building Contractor license to be issued.",
+    "topic": "process"
+  },
+  {
+    "fact": "The registration holder or one agent affiliated with a Residential Building Contractor must obtain a Residential ICC Certification or other certifications approved by the Building Official.",
+    "quote": "The registration holder or one agent affiliated with the contractor must obtain a Residential ICC Certification or other certifications approved by the Building Official",
+    "topic": "process"
+  },
+  {
+    "fact": "The registration and renewal fee for a Residential Building Contractor is $170 for two years.",
+    "quote": "Registration and renewal fee: $170 for two years",
+    "topic": "process"
+  },
+  {
+    "fact": "Residential Building Contractors must maintain liability insurance with a minimum limit of $500,000 per occurrence for property damage and bodily injury.",
+    "quote": "$500,000 per occurrence (combined for property damage and bodily injury)",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Residential Building Contractors must maintain liability insurance with a total policy limit of $1,000,000 for property damage and bodily injury.",
+    "quote": "$1,000,000 (total amount the policy will pay for property damage and bodily injury)",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Residential Building Contractors must maintain liability insurance with a minimum limit of $500,000 for products and completed operations.",
+    "quote": "$500,000 for products and completed operations",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Homeowners can verify contractor registration status using the Contractor Search tool provided by the City of San Antonio Development Services department.",
+    "quote": "Find a Contractor Sub-menu\n\nContractor Search",
+    "topic": "checklist"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "claim_id": "site-checklist-01",
+    "action": "FIX",
+    "new_li_html": "<li>\n        <div class=\"check-row\">\n          <input type=\"checkbox\" id=\"c1\">\n          <label for=\"c1\">Search for the license record</label>\n        </div>\n        <p class=\"why\">You can search for a license by name, license number, city, or county.</p>\n        <p class=\"sources\">Source: <a href=\"https://tsbpe.texas.gov/find-a-licenseregistration/\">TSBPE license search</a></p>\n      </li>",
+    "quote": "Search by Name\n\nSearch by Name for a Specified License Type\n\nSearch by License Number\n\nSearch by City\n\nSearch by County",
+    "source_url": "https://tsbpe.texas.gov/find-a-licenseregistration/"
+  },
+  {
+    "claim_id": "site-checklist-03",
+    "action": "FIX",
+    "new_li_html": "<li>\n        <div class=\"check-row\">\n          <input type=\"checkbox\" id=\"c3\">\n          <label for=\"c3\">Ask who pulls the permit</label>\n        </div>\n        <p class=\"why\">Licensed and registered contractors may apply for certain permits online, such as plumbing, electrical, and mechanical trade permits.</p>\n        <p class=\"sources\">Source: <a href=\"https://www.houstontx.gov/business/plan/permits-inspections\">City of Houston permits &amp; inspections</a></p>\n      </li>",
+    "quote": "Licensed and registered contractors may apply for certain permits online such as plumbing, electrical and mechanical trade permits.",
+    "source_url": "https://www.houstontx.gov/business/plan/permits-inspections"
+  },
+  {
+    "claim_id": "site-checklist-05",
+    "action": "FIX",
+    "new_li_html": "<li>\n        <div class=\"check-row\">\n          <input type=\"checkbox\" id=\"c5\">\n          <label for=\"c5\">Watch for scam signs</label>\n        </div>\n        <p class=\"why\">Never pay the entire bill up front and be wary if a contractor asks for a large down payment.</p>\n        <p class=\"sources\">Source: <a href=\"https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html\">TDI contractor scam signs</a></p>\n      </li>",
+    "quote": "Never pay the entire bill up front and be wary if a contractor asks for a large down payment.",
+    "source_url": "https://www.tdi.texas.gov/consumer/storms/know-signs-of-contractor-scam.html"
+  }
+]

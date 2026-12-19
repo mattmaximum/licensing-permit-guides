@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "hvac-fl-permits-01",
+    "action": "FIX",
+    "new_li_html": "<li>Orange County's permit office publishes its <a href=\"https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx\">mechanical permit requirements</a>, including submission instructions and the process for issuing permits.</li>",
+    "quote": "Mechanical Permits\nSubmission requirements and instructions\nProcess",
+    "source_url": "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+  },
+  {
+    "claim_id": "hvac-fl-permits-03",
+    "action": "FIX",
+    "new_li_html": "<li>For questions about the application process, you can contact the local building department (e.g., <a href=\"https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx\">Orange County Permitting</a>).</li>",
+    "quote": "For questions, please call Permitting (Sub-Trades):",
+    "source_url": "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+  }
+]

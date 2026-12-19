@@ -1,0 +1,13 @@
+{
+ "id": "facts-contractor-tx-houstaun-new-business-guide",
+ "status": "ok",
+ "latency_s": 438.2,
+ "chars": 1667,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 410,
+ "ts": "2026-12-19T21:56:50Z"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "hvac-fl-index-01",
+    "action": "FIX",
+    "new_li_html": "<li><strong>Is my contractor licensed?</strong> The <a href=\"https://www2.myfloridalicense.com/construction-industry/\">Department of Business and Professional Regulation</a> houses the Construction Industry Licensing Board, which is responsible for licensing and regulating the construction industry.</li>",
+    "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+    "source_url": "https://www2.myfloridalicense.com/construction-industry/"
+  },
+  {
+    "claim_id": "hvac-fl-index-02",
+    "action": "FIX",
+    "new_li_html": "<li><strong>Does my job need a permit?</strong> For example, <a href=\"https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx\">Orange County publishes submission requirements and instructions for mechanical permits</a>.</li>",
+    "quote": "Mechanical Permits\nSubmission requirements and instructions",
+    "source_url": "https://www.orangecountyfl.net/PermitsLicenses/Permits/MechanicalPermit.aspx"
+  }
+]

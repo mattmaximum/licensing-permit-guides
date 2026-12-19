@@ -1,0 +1,13 @@
+{
+ "id": "draft-electrical-pa-index",
+ "status": "ok",
+ "latency_s": 110.3,
+ "chars": 4633,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 1173,
+ "ts": "2026-12-19T22:20:06Z"
+}

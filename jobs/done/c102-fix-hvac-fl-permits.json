@@ -1,0 +1,13 @@
+{
+ "id": "c102-fix-hvac-fl-permits",
+ "status": "ok",
+ "latency_s": 50.2,
+ "chars": 1006,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "rewrite",
+ "completion_tokens": 292,
+ "ts": "2026-12-19T22:46:25Z"
+}

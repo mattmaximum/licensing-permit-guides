@@ -1,0 +1,13 @@
+{
+ "id": "facts-contractor-tx-sa-building-home-improvement",
+ "status": "ok",
+ "latency_s": 86.5,
+ "chars": 4842,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 1141,
+ "ts": "2026-12-19T22:00:26Z"
+}

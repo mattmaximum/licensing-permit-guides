@@ -1,1 +1,695 @@
-[]
+[
+ {
+  "fact": "The City of Houston does not issue a general business license.",
+  "quote": "THERE IS NO GENERAL BUSINESS LICENSE ISSUED BY THE CITY OF HOUSTON.",
+  "topic": "licenses",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "General contractors in Houston are not professionally licensed by the city or the state of Texas.",
+  "quote": "PRIME AND/OR GENERAL CONTRACTORS ARE NOT PROFESSIONALLY LICENSED IN HOUSTON OR BY THE STATE OF TEXAS. THERE IS NO \u201cGENERAL CONTRACTOR LICENSE\u201d.",
+  "topic": "licenses",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "Permits for general contractors must be obtained on a job-by-job basis.",
+  "quote": "Some permits (especially for GENERAL CONTRACTORS) must be obtained on a job-by-job basis.",
+  "topic": "permits",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "There is no comprehensive zoning ordinance in the City of Houston.",
+  "quote": "THERE IS NO COMPREHENSIVE ZONING ORDINANCE IN THE CITY OF HOUSTON.",
+  "topic": "process",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "Home businesses must check with the respective homeowner\u2019s association, civic club, county clerk, or other resources for applicable deed restrictions.",
+  "quote": "Home businesses must check with the respective homeowner\u2019s association, civic club, county clerk or other resources for applicable deed restrictions.",
+  "topic": "checklist",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "It is the business owner's responsibility to ensure they have obtained all necessary operating permits and licenses and comply with regulations.",
+  "quote": "It is your responsibility to ensure you have obtained all necessary operating permits and/or licenses and that you comply with all applicable government regulations.",
+  "topic": "checklist",
+  "source": "contractor-tx-houstaun-new-business-guide",
+  "source_url": "https://www.houstontx.gov/obo/solutionscenter/guides/NEW_BUSINESS_GUIDE.pdf"
+ },
+ {
+  "fact": "In Texas, a state license is not required to act as a General Contractor.",
+  "quote": "In Texas, anyone can be a General Contractor, including homeowners, and a state license is not required.",
+  "topic": "licenses",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "General Contractors in Austin must register with the City before being assigned to a Building Permit.",
+  "quote": "To apply for or activate a Building Permit, a General Contractor must first have an Austin Build + Connect (AB+C) Portal account and then register before being assigned to the Building Permit.",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "General Contractors are not required to update their registration annually because a state license is not required.",
+  "quote": "General Contractors are not required to update their registration annually since a license is not required.",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Mechanical, Electrical, and Plumbing (MEP) trade contractors in Texas are required to hold a license and registration with the applicable state board or department.",
+  "quote": "In the State of Texas, a license and registration are required for each type of trade with the applicable board or State department, along with the City of Austin\u2019s Building and Trade Contractor Services.",
+  "topic": "licenses",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Professional trade contractors in Austin must update their city registration annually.",
+  "quote": "Professional Trade Contractors must register once with the City of Austin and update their registration annually.",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Trade contractors must bring a valid photo state-issued ID card, trade contractor license, and/or master license for in-person or virtual registration appointments.",
+  "quote": "For trade contractor registration, the contractor must bring a valid photo state-issued ID card, trade contractor license, and/or master license for in-person or virtual appointments.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "The General Contractor assigned to a Building Permit is responsible for requesting and activating the permit, making payments, and performing work as approved.",
+  "quote": "The General Contractor (GC) assigned to the Building Permit is responsible for the following:\nRequesting and activating the Building Permit\nMaking payments for the Building Permit\nPerforming work as approved by the Building Permit Application",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "The General Contractor is responsible for scheduling related inspections, including the Final Building Permit Inspection, and obtaining the Certificate of Occupancy or Certificate of Completion.",
+  "quote": "Scheduling any related inspections, including the Final Building Permit Inspection\nObtaining the Certificate of Occupancy (CO), if applicable, or a Certificate of Completion (CC)",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Trade contractors are responsible for requesting and activating their specific trade permits, making payments, and performing the associated work.",
+  "quote": "A Trade Contractor or Homeowner acting as a Trade Contractor assigned to the Trade Permit (Mechanical, Electrical, Plumbing Permit) is responsible for the following:\nRequesting and activating the applicable trade permit(s) (i.e. mechanical, electrical, plumbing)\nMaking payments for the trade permit(s)\nPerforming all work associated with the trade permit(s)",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Trade contractors must update their City registration whenever their State license is updated.",
+  "quote": "Updating City registration whenever the State license is updated",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "All contractors must submit a Letter of Authorization for any changes to contact information, company ownership, agent changes, or license and insurance status.",
+  "quote": "All contractors must submit a Letter of Authorization for any changes to contact information, company ownership, agent changes, or license and insurance status.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Homeowners acting as contractors must register with Building and Trade Contractor Services before beginning construction associated with a building permit.",
+  "quote": "Before beginning any construction associated with a building permit and trade permit(s), trade contractors, general contractors, and homeowners acting as contractors must register as a Contractor with Building and Trade Contractor Services.",
+  "topic": "process",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Once registered, a General Contractor can activate a Building Permit that has been approved by Commercial or Residential Plan Review.",
+  "quote": "Activate a Building Permit that Commercial or Residential Plan Review has approved",
+  "topic": "permits",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Once registered, a Trade Contractor can activate a Related Trade Permit that has been approved by Commercial or Residential Plan Review.",
+  "quote": "Activate a Related Trade Permit that Commercial or Residential Plan Review has approved",
+  "topic": "permits",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Contractors can verify trade license holder identities for initial registrations by making an appointment with Building and Trade Contractor Services.",
+  "quote": "Ask general questions about Building (GC) and Trade Contractor Registrations, verify trade license holder identities for initial registrations, and get permit activations for commercial, multi-family, and single-family properties.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-registration",
+  "source_url": "https://www.austintexas.gov/development-services/contractor-registration"
+ },
+ {
+  "fact": "Trade contractors in Austin must be licensed by the State of Texas and registered with the City of Austin before performing work.",
+  "quote": "Trade contractors must be licensed by the State of Texas and must be registered with the City of Austin before performing any work.",
+  "topic": "licenses",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The following trades require a license in Austin: Electricians, Plumbers, Mechanical Contractors, Irrigation Contractors, Right-of-Way Contractors, and Fire Line Contractors.",
+  "quote": "The following trades require a license: Electricians\nPlumbers\nMechanical Contractors\nIrrigation Contractors\nRight-of-Way Contractors\nFire Line Contractors",
+  "topic": "licenses",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "A State of Texas license is not required to be a General Contractor for a Building Permit in Austin.",
+  "quote": "A State of Texas license is not required to be a General Contractor for a Building Permit.",
+  "topic": "licenses",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Homeowners should obtain at least three bids from different contractors for the same work and carefully compare them.",
+  "quote": "Obtain at least three bids from different contractors for the same work and carefully compare the bids.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Work should not begin until all parties have reviewed and signed a written agreement detailing the project scope, location, method, timeline, costs, and payment schedule.",
+  "quote": "Do not allow work to begin until all parties have reviewed and signed a written agreement or contract that details what, where, how, time span, costs, and payment schedule of your project.",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Full payment in advance of a project is not advisable, though a small retainer fee or payment for necessary materials may be appropriate prior to start.",
+  "quote": "Full payment in advance of the project is not advisable . A small retainer fee or payment for necessary materials may be appropriate prior to the start of the project.",
+  "topic": "red-flags",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Contractors who state that no permits or inspections are required for additions or alterations contrary to city code should be viewed with caution.",
+  "quote": "Therefore, be cautious of contractors who state no permits or inspections are required.",
+  "topic": "red-flags",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Contractors are required to obtain permits for their own work, so homeowners should be wary of contractors who ask them to obtain a permit on the contractor's behalf.",
+  "quote": "All contractors are required to obtain the permits for their own work; thus, be wary of a contractor who asks you to obtain a permit on their behalf.",
+  "topic": "red-flags",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Trade contractors are responsible for submitting their own applications for standalone trade work.",
+  "quote": "Trade contractors are responsible for submitting their own applications for standalone trade work.",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Homeowners should request and verify references and ask to see a list or photos of projects similar to their own.",
+  "quote": "Request and verify references, and request to see a list or photos of projects similar to yours.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Homeowners should check with the Better Business Bureau for any complaint records on their contractor.",
+  "quote": "Check with the Better Business Bureau for any complaint records on your contractor.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Before construction begins, homeowners should request proof of an active building permit and any required trade permits.",
+  "quote": "Before construction for your project begins, request proof of an \u201cActive\u201d building permit and any required trade permits.",
+  "topic": "checklist",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The status of building permits and inspections can be verified by visiting the Austin Build + Connect (AB+C) Public Search.",
+  "quote": "You can confirm if the permits were issued and Active by visiting our Austin Build + Connect (AB+C) Public Search .",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "Homeowners can monitor their contractor\u2019s inspection records during the project by visiting the Austin Build + Connect (AB+C) Public Search.",
+  "quote": "You can stay up to date with the status of inspections for the permit by visiting our Austin Build + Connect (AB+C) Public Search .",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Electricians for Electrical Permits can be confirmed via the Texas Department of Licensing and Regulation website.",
+  "quote": "Texas Department of Licensing and Regulation\nElectricians for Electrical Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Plumbers for Plumbing Permits can be confirmed via the Texas State Board of Plumbing Examiners website.",
+  "quote": "Texas State Board of Plumbing Examiners\nPlumbers for Plumbing Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Mechanical Contractors for Mechanical Permits can be confirmed via the Texas Department of Licensing and Regulation website.",
+  "quote": "Texas Department of Licensing and Regulation\nMechanical Contractors for Mechanical Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Irrigation Contractors for Plumbing Permits can be confirmed via the TCEQ Occupational Licenses website.",
+  "quote": "TCEQ Occupational Licenses\nIrrigation Contractors for Plumbing Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Right-of-Way Contractors for Driveway/Sidewalk Permits can be confirmed via the City of Austin Right-of-Way Contractors website.",
+  "quote": "City of Austin Right-of-Way Contractors\nRight-of-Way Contractors for Driveway/Sidewalk Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "The active license status of Fire Line Contractors for Fire Line Permits can be confirmed via the Texas Department of Insurance website.",
+  "quote": "Texas Department of Insurance\nFire Line Contractor for Fire Line Permit",
+  "topic": "process",
+  "source": "contractor-tx-austin-select",
+  "source_url": "https://www.austintexas.gov/development-services/how-select-contractor"
+ },
+ {
+  "fact": "A Residential Roofing Permit is required when the total value of the roofing work, including materials and labor, exceeds $500.",
+  "quote": "A Residential Roofing Permit is required when the total value of the roofing work (materials + labor) exceeds $500.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A registered roofing contractor or a property owner performing labor on their verified primary homestead with a filed Homeowner's Exemption Affidavit can apply for a Residential Roofing Permit.",
+  "quote": "Who can apply: A registered roofing contractor, OR a property owner on their verified primary homestead who files a Homeowner's Exemption Affidavit and performs the labor themselves.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "In-ground pools and spas always require a Residential Pool/Spa Permit and a separate Electrical Permit for all pool electrical work.",
+  "quote": "In-ground pools and spas: Always require a Residential Pool/Spa Permit. A separate Electrical Permit is also required for all pool electrical work.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A pool barrier fence is mandatory for in-ground pools and requires a Residential Accessory Structure Permit.",
+  "quote": "A pool barrier fence is mandatory and requires a Residential Accessory Structure Permit \u2014 this is the same permit type used for any fence.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Above-ground prefabricated pools are exempt from a permit only if they are accessory to a single-family or duplex, sit completely above adjacent grade, and hold 5,000 gallons or less.",
+  "quote": "Above-ground prefabricated pools: Exempt from a permit only if accessory to a single-family or duplex, sit completely above adjacent grade, and hold 5,000 gallons or less.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Like-for-like replacement of windows or doors typically does not need a permit if the work does not change the structural size of the opening or alter the wall sections.",
+  "quote": "Like-for-like replacement of windows or doors typically does not need a permit, provided the work does not change the structural size of the opening or alter the wall sections.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Adding a new opening or enlarging an existing opening for windows or doors always requires a permit.",
+  "quote": "Adding a new opening or enlarging an existing opening always requires a permit.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "In Historic Overlay and Conservation Districts, a Certificate of Appropriateness from Planning is required for any exterior modification, including like-for-like replacements, before work begins.",
+  "quote": "Historic Overlay and Conservation Districts: A Certificate of Appropriateness from Planning is required for ANY exterior modification \u2014 including like-for-like replacements \u2014 before work begins.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Retaining walls 4 feet or less in height typically do not require a permit unless they support a surcharge load above.",
+  "quote": "Retaining walls 4 feet or less (measured from bottom of footing to top of wall) typically do not require a permit, unless they support a surcharge load above \u2014 such as a driveway, a fence built directly on top, or a steep artificial slope directly behind the wall.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Retaining walls over 4 feet in height always require a permit and may need a sealed engineering plan.",
+  "quote": "Walls over 4 feet always require a permit and may need a sealed engineering plan.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A freestanding, open-air deck is exempt from a permit only if it is 30 inches or less above grade, not built over a basement or lower story, less than 200 square feet in total area, and located entirely outside of required front and side yard setbacks.",
+  "quote": "A freestanding, open-air deck is only exempt if it meets all four of these conditions: (1) 30 inches or less above grade, (2) not built over a basement or lower story, (3) less than 200 square feet in total area, and (4) located entirely outside of required front and side yard setbacks.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Decks 30 inches or more above grade always require a permit and may need guardrails per code.",
+  "quote": "Decks 30+ inches above grade always require a permit and may need guardrails per code.",
+  "topic": "permits",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Trade permits for electrical, plumbing, mechanical, or irrigation work must be performed by a licensed professional registered with the City of Dallas.",
+  "quote": "Each trade requires its own permit, its own inspections, and must be performed by a licensed professional registered with the City of Dallas.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Only a registered Master Electrician can pull an electrical permit, as Journeyman Electricians cannot pull permits independently.",
+  "quote": "Who can pull it: A registered Master Electrician. Journeyman Electricians cannot pull permits independently \u2014 they must work under a licensed Master Electrician. Must be registered in DallasNow.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A registered Master Plumber is required to pull a plumbing permit and must be registered in DallasNow.",
+  "quote": "Who can pull it: A registered Master Plumber. Must be registered in DallasNow.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A registered Air Conditioning Contractor is required to pull a mechanical permit and must be registered in DallasNow.",
+  "quote": "Who can pull it: A registered Air Conditioning Contractor. Must be registered in DallasNow.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A registered Lawn Sprinkler Contractor is required to pull an irrigation permit and must be registered in DallasNow.",
+  "quote": "Who can pull it: A registered Lawn Sprinkler Contractor. Must be registered in DallasNow.",
+  "topic": "licenses",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Each trade permit requires its own inspections, and the inspection fee is $125 per trade.",
+  "quote": "Each trade permit requires its own inspections, separate from the building permit inspections. Trade inspections are scheduled through the Inspections tab of the trade permit record \u2014 not the main building permit. The inspection fee is $125 per trade .",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "A reinspection fee of $75 per trade applies if the work fails an inspection.",
+  "quote": "A reinspection fee of $75 per trade applies if the work fails.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Standalone trade permits that are not connected to a primary record include a standard permit fee and a $15 technology fee.",
+  "quote": "Standalone trade permits (not connected to a primary) always include both a standard permit fee and a $15 technology fee.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "No technology fee or permit fee is charged for a trade record if it is correctly linked to a primary record by entering the exact primary record number.",
+  "quote": "When you mark YES on \"Is this application related to a primary record?\" and enter the correct primary record number, no technology fee or permit fee is charged for that trade record.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "The Primary Record number for a trade permit must be entered exactly, including every character, dash, and underscore, for the system to link the records correctly.",
+  "quote": "The Primary Record number must be entered exactly \u2014 every character, every dash, every underscore. If even one character is wrong, the system will not find the primary record, your trade record will not link correctly, and your inspections will not be recognized as part of the primary permit.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Trade contractors should obtain the Primary Record number from the General Contractor in writing to avoid errors from re-keying verbal information.",
+  "quote": "Get this number from your General Contractor in writing \u2014 do not retype from memory.",
+  "topic": "red-flags",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Each person or business should have only one DallasNow account to avoid problems with license linking and permit tracking.",
+  "quote": "One account per person: Each person or business should have only one DallasNow account. Multiple accounts can cause problems with license linking and permit tracking.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "The City of Dallas provides a free online permit portal called DallasNow for applying for permits, paying fees, and tracking records.",
+  "quote": "DallasNow is the City's online permit portal. You need a free account to apply for permits, pay fees, and track your records.",
+  "topic": "process",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "Requirements for permits and registrations can change, so homeowners and contractors must confirm current requirements with City staff before making project decisions.",
+  "quote": "Requirements change. Always confirm current requirements with City staff before making project decisions.",
+  "topic": "red-flags",
+  "source": "contractor-tx-dallas-guide",
+  "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/guide/Pages/default.aspx"
+ },
+ {
+  "fact": "There are no license or registration requirements for commercial general contractors in San Antonio.",
+  "quote": "There are no license or registration requirements for commercial general contractors.",
+  "topic": "licenses",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "A permit is required to perform limited repair and replacement work such as non-structural remodeling alterations, conversions, and modernizations.",
+  "quote": "You will need a permit to perform limited repair and replacement such as:\n\nNon-structural remodeling alterations\n\nConversions\n\nModernizations",
+  "topic": "permits",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "To receive a permit for limited repair and replacement work, you must be registered as a Home Improvement Contractor.",
+  "quote": "To receive a permit, you will need to be registered as a Home Improvement Contractor.",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "An FBI national background check is required for a Home Improvement Contractor license to be issued.",
+  "quote": "An FBI national background check will be required for a Home Improvement Contractor license to be issued.",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "The registration and renewal fee for a Home Improvement Contractor is $150 for two years.",
+  "quote": "Registration and renewal fee: $150 for two years",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Home Improvement Contractors must maintain liability insurance with a minimum limit of $300,000 per occurrence for property damage and bodily injury.",
+  "quote": "$300,000 per occurrence (combined for property damage and bodily injury)",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Home Improvement Contractors must maintain liability insurance with a total policy limit of $600,000 for property damage and bodily injury coverage.",
+  "quote": "$600,000 (total amount the policy will pay for property damage and bodily injury coverage)",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Home Improvement Contractors must maintain liability insurance with a minimum limit of $300,000 for products and completed operations.",
+  "quote": "$300,000 for products and completed operations",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Registration as a Residential Building Contractor is required for new residential construction, structural alterations or remodeling, additions to residential structures, and foundation repairs or detached accessory buildings greater than 300 square feet.",
+  "quote": "You must be registered as a Residential Building Contractor for the following projects:\n\nNew residential construction\n\nAlterations or remodeling of existing homes that involve structural work\n\nAdditions to residential structures\n\nFoundation repairs or detached accessory buildings greater than 300 square feet",
+  "topic": "licenses",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "An FBI national background check is required for a Residential Building Contractor license to be issued.",
+  "quote": "An FBI national background check will be required for a Residential Building Contractor license to be issued.",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "The registration holder or one agent affiliated with a Residential Building Contractor must obtain a Residential ICC Certification or other certifications approved by the Building Official.",
+  "quote": "The registration holder or one agent affiliated with the contractor must obtain a Residential ICC Certification or other certifications approved by the Building Official",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "The registration and renewal fee for a Residential Building Contractor is $170 for two years.",
+  "quote": "Registration and renewal fee: $170 for two years",
+  "topic": "process",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Residential Building Contractors must maintain liability insurance with a minimum limit of $500,000 per occurrence for property damage and bodily injury.",
+  "quote": "$500,000 per occurrence (combined for property damage and bodily injury)",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Residential Building Contractors must maintain liability insurance with a total policy limit of $1,000,000 for property damage and bodily injury.",
+  "quote": "$1,000,000 (total amount the policy will pay for property damage and bodily injury)",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Residential Building Contractors must maintain liability insurance with a minimum limit of $500,000 for products and completed operations.",
+  "quote": "$500,000 for products and completed operations",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Homeowners can verify contractor registration status using the Contractor Search tool provided by the City of San Antonio Development Services department.",
+  "quote": "Find a Contractor Sub-menu\n\nContractor Search",
+  "topic": "checklist",
+  "source": "contractor-tx-sa-building-home-improvement",
+  "source_url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement"
+ },
+ {
+  "fact": "Firms, businesses, individuals, or organizations obtaining permits for building, mechanical, plumbing, or electrical work in Fort Worth must have a valid Contractor Registration on file with the Development Services Department.",
+  "quote": "Any firm, business, individual or organization obtaining a permit related to the building, mechanical, plumbing or electrical provisions of the City of Fort Worth's Codes shall have on file in the Development Services Department a valid Contractor Registration signed by an official of the business",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Property owners of single-family residences are exempt from contractor registration requirements when performing work on their own homestead property.",
+  "quote": "The property owners of single-family residences when performing the work on their homestead property, meaning you own and live in the property.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Owners of commercial property are exempt from contractor registration requirements when installing banners on their own property pursuant to Section C02.1 of the Fort Worth Sign Code.",
+  "quote": "Owners of commercial property installing banners on their own property pursuant to Section C02.1 of the Fort Worth Sign Code.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Applicants for a Fort Worth Building Contractor Registration must provide a completed application and a copy of their valid driver's license.",
+  "quote": "Building contractor registration applicants must provide the completed application and a copy of their valid driver's license.",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Applicants for a Fort Worth Mechanical Contractor Registration must hold a valid State of Texas air conditioning and refrigeration license with proper endorsements.",
+  "quote": "Applicants for a Fort Worth Mechanical Contractor Registration shall hold a valid State of Texas air conditioning and refrigeration license with proper endorsements.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Applicants for a Fort Worth Electrical Contractor Registration must hold a valid State of Texas electrical contractor's license or State of Texas electrical sign contractor's license.",
+  "quote": "Applicants for a Fort Worth Electrical Contractor Registration shall hold a valid State of Texas electrical contractor's license or State of Texas electrical sign contractor's license.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Applicants for a Fort Worth Plumbing Contractor Registration must hold a valid State of Texas Master Plumber License or Texas Board of Irrigators License when required by the State of Texas or the City of Fort Worth Plumbing Code.",
+  "quote": "Applicants for a Fort Worth Plumbing Contractor Registration shall hold a valid State of Texas Master Plumber License or Texas Board of Irrigators License when required by the State of Texas or the City of Fort Worth Plumbing Code.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Applicants for a Fort Worth Sign Contractor Registration must hold a valid State of Texas Master Electrical Sign Contractor's License to install illuminated signs.",
+  "quote": "Applicants for a Fort Worth Sign Contractor Registration shall hold a valid State of Texas Master Electrical Sign Contractor's License in order to install illuminated signs.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Non-illuminated signs may be installed by a registered sign contractor without a State license.",
+  "quote": "Non-illuminated signs may be installed by a registered sign contractor without a State license.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Contractors performing commercial or utility construction on the City of Fort Worth right-of-way must be licensed and bonded.",
+  "quote": "To perform construction on the City of Fort Worth right-of-way, contractors must be license and bonded.",
+  "topic": "licenses",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Commercial and utility contractors registering for Parkway work in Fort Worth must provide an original $25,000 Parkway Contractors Bond with Power-of-attorney documentation.",
+  "quote": "Original $25,000 Parkway Contractors Bond with Power-of-attorney documentation.",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Commercial and utility contractors registering for Parkway work in Fort Worth must pay a license fee of $562.50.",
+  "quote": "License fee of $562.50",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Commercial and utility contractors registering for Parkway work in Fort Worth must provide a Certificate of Liability Insurance that names the City of Fort Worth as an additional insured.",
+  "quote": "Certificate of Liability Insurance\n\nThe Certificate must name the City of Fort Worth as an additional insured.",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Utility contractors registering for Parkway work in Fort Worth must provide $10 million umbrella coverage.",
+  "quote": "Utility Contractors must provide $10 million umbrella coverage",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Residential contractors registering for Parkway work in Fort Worth must provide an original $10,000 Parkway Contractors Bond with Power-of-attorney documentation.",
+  "quote": "Original $10,000 Parkway Contractors Bond with Power-of-attorney documentation.",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ },
+ {
+  "fact": "Residential contractors registering for Parkway work in Fort Worth must pay a license fee of $562.50.",
+  "quote": "License fee of $562.50",
+  "topic": "process",
+  "source": "contractor-tx-fortworth-registration",
+  "source_url": "https://www.fortworthtexas.gov/departments/development-services/permits/contractor-registration"
+ }
+]

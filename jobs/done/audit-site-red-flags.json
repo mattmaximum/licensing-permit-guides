@@ -1,0 +1,13 @@
+{
+ "id": "audit-site-red-flags",
+ "status": "error",
+ "latency_s": 0,
+ "chars": 0,
+ "attempt": 3,
+ "finish_reason": null,
+ "thinking": false,
+ "mode_note": "empty-with-thinking -> retried thinking-off",
+ "type": "audit",
+ "error": "empty content",
+ "ts": "2026-12-19T22:38:07Z"
+}

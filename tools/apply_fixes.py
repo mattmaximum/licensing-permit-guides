@@ -35,15 +35,30 @@ def li_regex_for(text):
 
 
 def find_li(raw, text):
+    """Locate the block enclosing the claim. Returns (start, end, kind)."""
     rx = li_regex_for(text)
     m = rx.search(raw)
     if not m:
         return None
-    start = raw.rfind("<li", 0, m.start())
-    end = raw.find("</li>", m.end())
-    if start == -1 or end == -1:
-        return None
-    return (start, end + 5)
+    li_start = raw.rfind("<li", 0, m.start())
+    li_close_before = raw.rfind("</li>", 0, m.start())
+    if li_start != -1 and li_start > li_close_before:
+        end = raw.find("</li>", m.end())
+        if end != -1:
+            return (li_start, end + 5, "li")
+    p_start = max(raw.rfind("<p>", 0, m.start()), raw.rfind("<p ", 0, m.start()))
+    if p_start != -1:
+        end = raw.find("</p>", m.end())
+        if end != -1:
+            return (p_start, end + 4, "p")
+    return None
+
+
+def li_to_p(nl):
+    """Deterministically convert a <li>...</li> fix into a <p>...</p>."""
+    inner = re.sub(r"^\s*<li[^>]*>", "", nl)
+    inner = re.sub(r"</li>\s*$", "", inner)
+    return "<p>" + inner.strip() + "</p>"
 
 
 def source_clean(url):
@@ -69,12 +84,16 @@ def validate_page(path):
 def main():
     dry = "--dry" in sys.argv
     applied, failed = [], []
+    reg_p = os.path.join(W, "jobs", "applied.json")
+    applied_set = set(json.load(open(reg_p))) if os.path.exists(reg_p) else set()
     for done_p in sorted(glob.glob(os.path.join(W, "jobs", "done", "c102-fix-*.json"))):
         d = json.load(open(done_p))
         if d.get("status") != "ok":
             failed.append((d.get("id"), "job not ok"))
             continue
         jid = d["id"]
+        if jid in applied_set:
+            continue  # already spliced in a previous run
         site = jid.split("-")[1] if jid.count("-") >= 2 else None
         # locate site + page from the prompt file
         prompt = open(os.path.join(W, "jobs", "prompts", jid + ".txt")).read()
@@ -83,7 +102,7 @@ def main():
             failed.append((jid, "cannot locate page in prompt"))
             continue
         page_path = pm.group(1)
-        out_p = d["out"]
+        out_p = d.get("out") or os.path.join(W, "jobs", "audit", jid + ".out")
         raw = open(out_p, encoding="utf-8", errors="replace").read()
         m = re.search(r"\[.*\]", raw, re.S)
         if not m:
@@ -110,7 +129,7 @@ def main():
                 continue
             span = find_li(new_html, c["text"])
             if not span:
-                problems.append(f"{cid}: <li> not located on page")
+                problems.append(f"{cid}: block not located on page")
                 continue
             if fx.get("action") == "REMOVE":
                 edits.append((span, None, cid, ""))
@@ -131,11 +150,13 @@ def main():
                 if quote not in src:
                     problems.append(f"{cid}: quote not verbatim in source")
                     continue
+                if span[2] == "p":
+                    nl = li_to_p(nl)  # claim lives in a <p>, not an <li>
                 edits.append((span, nl, cid, su))
         if problems:
             failed.append((jid, "; ".join(problems[:4])))
             continue
-        for (start, end), repl, cid, su in sorted(edits, key=lambda e: -e[0][0]):
+        for (start, end, _kind), repl, cid, su in sorted(edits, key=lambda e: -e[0][0]):
             new_html = new_html[:start] + (repl or "") + new_html[end:]
         # href check
         new_hrefs = set(re.findall(r'href="(http[^"]+)"', new_html))
@@ -156,6 +177,8 @@ def main():
             continue
         os.replace(tmp_p, page_full)
         applied.append((jid, page_path, len(edits), "applied"))
+        applied_set.add(jid)
+        json.dump(sorted(applied_set), open(reg_p, "w"))
     for a in applied:
         print("APPLIED", a)
     for f in failed:

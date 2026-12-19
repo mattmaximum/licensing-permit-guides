@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="List of official sources and frequently asked questions about electrical licensing and permits in Pennsylvania.">
+    <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/electrical-pa/sources-faq.html">
+    <title>Sources & FAQ | Pennsylvania Electrical Licensing & Permit Guide</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1><a href="index.html">Pennsylvania Electrical Licensing & Permit Guide</a></h1>
+        <nav aria-label="Main navigation">
+            <ul class="site-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="verify-license.html">Verify a license</a></li>
+                <li><a href="permits.html">Permits</a></li>
+                <li><a href="process.html">The process</a></li>
+                <li><a href="red-flags.html">Red flags & complaints</a></li>
+                <li><a href="sources-faq.html">Sources & FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Official Sources & Frequently Asked Questions</h1>
+
+        <section>
+            <h2>Official Sources Used on This Site</h2>
+            <p>The information on this website is derived from the following official government sources. Each source covers specific aspects of electrical licensing and permitting in Pennsylvania.</p>
+            <dl>
+                <dt><strong>Pittsburgh Trade Licenses</strong></dt>
+                <dd><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">City of Pittsburgh Trade Licenses</a> covers trade license requirements, application processes, and exam versions for Pittsburgh.</dd>
+
+                <dt><strong>Philadelphia Electrical Contractor License</strong></dt>
+                <dd><a href="https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-an-electrical-contractor-license/">Philadelphia Electrical Contractor License</a> covers license requirements, insurance, fees, and application procedures for Philadelphia.</dd>
+
+                <dt><strong>Philadelphia Electrical Permits</strong></dt>
+                <dd><a href="https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/building-and-repair-permits/get-an-electrical-permit/">Philadelphia Electrical Permits</a> covers permit types, exemptions, and application details for electrical work in Philadelphia.</dd>
+
+                <dt><strong>Find a Licensed Contractor (Philadelphia)</strong></dt>
+                <dd><a href="https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/">Find a Licensed Contractor</a> covers how to verify contractor licenses and permits in Philadelphia.</dd>
+
+                <dt><strong>Pittsburgh Permitting</strong></dt>
+                <dd><a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting">Pittsburgh Permitting</a> covers the permit process and requirements for electrical systems in Pittsburgh.</dd>
+
+                <dt><strong>PA Contractor Licensing (DLI)</strong></dt>
+                <dd><a href="https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/">PA Contractor Licensing</a> covers the state's stance on local municipal licensure requirements.</dd>
+
+                <dt><strong>PA Electricians Board (DOS)</strong></dt>
+                <dd><a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA Electricians Board</a> covers the new state board established by Act 108 of 2026.</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>Is there a state license for electricians in Pennsylvania?</h3>
+            <p>Currently, the Commonwealth of Pennsylvania has no state licensure or certification requirements for most construction contractors or their employees <a href="https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/">PA DLI</a>. However, Act 108 of 2026 was signed into law on October 22, 2026, establishing the State Board of Electrical Licensure <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>. This act includes a two-year period before electrical licensure requirements take effect <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>.</p>
+
+            <h3>Do I need a license to perform electrical work in Pittsburgh?</h3>
+            <p>Yes, the City of Pittsburgh requires an Electrical Trade License to perform electrical work within the city limits <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh Trade Licenses</a>. These trade licenses are issued to individuals rather than companies to verify their qualifications for performing trade work <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh Trade Licenses</a>.</p>
+
+            <h3>What are the experience requirements for a Pittsburgh Electrical Trade License?</h3>
+            <p>Applicants for a new Electrical Trade License in Pittsburgh must provide documentation of at least six years of combined experience and education <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh Trade Licenses</a>. Applicants must also provide a valid government-issued photo ID and proof of passing a certified standardized test <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh Trade Licenses</a>.</p>
+
+            <h3>How do I verify if a contractor in Philadelphia is licensed?</h3>
+            <p>The Department of Licenses and Inspections (L&I) provides an online tool that lists all actively licensed contractors in Philadelphia along with any licensing violations they have <a href="https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/">Find a Licensed Contractor</a>. You can also use L&I's permit lookup tool to verify if a hired contractor has obtained the required permits <a href="https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/">Find a Licensed Contractor</a>.</p>
+
+            <h3>When does the new state electrical licensure take effect?</h3>
+            <p>Act 108 of 2026 includes a two-year period before electrical licensure requirements take effect <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>. The Bureau of Professional and Occupational Affairs (BPOA) and licensing boards cannot provide advisory opinions or interpretations of the law <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+        <p>Last updated: December 2026</p>
+        <p>Sources checked: 2026-12-19</p>
+    </footer>
+</body>
+</html>

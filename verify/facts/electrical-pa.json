@@ -460,5 +460,89 @@
   "topic": "checklist",
   "source": "electrical-pa-phila-find-contractor",
   "source_url": "https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/"
+ },
+ {
+  "fact": "Pittsburgh's Permits, Licenses & Inspections (PLI) department issues separate permits for electrical systems work.",
+  "quote": "PLI regulates construction by issuing a separate permit for types of work and for each system type as follows: building, demolition, land operations, signs, electrical systems, mechanical systems (including fuel gas), fire alarm systems, and suppression systems permits.",
+  "topic": "permits",
+  "source": "electrical-pa-pittsburgh-permitting",
+  "source_url": "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting"
+ },
+ {
+  "fact": "A permit is required to erect, install, enlarge, alter, repair, remove, convert, or replace any electrical system.",
+  "quote": "To erect, install, enlarge, alter, repair, remove, convert or replace any electrical, gas, mechanical, or plumbing system.",
+  "topic": "permits",
+  "source": "electrical-pa-pittsburgh-permitting",
+  "source_url": "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting"
+ },
+ {
+  "fact": "The Pittsburgh permit process consists of five steps: application submission, application review, permit issuance, permit inspections, and permit completion.",
+  "quote": "The permit process consists of the following steps:\n\nApplication Submission\n\nApplication Review\n\nPermit Issuance\n\nPermit Inspections\n\nPermit Completion",
+  "topic": "process",
+  "source": "electrical-pa-pittsburgh-permitting",
+  "source_url": "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting"
+ },
+ {
+  "fact": "PLI permit applications and requirements are configured based on permit type, structure type, work type, and work scope.",
+  "quote": "Permits, Licenses & Inspections (PLI) permit applications and associated requirements are configured based on permit type, structure type, work type, and work scope.",
+  "topic": "process",
+  "source": "electrical-pa-pittsburgh-permitting",
+  "source_url": "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting"
+ },
+ {
+  "fact": "The Commonwealth of Pennsylvania currently has no state licensure or certification requirements for most construction contractors or their employees.",
+  "quote": "The Commonwealth of Pennsylvania currently has no licensure or certification requirements for most construction contractors (or their employees).",
+  "topic": "licenses",
+  "source": "electrical-pa-dli-contractor-licensing",
+  "source_url": "https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/"
+ },
+ {
+  "fact": "Some of Pennsylvania's 2,562 municipalities have established local licensure or certification requirements for contractors or construction tradespeople.",
+  "quote": "Some of Pennsylvania\u2019s 2,562 municipalities have established local licensure or certification requirements for contractors or construction trades people.",
+  "topic": "licenses",
+  "source": "electrical-pa-dli-contractor-licensing",
+  "source_url": "https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/"
+ },
+ {
+  "fact": "Local municipal licensure or certification requirements typically pertain to home improvement contractors, electrical contractors (or electricians), and plumbing contractors (or plumbers).",
+  "quote": "Typically, these requirements pertain to home improvement contractors, electrical contractors (or electricians), and plumbing contractors (or plumbers).",
+  "topic": "licenses",
+  "source": "electrical-pa-dli-contractor-licensing",
+  "source_url": "https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/"
+ },
+ {
+  "fact": "The Pennsylvania Department of Labor and Industry maintains no records concerning municipalities that have established licensure or certification requirements because the Commonwealth has no jurisdiction in this matter.",
+  "quote": "Since the Commonwealth has no jurisdiction in this matter, the Department maintains no records concerning municipalities that have established licensure or certification requirements.",
+  "topic": "process",
+  "source": "electrical-pa-dli-contractor-licensing",
+  "source_url": "https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/"
+ },
+ {
+  "fact": "Information regarding local municipal licensure or certification requirements can only be obtained by contacting the municipality where the construction work will occur.",
+  "quote": "This information can only be obtained by contacting the municipality where construction work will occur.",
+  "topic": "process",
+  "source": "electrical-pa-dli-contractor-licensing",
+  "source_url": "https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/"
+ },
+ {
+  "fact": "Act 108 of 2026 was signed into law on October 22, 2026, establishing the State Board of Electrical Licensure.",
+  "quote": "Act 108 of 2026 was signed into law on October 22, 2026, establishing the State Board of Electrical Licensure.",
+  "topic": "licenses",
+  "source": "electrical-pa-dos-electricians-board",
+  "source_url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians"
+ },
+ {
+  "fact": "Act 108 of 2026 includes a two-year period before electrical licensure requirements take effect.",
+  "quote": "The Act provides a two-year period before licensure requirements take effect.",
+  "topic": "licenses",
+  "source": "electrical-pa-dos-electricians-board",
+  "source_url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians"
+ },
+ {
+  "fact": "The Bureau of Professional and Occupational Affairs (BPOA) and licensing boards cannot provide advisory opinions or interpretations of the law.",
+  "quote": "As a reminder, licensing boards and the Bureau of Professional and Occupational Affairs (BPOA) are unable to provide advisory opinions or interpretations of the law.",
+  "topic": "process",
+  "source": "electrical-pa-dos-electricians-board",
+  "source_url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians"
  }
 ]

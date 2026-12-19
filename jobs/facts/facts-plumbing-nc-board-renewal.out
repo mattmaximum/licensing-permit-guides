@@ -1,0 +1,66 @@
+[
+  {
+    "fact": "Licenses that expired in 2023 may be renewed before December 31, 2026, after which they will be retired and the licensee must pass exams to reinstate.",
+    "quote": "Licenses that expired in 2023 may be renewed before December 31, 2026. If not renewed, the license will be retired and the licensee must pass the exams to reinstate the license.",
+    "topic": "process"
+  },
+    "fact": "Licenses that expired in 2022 or earlier cannot be renewed and require the licensee to take and pass licensing exams to reinstate.",
+    "quote": "Licenses that expired in 2022 or earlier cannot be renewed, and the licensee must take and pass the licensing exams in order to reinstate the license.",
+    "topic": "process"
+  },
+  {
+    "fact": "Online renewal is available for licenses expiring in 2024, 2025, 2026, and 2027, as well as those that expired in 2023, 2024, or 2025.",
+    "quote": "Licenses that expired in 2023, 2024, or 2025, or are expiring in 2026 may be renewed online.",
+    "topic": "process"
+  },
+  {
+    "fact": "A convenience fee applies to online license renewals paid by credit card, and debit cards should not be used.",
+    "quote": "You are encouraged to renew online using a credit card to avoid the cost and uncertainty of mailing. A convenience fee will apply to credit card renewals. Please do not use a debit card for online renewal, as those may also incur fees.",
+    "topic": "process"
+  },
+  {
+    "fact": "Renewal invoices containing login credentials were mailed on September 30, 2026, and also sent via email if a valid address was on file.",
+    "quote": "Renewal invoices were mailed on September 30, 2026, which contained your username and password. If the Board had a valid e-mail address on file, licensees also received the renewal invoice via e-mail.",
+    "topic": "process"
+  },
+  {
+    "fact": "Paper renewal forms must be mailed with a check or money order payable to \"State Board of Examiners\"; counter checks, purchase orders, cash, and mailed credit card information are not accepted.",
+    "quote": "Please make checks or money orders payable to \"State Board of Examiners\" and mail to the address on the invoice. Please note that we do not accept \"counter checks\" or \"starter checks\" that do not bear the pre-printed account holder information and check number, nor do we accept purchase orders, online or telephone payments. Please do not send cash or credit card information through the mail.",
+    "topic": "process"
+  },
+  {
+    "fact": "Renewals are processed within 2-3 business days of receipt, and printed licenses arrive in the mail 3-5 days after processing.",
+    "quote": "Renewals are currently being processed within 2-3 business days of receipt, and the new expiration date is displayed on this website immediately upon processing. Please allow 3-5 days after processing for your printed license to arrive in the mail.",
+    "topic": "process"
+  },
+  {
+    "fact": "Homeowners can verify a license's current expiration date by entering the license number on the website; a \"License Not Found\" message indicates the license has not been renewed or is invalid.",
+    "quote": "You may check a license for the current expiration date by entering the license number . If the message \"License Not Found\" is displayed, the license has not been renewed for 2026 or may not be valid due to another issue.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "All plumbing licenses expire on the last day of December each year, and there is no grace period during which licensed activities may continue.",
+    "quote": "General Statutes 87-22 provides in part \"...All licenses expire on the last day of December in each year following their issuance or renewal.\" Contrary to popular belief, there is NO GRACE PERIOD following the expiration of a license, and all activities that require a license (bidding, contracting, supervising, installing, etc.) must cease until the license is renewed.",
+    "topic": "red-flags"
+  },
+  {
+    "fact": "The Board imposes a $25.00 late renewal fee if the license is not renewed and the required fee is not paid during the month of January.",
+    "quote": "General Status 87-22 provides in part \"...In the event of failure on the part of any person, firm or corporation to renew the license certificate annually and pay the required fee during the month of January in each year, the Board shall increase the license by twenty-five dollars ($25.00) to cover any additional expense associated with late renewal.\"",
+    "topic": "process"
+  },
+  {
+    "fact": "An expired license can be reinstated within three years of expiration upon written request and payment of the current fee, unpaid prior year fees, and the statutory processing fee.",
+    "quote": "21 NCAC 50.0409 REINSTATEMENT OF EXPIRED LICENSE - A license which expires may be reinstated within three years of the date of expiration upon written request and upon payment of the current license fee, the license fee for the unpaid prior years together with the processing fee imposed by G.S. 87-22.",
+    "topic": "process"
+  },
+  {
+    "fact": "If the correct renewal form and fees are not received by January 31, the Board may require payment of all unpaid annual fees before reissuing the license.",
+    "quote": "If the correct renewal form(s) and fee(s) are not received in the office by January 31, the Board may require payment of all unpaid annual fees before reissuing a license.",
+    "topic": "process"
+  },
+  {
+    "fact": "If a license is not renewed within three years after expiration, the Board requires the licensee to pass reexamination to reinstate it.",
+    "quote": "I f a license is not renewed within three years after expiration, the Board requires reexamination.\n\nGeneral Statutes 87-22 provides in part \"...the Board requires reexamination upon failure of a licensee to renew license within three years after expiration.\"",
+    "topic": "process"
+  }
+]

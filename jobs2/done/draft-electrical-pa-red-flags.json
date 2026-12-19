@@ -1,0 +1,13 @@
+{
+ "id": "draft-electrical-pa-red-flags",
+ "status": "ok",
+ "latency_s": 207.9,
+ "chars": 8562,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 2013,
+ "ts": "2026-12-19T22:31:24Z"
+}

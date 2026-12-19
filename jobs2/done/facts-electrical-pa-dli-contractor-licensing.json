@@ -1,0 +1,13 @@
+{
+ "id": "facts-electrical-pa-dli-contractor-licensing",
+ "status": "ok",
+ "latency_s": 904.3,
+ "chars": 1944,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 383,
+ "ts": "2026-12-19T21:49:30Z"
+}

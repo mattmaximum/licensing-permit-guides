@@ -1,0 +1,32 @@
+[
+  {
+    "fact": "The City of Houston does not issue a general business license.",
+    "quote": "THERE IS NO GENERAL BUSINESS LICENSE ISSUED BY THE CITY OF HOUSTON.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "General contractors in Houston are not professionally licensed by the city or the state of Texas.",
+    "quote": "PRIME AND/OR GENERAL CONTRACTORS ARE NOT PROFESSIONALLY LICENSED IN HOUSTON OR BY THE STATE OF TEXAS. THERE IS NO “GENERAL CONTRACTOR LICENSE”.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Permits for general contractors must be obtained on a job-by-job basis.",
+    "quote": "Some permits (especially for GENERAL CONTRACTORS) must be obtained on a job-by-job basis.",
+    "topic": "permits"
+  },
+  {
+    "fact": "There is no comprehensive zoning ordinance in the City of Houston.",
+    "quote": "THERE IS NO COMPREHENSIVE ZONING ORDINANCE IN THE CITY OF HOUSTON.",
+    "topic": "process"
+  },
+  {
+    "fact": "Home businesses must check with the respective homeowner’s association, civic club, county clerk, or other resources for applicable deed restrictions.",
+    "quote": "Home businesses must check with the respective homeowner’s association, civic club, county clerk or other resources for applicable deed restrictions.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "It is the business owner's responsibility to ensure they have obtained all necessary operating permits and licenses and comply with regulations.",
+    "quote": "It is your responsibility to ensure you have obtained all necessary operating permits and/or licenses and that you comply with all applicable government regulations.",
+    "topic": "checklist"
+  }
+]

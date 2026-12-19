@@ -1,0 +1,37 @@
+[
+  {
+    "claim_id": "site-permits-01",
+    "action": "FIX",
+    "new_li_html": "<li>The City of Austin Development Services Department (DSD) and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits, as listed on the <a href=\"https://www.austintexas.gov/development-services/types-permits\">Austin DSD types of permits page</a>.</li>",
+    "quote": "Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits.",
+    "source_url": "https://www.austintexas.gov/development-services/types-permits"
+  },
+  {
+    "claim_id": "site-permits-02",
+    "action": "FIX",
+    "new_li_html": "<li>The City of Austin Development Services Department (DSD) lists a \"Plumbing Change Out\" stand-alone permit for plumbing change-out work that does not require a formal review by plan review staff on its <a href=\"https://www.austintexas.gov/development-services/types-permits\">types of permits page</a>.</li>",
+    "quote": "Plumbing Change Out This stand-alone permit is for plumbing change-out work that does not require a formal review by plan review staff.",
+    "source_url": "https://www.austintexas.gov/development-services/types-permits"
+  },
+  {
+    "claim_id": "site-permits-03",
+    "action": "FIX",
+    "new_li_html": "<li>For certain stand-alone permits, such as the Annual Permit, you must be registered as a contractor before you apply, as noted on the <a href=\"https://www.austintexas.gov/development-services/types-permits\">Austin DSD types of permits page</a>.</li>",
+    "quote": "You must be registered as a contractor before you apply. Go to the Contractor Registration webpage to register.",
+    "source_url": "https://www.austintexas.gov/development-services/types-permits"
+  },
+  {
+    "claim_id": "site-permits-04",
+    "action": "REMOVE",
+    "new_li_html": null,
+    "quote": "",
+    "source_url": "https://www.austintexas.gov/development-services/types-permits"
+  },
+  {
+    "claim_id": "site-permits-08",
+    "action": "FIX",
+    "new_li_html": "<li>Dallas: The <a href=\"https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx\">City of Dallas Permitting &amp; Inspections page</a> announces that effective June 1, 2026, all commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day, and plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.</li>",
+    "quote": "Effective June 1, 2026: All commercial, residential, and multifamily projects must schedule plumbing and mechanical rough inspections together on the same day. Also, plumbing and mechanical final inspections must be scheduled together once the project is ready for final inspection.",
+    "source_url": "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/Pages/default.aspx"
+  }
+]

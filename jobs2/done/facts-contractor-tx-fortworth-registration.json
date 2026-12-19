@@ -1,0 +1,13 @@
+{
+ "id": "facts-contractor-tx-fortworth-registration",
+ "status": "ok",
+ "latency_s": 206.0,
+ "chars": 5572,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 1243,
+ "ts": "2026-12-19T22:03:54Z"
+}

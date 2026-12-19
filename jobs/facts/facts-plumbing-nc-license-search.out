@@ -1,0 +1,82 @@
+[
+  {
+    "fact": "The State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors provides a public tool to verify license status.",
+    "quote": "Verify License Search - State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Plumbing Class I and Class II Contractors.",
+    "quote": "Classification Type\n\nPlumbing Class I Contractor\nPlumbing Class II Contractor",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Restricted Limited Plumbing Contractors.",
+    "quote": "Restricted Limited Plumbing Contractor",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including various Heating Group and Class contractor levels.",
+    "quote": "Heating Group 3 - Class I Contractor\nHeating Group 3 - Class II Contractor\nHeating Group 2 Contractor\nHeating Group 1 - Class I Contractor\nHeating Group 1 - Class II Contractor",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Fuel Piping Contractors and Technicians.",
+    "quote": "Fuel Piping Contractor\nFuel Piping Class I Technician\nFuel Piping Class II Technician",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Fire Sprinkler Installation, Inspection, and Maintenance roles.",
+    "quote": "Fire Sprinkler Installation Contractor\nFire Sprinkler Inspection Contractor\nFire Sprinkler Inspection Technician",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Residential Fire Sprinkler Installation and Design Contractors.",
+    "quote": "Residential Fire Sprinkler Installation Contractor\nResidential Fire Sprinkler Design Contractor",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Plumbing Class I and Class II Technicians.",
+    "quote": "Plumbing Class I Technician\nPlumbing Class II Technician",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search allows users to filter results by specific classification types, including Heating Group 1, 2, and 3 Technicians.",
+    "quote": "Heating Group 3 Class I Technician\nHeating Group 3 Class II Technician\nHeating Group 1 Class I Technician\nHeating Group 1 Class II Technician\nHeating Group 2 Technician",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The license verification search requires at least one field to be entered, though all fields are optional.",
+    "quote": "Note: All fields are optional, but at least one must be entered",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search allows users to look up licenses by License Number.",
+    "quote": "License Number",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search allows users to look up licenses by Company Name.",
+    "quote": "Company Name",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search allows users to look up licenses by First Name and Last Name.",
+    "quote": "First Name\n\nLast Name",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search allows users to look up licenses by Phone Number.",
+    "quote": "Phone Number",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search allows users to look up licenses by Street Address, Zip, City, and State.",
+    "quote": "Street Address\n\nZip\n\nCity\n\nState",
+    "topic": "process"
+  },
+  {
+    "fact": "The license verification search includes an option to include like-sounding names in the results.",
+    "quote": "Include like sounding names",
+    "topic": "process"
+  }
+]

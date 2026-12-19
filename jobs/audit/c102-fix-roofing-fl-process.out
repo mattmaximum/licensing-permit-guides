@@ -1,0 +1,37 @@
+[
+  {
+    "claim_id": "roofing-fl-process-01",
+    "action": "FIX",
+    "new_li_html": "<li>Chapter 489 is part of Title XXXII, Regulation of Professions and Occupations, in the <a href=\"https://www.flsenate.gov/Laws/Statutes/2024/489\">2024 Florida Statutes</a>.</li>",
+    "quote": "Title XXXII\nREGULATION OF PROFESSIONS AND OCCUPATIONS\n(Ch. 454-493)",
+    "source_url": "https://www.flsenate.gov/Laws/Statutes/2024/489"
+  },
+  {
+    "claim_id": "roofing-fl-process-02",
+    "action": "FIX",
+    "new_li_html": "<li>Complete the initial licensure application using the <a href=\"https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf\">DBPR CILB 5-I Application for Certified Roofing Contractor as an Individual</a>.</li>",
+    "quote": "DBPR CILB 5-I Application for Certified Roofing Contractor as an Individual",
+    "source_url": "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
+  },
+  {
+    "claim_id": "roofing-fl-process-03",
+    "action": "REMOVE",
+    "new_li_html": null,
+    "quote": "",
+    "source_url": ""
+  },
+  {
+    "claim_id": "roofing-fl-process-04",
+    "action": "REMOVE",
+    "new_li_html": null,
+    "quote": "",
+    "source_url": ""
+  },
+  {
+    "claim_id": "roofing-fl-process-07",
+    "action": "FIX",
+    "new_li_html": "<li>The <a href=\"https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf\">7th Edition (2020) Florida Building Code</a> includes several key changes to the requirements for roof assemblies.</li>",
+    "quote": "The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies.",
+    "source_url": "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
+  }
+]

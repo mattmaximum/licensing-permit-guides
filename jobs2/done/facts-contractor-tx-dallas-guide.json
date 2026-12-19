@@ -1,0 +1,13 @@
+{
+ "id": "facts-contractor-tx-dallas-guide",
+ "status": "ok",
+ "latency_s": 163.9,
+ "chars": 9166,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 2178,
+ "ts": "2026-12-19T22:01:22Z"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "facts-official-plumbing-nc",
+ "status": "ok",
+ "latency_s": 82.7,
+ "chars": 1287,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 334,
+ "ts": "2026-12-19T22:02:45Z"
+}

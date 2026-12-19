@@ -1,0 +1,13 @@
+{
+ "id": "facts-plumbing-nc-board-applicant-info",
+ "status": "ok",
+ "latency_s": 313.5,
+ "chars": 11078,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 2548,
+ "ts": "2026-12-19T22:07:59Z"
+}

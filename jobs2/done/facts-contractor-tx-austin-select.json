@@ -1,0 +1,13 @@
+{
+ "id": "facts-contractor-tx-austin-select",
+ "status": "ok",
+ "latency_s": 127.5,
+ "chars": 6217,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "draft",
+ "completion_tokens": 1454,
+ "ts": "2026-12-19T21:58:59Z"
+}

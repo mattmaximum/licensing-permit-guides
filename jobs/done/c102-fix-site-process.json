@@ -1,0 +1,13 @@
+{
+ "id": "c102-fix-site-process",
+ "status": "ok",
+ "latency_s": 170.6,
+ "chars": 4398,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "rewrite",
+ "completion_tokens": 1100,
+ "ts": "2026-12-19T22:47:33Z"
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A guide to electrical licensing and permitting requirements in major Pennsylvania cities like Pittsburgh and Philadelphia.">
+    <link rel="canonical" href="https://mattmaximum.github.io/licensing-permit-guides/sites/electrical-pa/index.html">
+    <title>Pennsylvania Electrical Licensing & Permit Guide</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1><a href="index.html">Pennsylvania Electrical Licensing & Permit Guide</a></h1>
+        <nav aria-label="Main navigation">
+            <ul class="site-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="verify-license.html">Verify a license</a></li>
+                <li><a href="permits.html">Permits</a></li>
+                <li><a href="process.html">The process</a></li>
+                <li><a href="red-flags.html">Red flags & complaints</a></li>
+                <li><a href="sources-faq.html">Sources & FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>What This Site Covers</h2>
+        <p>This guide explains the rules for electrical work in Pennsylvania. The Commonwealth of Pennsylvania currently has no state licensure or certification requirements for most construction contractors or their employees <a href="https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/">DOL</a>. However, some of Pennsylvania's 2,562 municipalities have established local licensure or certification requirements for contractors or construction tradespeople <a href="https://www.dli.pa.gov/ucc/Pages/Contractor-Licensing.aspx/">DOL</a>. This site focuses on the specific rules for Pittsburgh and Philadelphia.</p>
+
+        <h2>Key Facts at a Glance</h2>
+        <ul>
+            <li>The City of Pittsburgh requires an Electrical Trade License to perform electrical work within the city limits <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh</a>.</li>
+            <li>Trade Licenses in Pittsburgh are issued to individuals rather than companies to verify their qualifications for performing trade work <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Trade-Licenses">Pittsburgh</a>.</li>
+            <li>Individuals who perform electrical work in Philadelphia, including low-voltage wiring, are required to hold an Electrical Contractor License <a href="https://www.phila.gov/services/permits-violations-licenses/get-a-license/trade-licenses/get-an-electrical-contractor-license/">Philadelphia</a>.</li>
+            <li>Contractors in Philadelphia are licensed by the Department of Licenses and Inspections (L&I) <a href="https://www.phila.gov/services/permits-violations-licenses/find-a-licensed-contractor-and-contractor-information/">Philadelphia</a>.</li>
+            <li>A permit is required to erect, install, enlarge, alter, repair, remove, convert, or replace any electrical system in Pittsburgh <a href="https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting">Pittsburgh</a>.</li>
+            <li>An Electrical Permit is required for work on electrical and communication systems in Philadelphia <a href="https://www.phila.gov/services/permits-violations-licenses/apply-for-a-permit/building-and-repair-permits/get-an-electrical-permit/">Philadelphia</a>.</li>
+            <li>Act 108 of 2026 was signed into law on October 22, 2026, establishing the State Board of Electrical Licensure <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>.</li>
+            <li>Act 108 of 2026 includes a two-year period before electrical licensure requirements take effect <a href="https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/electricians">PA DOS</a>.</li>
+        </ul>
+
+        <div class="callout">
+            <p><strong>Disclaimer:</strong> This site is for informational purposes only and is not legal advice. Always confirm details with the official sources linked on each page before making decisions.</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+        <p>Last updated: December 2026</p>
+        <p>Sources checked: 2026-12-19</p>
+    </footer>
+</body>
+</html>

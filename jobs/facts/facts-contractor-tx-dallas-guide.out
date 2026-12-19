@@ -1,0 +1,132 @@
+[
+  {
+    "fact": "A Residential Roofing Permit is required when the total value of the roofing work, including materials and labor, exceeds $500.",
+    "quote": "A Residential Roofing Permit is required when the total value of the roofing work (materials + labor) exceeds $500.",
+    "topic": "permits"
+  },
+  {
+    "fact": "A registered roofing contractor or a property owner performing labor on their verified primary homestead with a filed Homeowner's Exemption Affidavit can apply for a Residential Roofing Permit.",
+    "quote": "Who can apply: A registered roofing contractor, OR a property owner on their verified primary homestead who files a Homeowner's Exemption Affidavit and performs the labor themselves.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "In-ground pools and spas always require a Residential Pool/Spa Permit and a separate Electrical Permit for all pool electrical work.",
+    "quote": "In-ground pools and spas: Always require a Residential Pool/Spa Permit. A separate Electrical Permit is also required for all pool electrical work.",
+    "topic": "permits"
+  },
+  {
+    "fact": "A pool barrier fence is mandatory for in-ground pools and requires a Residential Accessory Structure Permit.",
+    "quote": "A pool barrier fence is mandatory and requires a Residential Accessory Structure Permit — this is the same permit type used for any fence.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Above-ground prefabricated pools are exempt from a permit only if they are accessory to a single-family or duplex, sit completely above adjacent grade, and hold 5,000 gallons or less.",
+    "quote": "Above-ground prefabricated pools: Exempt from a permit only if accessory to a single-family or duplex, sit completely above adjacent grade, and hold 5,000 gallons or less.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Like-for-like replacement of windows or doors typically does not need a permit if the work does not change the structural size of the opening or alter the wall sections.",
+    "quote": "Like-for-like replacement of windows or doors typically does not need a permit, provided the work does not change the structural size of the opening or alter the wall sections.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Adding a new opening or enlarging an existing opening for windows or doors always requires a permit.",
+    "quote": "Adding a new opening or enlarging an existing opening always requires a permit.",
+    "topic": "permits"
+  },
+  {
+    "fact": "In Historic Overlay and Conservation Districts, a Certificate of Appropriateness from Planning is required for any exterior modification, including like-for-like replacements, before work begins.",
+    "quote": "Historic Overlay and Conservation Districts: A Certificate of Appropriateness from Planning is required for ANY exterior modification — including like-for-like replacements — before work begins.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Retaining walls 4 feet or less in height typically do not require a permit unless they support a surcharge load above.",
+    "quote": "Retaining walls 4 feet or less (measured from bottom of footing to top of wall) typically do not require a permit, unless they support a surcharge load above — such as a driveway, a fence built directly on top, or a steep artificial slope directly behind the wall.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Retaining walls over 4 feet in height always require a permit and may need a sealed engineering plan.",
+    "quote": "Walls over 4 feet always require a permit and may need a sealed engineering plan.",
+    "topic": "permits"
+  },
+  {
+    "fact": "A freestanding, open-air deck is exempt from a permit only if it is 30 inches or less above grade, not built over a basement or lower story, less than 200 square feet in total area, and located entirely outside of required front and side yard setbacks.",
+    "quote": "A freestanding, open-air deck is only exempt if it meets all four of these conditions: (1) 30 inches or less above grade, (2) not built over a basement or lower story, (3) less than 200 square feet in total area, and (4) located entirely outside of required front and side yard setbacks.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Decks 30 inches or more above grade always require a permit and may need guardrails per code.",
+    "quote": "Decks 30+ inches above grade always require a permit and may need guardrails per code.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Trade permits for electrical, plumbing, mechanical, or irrigation work must be performed by a licensed professional registered with the City of Dallas.",
+    "quote": "Each trade requires its own permit, its own inspections, and must be performed by a licensed professional registered with the City of Dallas.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Only a registered Master Electrician can pull an electrical permit, as Journeyman Electricians cannot pull permits independently.",
+    "quote": "Who can pull it: A registered Master Electrician. Journeyman Electricians cannot pull permits independently — they must work under a licensed Master Electrician. Must be registered in DallasNow.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "A registered Master Plumber is required to pull a plumbing permit and must be registered in DallasNow.",
+    "quote": "Who can pull it: A registered Master Plumber. Must be registered in DallasNow.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "A registered Air Conditioning Contractor is required to pull a mechanical permit and must be registered in DallasNow.",
+    "quote": "Who can pull it: A registered Air Conditioning Contractor. Must be registered in DallasNow.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "A registered Lawn Sprinkler Contractor is required to pull an irrigation permit and must be registered in DallasNow.",
+    "quote": "Who can pull it: A registered Lawn Sprinkler Contractor. Must be registered in DallasNow.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Each trade permit requires its own inspections, and the inspection fee is $125 per trade.",
+    "quote": "Each trade permit requires its own inspections, separate from the building permit inspections. Trade inspections are scheduled through the Inspections tab of the trade permit record — not the main building permit. The inspection fee is $125 per trade .",
+    "topic": "process"
+  },
+  {
+    "fact": "A reinspection fee of $75 per trade applies if the work fails an inspection.",
+    "quote": "A reinspection fee of $75 per trade applies if the work fails.",
+    "topic": "process"
+  },
+  {
+    "fact": "Standalone trade permits that are not connected to a primary record include a standard permit fee and a $15 technology fee.",
+    "quote": "Standalone trade permits (not connected to a primary) always include both a standard permit fee and a $15 technology fee.",
+    "topic": "process"
+  },
+  {
+    "fact": "No technology fee or permit fee is charged for a trade record if it is correctly linked to a primary record by entering the exact primary record number.",
+    "quote": "When you mark YES on \"Is this application related to a primary record?\" and enter the correct primary record number, no technology fee or permit fee is charged for that trade record.",
+    "topic": "process"
+  },
+  {
+    "fact": "The Primary Record number for a trade permit must be entered exactly, including every character, dash, and underscore, for the system to link the records correctly.",
+    "quote": "The Primary Record number must be entered exactly — every character, every dash, every underscore. If even one character is wrong, the system will not find the primary record, your trade record will not link correctly, and your inspections will not be recognized as part of the primary permit.",
+    "topic": "process"
+  },
+  {
+    "fact": "Trade contractors should obtain the Primary Record number from the General Contractor in writing to avoid errors from re-keying verbal information.",
+    "quote": "Get this number from your General Contractor in writing — do not retype from memory.",
+    "topic": "red-flags"
+  },
+  {
+    "fact": "Each person or business should have only one DallasNow account to avoid problems with license linking and permit tracking.",
+    "quote": "One account per person: Each person or business should have only one DallasNow account. Multiple accounts can cause problems with license linking and permit tracking.",
+    "topic": "process"
+  },
+  {
+    "fact": "The City of Dallas provides a free online permit portal called DallasNow for applying for permits, paying fees, and tracking records.",
+    "quote": "DallasNow is the City's online permit portal. You need a free account to apply for permits, pay fees, and track your records.",
+    "topic": "process"
+  },
+  {
+    "fact": "Requirements for permits and registrations can change, so homeowners and contractors must confirm current requirements with City staff before making project decisions.",
+    "quote": "Requirements change. Always confirm current requirements with City staff before making project decisions.",
+    "topic": "red-flags"
+  }
+]

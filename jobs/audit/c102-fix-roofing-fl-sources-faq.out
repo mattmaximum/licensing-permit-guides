@@ -1,0 +1,23 @@
+[
+  {
+    "claim_id": "roofing-fl-sources-faq-01",
+    "action": "FIX",
+    "new_li_html": "<li><a href=\"https://www.flsenate.gov/Laws/Statutes/2024/489\">2024 Florida Statutes (Including 2025C)</a></li>",
+    "quote": "2024 Florida Statutes (Including 2025C)",
+    "source_url": "https://www.flsenate.gov/Laws/Statutes/2024/489"
+  },
+  {
+    "claim_id": "roofing-fl-sources-faq-09",
+    "action": "FIX",
+    "new_li_html": "<li><a href=\"https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams\">FDACS: Service/Contractor Scams</a></li>",
+    "quote": "Service/Contractor Scams - Florida Department of Agriculture and Consumer Services",
+    "source_url": "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+  },
+  {
+    "claim_id": "roofing-fl-sources-faq-10",
+    "action": "FIX",
+    "new_li_html": "<li><a href=\"https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams\">Texas Attorney General: How to Avoid Home Improvement Scams</a></li>",
+    "quote": "How to Avoid Home Improvement Scams | Office of the Attorney General",
+    "source_url": "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "claim_id": "roofing-fl-red-flags-02",
+    "action": "FIX",
+    "new_li_html": "<li><strong>Contract review:</strong> Failing to read and understand the contract before signing. The <a href=\"https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors\">Florida Attorney General</a> advises reading the entire contract, including the fine print, and ensuring it includes the required \"buyer's right to cancel\" language.</li>",
+    "quote": "Read the entire contract, including the fine print, before signing and ensure that the contract includes the required “buyer’s right to cancel” (within 3 days) language.",
+    "source_url": "https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors"
+  },
+  {
+    "claim_id": "roofing-fl-red-flags-04",
+    "action": "FIX",
+    "new_li_html": "<li><strong>Unusual payment terms:</strong> Demanding deposits before starting work or final payment before finishing the job. The <a href=\"https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams\">FDACS</a> notes that \"fly-by-night\" contractors frequently take deposits before starting work or take final payment before finishing the job, and advises never agreeing to a cash-only deal.</li>",
+    "quote": "After a disaster you will frequently see “fly-by-night” contractors who take deposits before starting work or who take final payment before finishing the job. Service scams all have the same target: your wallet.\nBe cautious of repair businesses or individuals who:\nSolicit door-to-door,\nArrive in unmarked vehicles,\nHave a post office box or temporary address,\nClaim they are from another county or state and are in the area solely to help disaster victims, or\nClaim that they were doing work in the area and noticed that your home needed repairs.\n\nProtect Yourself from Service/Contractor Scams\nFollow these tips to protect yourself:\nIf your home is in need of repair, you should get at least three itemized estimates. Check each contractor’s address, license and complaint history by calling the Florida Department of Business and Professional Regulation (DBPR) at (850) 487-1395 or by visiting DBPR's website .\nNever agree to a cash-only deal. Ask for a written estimate and inspect the terms carefully before signing and agreeing to any offer.",
+    "source_url": "https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams"
+  },
+  {
+    "claim_id": "roofing-fl-red-flags-06",
+    "action": "FIX",
+    "new_li_html": "<li>If you have concerns about a licensed contractor, you can direct complaints to the Department of Business and Professional Regulation (DBPR). The <a href=\"https://www2.myfloridalicense.com/construction-industry/\">Construction Industry Licensing Board</a> is responsible for licensing and regulating the construction industry. You may file complaints through the <a href=\"https://www2.myfloridalicense.com/construction-industry/\">DBPR construction industry portal</a>.</li>",
+    "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+    "source_url": "https://www2.myfloridalicense.com/construction-industry/"
+  }
+]

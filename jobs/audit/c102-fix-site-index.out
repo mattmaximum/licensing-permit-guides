@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "site-index-02",
+    "action": "FIX",
+    "new_li_html": "<li>The board runs a <a href=\"https://tsbpe.texas.gov/find-a-licenseregistration/\">public license search</a> that allows you to search by name, license number, city, or county.</li>",
+    "quote": "Search by Name\n\nSearch by Name for a Specified License Type\n\nSearch by License Number\n\nSearch by City\n\nSearch by County",
+    "source_url": "https://tsbpe.texas.gov/find-a-licenseregistration/"
+  },
+  {
+    "claim_id": "site-index-03",
+    "action": "FIX",
+    "new_li_html": "<li>The <a href=\"https://www.austintexas.gov/development-services/types-permits\">City of Austin Development Services</a> issues various development-related permits, including commercial building and trade permits.</li>",
+    "quote": "Austin Development Services and other city departments issue development-related permits, such as building permits, land use permits, special event permits, temporary use permits, and business-related permits.",
+    "source_url": "https://www.austintexas.gov/development-services/types-permits"
+  }
+]

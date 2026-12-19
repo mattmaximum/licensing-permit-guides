@@ -1,0 +1,23 @@
+[
+  {
+    "claim_id": "roofing-fl-index-01",
+    "action": "FIX",
+    "new_li_html": "<li>Chapter 489 of the Florida Statutes is included in Title XXXII, Regulation of Professions and Occupations. <a href=\"https://www.flsenate.gov/Laws/Statutes/2024/489\">Source</a></li>",
+    "quote": "Title XXXII\nREGULATION OF PROFESSIONS AND OCCUPATIONS\n(Ch. 454-493)",
+    "source_url": "https://www.flsenate.gov/Laws/Statutes/2024/489"
+  },
+  {
+    "claim_id": "roofing-fl-index-02",
+    "action": "FIX",
+    "new_li_html": "<li>The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry. <a href=\"https://www2.myfloridalicense.com/construction-industry/\">Source</a></li>",
+    "quote": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry.",
+    "source_url": "https://www2.myfloridalicense.com/construction-industry/"
+  },
+  {
+    "claim_id": "roofing-fl-index-04",
+    "action": "FIX",
+    "new_li_html": "<li>The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies. <a href=\"https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf\">Source</a></li>",
+    "quote": "The 7th Edition (2020) Florida Building Code includes several key changes to the requirements for roof assemblies.",
+    "source_url": "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "fact": "Plumbing work related to renovating, altering, or repairing existing plumbing systems on residential dwellings requires a permit.",
+    "quote": "Plumbing work related to renovating, altering or repairing existing plumbing systems or equipment on residential dwellings. Does not apply to a water meter request or water main clean out.",
+    "topic": "permits"
+  },
+  {
+    "fact": "Residential plumbing permit applications are generally submitted through the Permit and Development Portal.",
+    "quote": "Plumbing work related to renovating, altering or repairing existing plumbing systems or equipment on residential dwellings. Does not apply to a water meter request or water main clean out.\n\nSubmit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).\nPortal or Email",
+    "topic": "process"
+  },
+  {
+    "fact": "Homeowners applying for a plumbing trade permit without a trade license must submit the application by email and include a completed Owner Exemption Affidavit.",
+    "quote": "Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).",
+    "topic": "process"
+  },
+  {
+    "fact": "Plumbing permit applications must be submitted by email if the property is located in a floodplain.",
+    "quote": "Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).",
+    "topic": "process"
+  },
+  {
+    "fact": "Email submissions for residential permits must be sent to DowntownDS@raleighnc.gov with the subject line “Residential New Submittal” or “Residential Resubmittal.”",
+    "quote": "If you are submitting by email, you must include a completed Residential Permit Application . Send your application and required documents to DowntownDS@raleighnc.gov using the subject line “Residential New Submittal” or “Residential Resubmittal.”",
+    "topic": "process"
+  },
+  {
+    "fact": "The Permit and Development Portal allows users to submit applications, check project status, pay fees, view project information, and schedule inspections.",
+    "quote": "If you know what you need or already have a project, go directly to the Permit and Development Portal to:\nSubmit an application\nCheck your project status\nPay fees\nView project information\nSchedule inspections",
+    "topic": "process"
+  },
+  {
+    "fact": "City inspectors check construction work at key stages before project completion to ensure it meets applicable safety requirements.",
+    "quote": "Permits and inspections work together to help make sure construction meets applicable safety requirements. When inspections are required, City inspectors check the work at key stages of construction before the project is completed.",
+    "topic": "process"
+  },
+  {
+    "fact": "The Planning and Development department is the lead department for residential permits in Raleigh.",
+    "quote": "Lead Department:\nPlanning and Development",
+    "topic": "process"
+  },
+  {
+    "fact": "The Permit Helpline for questions about residential permits is 919-996-2500.",
+    "quote": "Permit Helpline\n919-996-2500",
+    "topic": "process"
+  }
+]

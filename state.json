@@ -68,6 +68,11 @@
    "delegations": 1,
    "reworks": 0,
    "ended": "2026-12-19T19:36:53Z"
+  },
+  {
+   "cycle": 102,
+   "delta_achieved": false,
+   "note": "claim audits + 8/12 fixes applied; new-site research complete (20 sources, 288 facts); cutoff hit mid-cycle; wrap-up absorbed tail"
   }
  ],
  "outcome": "in_progress",
@@ -111,5 +116,25 @@
   "as_of": "2026-12-19T21:30Z",
   "note": "site 24/49 audited, roofing-fl 37/40, hvac-fl 14/33; fixes queued per page; re-audit after splice",
   "fix_jobs": 12
+ },
+ "closed": true,
+ "closed_at": "2026-12-19T22:55:00Z",
+ "final_stats": {
+  "jobs_dropped": 62,
+  "jobs_ok": 55,
+  "jobs_err": 10,
+  "busy_pct_of_wall": 87,
+  "pool_n": 4,
+  "secondary_pool": 2,
+  "claims_total": 122,
+  "claims_audited": 75,
+  "claims_supported": 37,
+  "fixes_applied": 8,
+  "fixes_failed_rework": 4,
+  "facts_verified": 288,
+  "new_sources_saved": 20,
+  "drafts_generated": 6,
+  "pushed": false,
+  "push_gate": "claims_supported_pct 100 not met (18.4/27.3/47.5)"
  }
 }

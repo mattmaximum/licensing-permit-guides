@@ -1,0 +1,122 @@
+[
+  {
+    "fact": "The average processing time for plumbing, heating, and fire sprinkler contractor applications is currently six weeks.",
+    "quote": "The time to process applications is currently averaging six weeks, and applicants are notified by email when the review has been completed.",
+    "topic": "process"
+  },
+  {
+    "fact": "Applicants who pass the license examination must submit a completed License Activation Form and fee within 45 days to avoid having to retest.",
+    "quote": "Passing applicants will need to submit the completed License Activation Form and fee within 45 days of passing the exam. If this step is not completed, the applicant will have to retest.",
+    "topic": "process"
+  },
+  {
+    "fact": "Applicants who fail the examination must wait 90 days before retesting and must submit a Re-Examination Application.",
+    "quote": "Failing applicants must wait 90 days before retesting, and must submit a Re-Examination Application.",
+    "topic": "process"
+  },
+  {
+    "fact": "The license examination must be taken within 90 days of the notification date of exam eligibility.",
+    "quote": "Contact the exam provider for scheduling. The exam must be taken within 90 days of the notification date and examinees must bring all allowed reference materials to the testing center.",
+    "topic": "process"
+  },
+  {
+    "fact": "There are no license reciprocity agreements with any other state, requiring all applicants to meet North Carolina requirements and pass the applicable examinations.",
+    "quote": "There are no license reciprocity agreements with any other state. All persons desiring to obtain licensure with this Board must meet the requirements listed herein and satisfactorily complete the applicable examination(s).",
+    "topic": "licenses"
+  },
+  {
+    "fact": "North Carolina has a Technical Examination Waiver Agreement with South Carolina for plumbing and HVAC contractors, but applicants must still pass the North Carolina business law exam.",
+    "quote": "North Carolina does have an Technical Examination Waiver Agreement with South Carolina for plumbing and HVAC contractors; however, applicants must pass the North Carolina business law exam.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Permanent residents of North Carolina who hold licensure in Georgia, South Carolina, Tennessee, Virginia, or West Virginia may be eligible for equivalent licensure in North Carolina under the Neighbor State Licensing Recognition Act.",
+    "quote": "Neighbor State Licensing Recognition Act - Individuals who are currently permanent residents of North Carolina and also currently hold licensure in the neighboring states of Georgia, South Carolina, Tennessee, Virginia, or West Virginia may be eligible for equivalent licensure in North Carolina.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Plumbing, Heating Group No. 1, 2, or 3 Contractor examination, an applicant must have 2 years (4,000 hours) of on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems.",
+    "quote": "Plumbing and/or Heating Contractor License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 Contractor examination(s), an applicant must have 2 years (4,000 hours) on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Up to one-half (2,000 hours) of the experience requirement for a Plumbing or Heating Contractor license may be in academic or technical training directly related to the field.",
+    "quote": "However, up to one-half (2,000 hours) (45 quarter hours or 30 semester hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Applicants for a Class I Plumbing, Heating & Fuel Piping Technician license must have 18 months (3,000 hours) of on-site full-time experience.",
+    "quote": "Applicants for Class I licensure must have 18 months (3,000 hours) of the required experience, while an applicant for Class II licensure must have 15 months (2,500 hours) of the required experience.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Applicants for a Class II Plumbing, Heating & Fuel Piping Technician license must have 15 months (2,500 hours) of on-site full-time experience.",
+    "quote": "Applicants for Class I licensure must have 18 months (3,000 hours) of the required experience, while an applicant for Class II licensure must have 15 months (2,500 hours) of the required experience.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Class I or Class II Fuel Piping Technician examination, an applicant must have 9 months (1,500 hours) of on-site full-time experience in fuel piping systems.",
+    "quote": "To be eligible to take the Class I or Class II Fuel Piping Technician examination, an applicant must have 9 months (1,500 hours) of on-site full-time experience in the installation, maintenance, service or repair of fuel piping systems.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Restricted Limited Plumbing Contractor examination, an applicant must have 9 months (1,500 hours) of full-time experience in plumbing systems.",
+    "quote": "Restricted Limited Plumbing Contractor License: To be eligible to take the Restricted Limited Plumbing Contractor examination, an applicant must have 9 months (1,500 hours) of full-time experience in the installation, maintenance, service, or repair of plumbing systems, whether or not license was required for the work performed.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Up to one-half (750 hours) of the experience requirement for a Restricted Limited Plumbing Contractor license may be in academic or technical training.",
+    "quote": "However, up to one-half (750 hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Fuel Piping Contractor examination, an applicant must have 1 year (2,000 hours) of experience in the installation, maintenance, service, or repair of fuel piping.",
+    "quote": "Fuel Piping Contractor License: To be eligible to take the Fuel Piping Contractor examination, an applicant must have 1 year (2,000 hours) of experience in the installation, maintenance, service, or repair of fuel piping.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Fire Sprinkler Installation Contractor examination, an applicant must hold a current NICET certification for Fire Protection Engineering, Level III, Automatic Sprinkler System Layout.",
+    "quote": "Fire Sprinkler Installation and/or Inspection Contractor license: To be eligible to take the Fire Sprinkler Installation Contractor examination, an applicant must hold a current certification by NICET for \"Fire Protection Engineering, Level III, Automatic Sprinkler System Layout\".",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Fire Sprinkler Inspection Contractor examination, an applicant must hold a current NICET or ACE certification for Inspection and Testing of Water-Based Systems, Level III.",
+    "quote": "To be eligible to take the Fire Sprinkler Inspection Contractor examination, an applicant must hold a current certification by NICET or ACE for \"Inspection and Testing of Water-Based Systems, Level III\".",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Residential Fire Sprinkler Contractor examination, an applicant must have held an active Plumbing Contractor license for a minimum of 2 years and complete a 16-hour Board-approved course.",
+    "quote": "Residential Fire Sprinkler Installation Contractor license: To be eligible to take the Residential Fire Sprinkler Contractor examination, an applicant must have held an active Plumbing Contractor license issued by this Board for a minimum of 2 years, and must complete a 16 hour course approved by the Board.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Fire Sprinkler Inspection Technician examination, an applicant must have 2 years (4,000 hours) of full-time experience in the inspection, testing, or installation of fire sprinkler systems.",
+    "quote": "Fire Sprinkler Inspection Technician license: To be eligible to take the Fire Sprinkler Inspection Technician examination, an applicant must have 2 years (4,000 hours) of full-time experience in the inspection and testing of previously installed fire sprinkler systems, the installation of fire sprinkler systems, or a combination of inspection, testing and installation.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To obtain the Fire Sprinkler Inspection Technician license without an examination, an applicant must hold a current NICET or ACE certification for Inspection and Testing of Water-Based Systems, Level II.",
+    "quote": "To obtain the license without examination, an applicant must hold a current certification by NICET or ACE for \"Inspection and Testing of Water-Based Systems, Level II\".",
+    "topic": "licenses"
+  },
+  {
+    "fact": "To be eligible for the Limited Fire Sprinkler Maintenance Technician examination, an applicant must have 1 year (2,000 hours) of full-time experience as a maintenance employee with exposure to periodic maintenance of fire sprinkler systems.",
+    "quote": "Fire Sprinkler Maintenance Technician license: To be eligible to take the Limited Fire Sprinkler Maintenance Technician examination, an applicant must have 1 year (2,000 hours) of full-time experience at the place for which license is sought as a full-time maintenance employee with exposure to periodic maintenance of fire sprinkler systems.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Applicants who wish to visit the Board office in person to speak with the Exam Coordinator must have an appointment requested at least three days in advance.",
+    "quote": "Appointments can be made by calling the Exam Coordinator at 984-884-5753, and must be requested at least three (3) days in advance of the desired date.",
+    "topic": "process"
+  },
+  {
+    "fact": "In-person meetings with the Exam Coordinator are only available on Thursdays or Fridays.",
+    "quote": "Applicants who wish to visit the office in person to speak with the Exam Coordinator regarding the application may do so on Thursday or Friday only.",
+    "topic": "process"
+  },
+  {
+    "fact": "The Board offers 31 different license qualifications for plumbing, heating, and fire sprinkler contractors and technicians.",
+    "quote": "License Definitions: The Board currently offers 31 different license qualifications.",
+    "topic": "licenses"
+  }
+]

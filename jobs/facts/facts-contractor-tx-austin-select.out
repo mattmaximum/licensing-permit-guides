@@ -1,0 +1,102 @@
+[
+  {
+    "fact": "Trade contractors in Austin must be licensed by the State of Texas and registered with the City of Austin before performing work.",
+    "quote": "Trade contractors must be licensed by the State of Texas and must be registered with the City of Austin before performing any work.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "The following trades require a license in Austin: Electricians, Plumbers, Mechanical Contractors, Irrigation Contractors, Right-of-Way Contractors, and Fire Line Contractors.",
+    "quote": "The following trades require a license: Electricians\nPlumbers\nMechanical Contractors\nIrrigation Contractors\nRight-of-Way Contractors\nFire Line Contractors",
+    "topic": "licenses"
+  },
+  {
+    "fact": "A State of Texas license is not required to be a General Contractor for a Building Permit in Austin.",
+    "quote": "A State of Texas license is not required to be a General Contractor for a Building Permit.",
+    "topic": "licenses"
+  },
+  {
+    "fact": "Homeowners should obtain at least three bids from different contractors for the same work and carefully compare them.",
+    "quote": "Obtain at least three bids from different contractors for the same work and carefully compare the bids.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Work should not begin until all parties have reviewed and signed a written agreement detailing the project scope, location, method, timeline, costs, and payment schedule.",
+    "quote": "Do not allow work to begin until all parties have reviewed and signed a written agreement or contract that details what, where, how, time span, costs, and payment schedule of your project.",
+    "topic": "process"
+  },
+  {
+    "fact": "Full payment in advance of a project is not advisable, though a small retainer fee or payment for necessary materials may be appropriate prior to start.",
+    "quote": "Full payment in advance of the project is not advisable . A small retainer fee or payment for necessary materials may be appropriate prior to the start of the project.",
+    "topic": "red-flags"
+  },
+  {
+    "fact": "Contractors who state that no permits or inspections are required for additions or alterations contrary to city code should be viewed with caution.",
+    "quote": "Therefore, be cautious of contractors who state no permits or inspections are required.",
+    "topic": "red-flags"
+  },
+  {
+    "fact": "Contractors are required to obtain permits for their own work, so homeowners should be wary of contractors who ask them to obtain a permit on the contractor's behalf.",
+    "quote": "All contractors are required to obtain the permits for their own work; thus, be wary of a contractor who asks you to obtain a permit on their behalf.",
+    "topic": "red-flags"
+  },
+  {
+    "fact": "Trade contractors are responsible for submitting their own applications for standalone trade work.",
+    "quote": "Trade contractors are responsible for submitting their own applications for standalone trade work.",
+    "topic": "process"
+  },
+  {
+    "fact": "Homeowners should request and verify references and ask to see a list or photos of projects similar to their own.",
+    "quote": "Request and verify references, and request to see a list or photos of projects similar to yours.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Homeowners should check with the Better Business Bureau for any complaint records on their contractor.",
+    "quote": "Check with the Better Business Bureau for any complaint records on your contractor.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "Before construction begins, homeowners should request proof of an active building permit and any required trade permits.",
+    "quote": "Before construction for your project begins, request proof of an “Active” building permit and any required trade permits.",
+    "topic": "checklist"
+  },
+  {
+    "fact": "The status of building permits and inspections can be verified by visiting the Austin Build + Connect (AB+C) Public Search.",
+    "quote": "You can confirm if the permits were issued and Active by visiting our Austin Build + Connect (AB+C) Public Search .",
+    "topic": "process"
+  },
+  {
+    "fact": "Homeowners can monitor their contractor’s inspection records during the project by visiting the Austin Build + Connect (AB+C) Public Search.",
+    "quote": "You can stay up to date with the status of inspections for the permit by visiting our Austin Build + Connect (AB+C) Public Search .",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Electricians for Electrical Permits can be confirmed via the Texas Department of Licensing and Regulation website.",
+    "quote": "Texas Department of Licensing and Regulation\nElectricians for Electrical Permit",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Plumbers for Plumbing Permits can be confirmed via the Texas State Board of Plumbing Examiners website.",
+    "quote": "Texas State Board of Plumbing Examiners\nPlumbers for Plumbing Permit",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Mechanical Contractors for Mechanical Permits can be confirmed via the Texas Department of Licensing and Regulation website.",
+    "quote": "Texas Department of Licensing and Regulation\nMechanical Contractors for Mechanical Permit",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Irrigation Contractors for Plumbing Permits can be confirmed via the TCEQ Occupational Licenses website.",
+    "quote": "TCEQ Occupational Licenses\nIrrigation Contractors for Plumbing Permit",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Right-of-Way Contractors for Driveway/Sidewalk Permits can be confirmed via the City of Austin Right-of-Way Contractors website.",
+    "quote": "City of Austin Right-of-Way Contractors\nRight-of-Way Contractors for Driveway/Sidewalk Permit",
+    "topic": "process"
+  },
+  {
+    "fact": "The active license status of Fire Line Contractors for Fire Line Permits can be confirmed via the Texas Department of Insurance website.",
+    "quote": "Texas Department of Insurance\nFire Line Contractor for Fire Line Permit",
+    "topic": "process"
+  }
+]

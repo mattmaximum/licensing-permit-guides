@@ -1,0 +1,13 @@
+{
+ "id": "audit-hvac-fl-sources-faq",
+ "status": "ok",
+ "latency_s": 1439.1,
+ "chars": 5631,
+ "attempt": 2,
+ "finish_reason": "stop",
+ "thinking": true,
+ "mode_note": "truncated -> max_tokens=24000",
+ "type": "audit",
+ "completion_tokens": 16644,
+ "ts": "2026-12-19T22:49:47Z"
+}

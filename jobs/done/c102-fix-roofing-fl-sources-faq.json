@@ -1,0 +1,13 @@
+{
+ "id": "c102-fix-roofing-fl-sources-faq",
+ "status": "ok",
+ "latency_s": 45.9,
+ "chars": 1296,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "rewrite",
+ "completion_tokens": 426,
+ "ts": "2026-12-19T22:44:29Z"
+}

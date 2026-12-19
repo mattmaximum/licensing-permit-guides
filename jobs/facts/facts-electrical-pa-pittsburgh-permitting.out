@@ -1,0 +1,22 @@
+[
+  {
+    "fact": "Pittsburgh's Permits, Licenses & Inspections (PLI) department issues separate permits for electrical systems work.",
+    "quote": "PLI regulates construction by issuing a separate permit for types of work and for each system type as follows: building, demolition, land operations, signs, electrical systems, mechanical systems (including fuel gas), fire alarm systems, and suppression systems permits.",
+    "topic": "permits"
+  },
+  {
+    "fact": "A permit is required to erect, install, enlarge, alter, repair, remove, convert, or replace any electrical system.",
+    "quote": "To erect, install, enlarge, alter, repair, remove, convert or replace any electrical, gas, mechanical, or plumbing system.",
+    "topic": "permits"
+  },
+  {
+    "fact": "The Pittsburgh permit process consists of five steps: application submission, application review, permit issuance, permit inspections, and permit completion.",
+    "quote": "The permit process consists of the following steps:\n\nApplication Submission\n\nApplication Review\n\nPermit Issuance\n\nPermit Inspections\n\nPermit Completion",
+    "topic": "process"
+  },
+  {
+    "fact": "PLI permit applications and requirements are configured based on permit type, structure type, work type, and work scope.",
+    "quote": "Permits, Licenses & Inspections (PLI) permit applications and associated requirements are configured based on permit type, structure type, work type, and work scope.",
+    "topic": "process"
+  }
+]

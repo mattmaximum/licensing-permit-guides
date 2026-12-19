@@ -1,7 +1,7 @@
-CLAIM hvac-fl-red-flags-01 VERDICT=PARTIAL QUOTE=Consider the following when hiring a contractor to perform a home repair or remodel:
+CLAIM hvac-fl-red-flags-01 VERDICT=PARTIAL QUOTE=How to Protect Yourself: Contractors
 CLAIM hvac-fl-red-flags-02 VERDICT=SUPPORTED QUOTE=Additionally, consider it a warning sign if a contractor uses high pressure sales tactics. A reputable contractor will recognize that you will need time to consider your options and needs. If you choose to finance the work done in your home, make sure you read and understand all of the loan documents before you sign them. Understand how much you will be required to pay up front, what your monthly payments will be and how much you will be required to pay over the life of the loan before signing. Research the company thoroughly before signing a contract or providing a deposit.
 CLAIM hvac-fl-red-flags-03 VERDICT=SUPPORTED QUOTE=Never agree to a cash-only deal.
 CLAIM hvac-fl-red-flags-04 VERDICT=SUPPORTED QUOTE=Ask for a written estimate and inspect the terms carefully before signing and agreeing to any offer.
-CLAIM hvac-fl-red-flags-05 VERDICT=SUPPORTED QUOTE=Get multiple estimates. Get at least three written, itemized estimates or bids on repairs or remodels.
+CLAIM hvac-fl-red-flags-05 VERDICT=SUPPORTED QUOTE=Get at least three written, itemized estimates or bids on repairs or remodels.
 CLAIM hvac-fl-red-flags-06 VERDICT=SUPPORTED QUOTE=Ask contractors to justify their bids by listing the work/materials that are included.
 CLAIM hvac-fl-red-flags-07 VERDICT=SUPPORTED QUOTE=Check each contractor’s address, license and complaint history by calling the Florida Department of Business and Professional Regulation (DBPR) at (850) 487-1395 or by visiting DBPR's website .

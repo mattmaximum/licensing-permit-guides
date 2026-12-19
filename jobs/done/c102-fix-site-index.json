@@ -1,0 +1,13 @@
+{
+ "id": "c102-fix-site-index",
+ "status": "ok",
+ "latency_s": 275.0,
+ "chars": 1102,
+ "attempt": 1,
+ "finish_reason": "stop",
+ "thinking": false,
+ "mode_note": "",
+ "type": "rewrite",
+ "completion_tokens": 289,
+ "ts": "2026-12-19T22:24:05Z"
+}

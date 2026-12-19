@@ -1,1 +1,779 @@
-[]
+[
+ {
+  "fact": "The North Carolina State Board of Examiners for Plumbing, Heating and Fire Sprinkler Contractors is responsible for examining applicants for plumbing, heating, and fire sprinkler contractor licenses.",
+  "quote": "The board protects public health, safety and welfare by prescribing the standard of competence, experience and efficiency by examining applicants for plumbing, heating and fire spinkler contractors licenses.",
+  "topic": "licenses",
+  "source": "official-plumbing-nc",
+  "source_url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"
+ },
+ {
+  "fact": "The board enforces laws and holds hearings for the benefit of licensees and the general public.",
+  "quote": "It also enforces laws and holds hearings for the benefit of licensees and the general public.",
+  "topic": "process",
+  "source": "official-plumbing-nc",
+  "source_url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"
+ },
+ {
+  "fact": "The board consists of seven members, each serving a seven-year term.",
+  "quote": "The board has seven members, each serving a seven year term.",
+  "topic": "licenses",
+  "source": "official-plumbing-nc",
+  "source_url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"
+ },
+ {
+  "fact": "All members of the board are appointed by the governor.",
+  "quote": "All members are appointed by the governor.",
+  "topic": "process",
+  "source": "official-plumbing-nc",
+  "source_url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"
+ },
+ {
+  "fact": "The board's operations are governed by North Carolina General Statute Section 87-16.",
+  "quote": "Cite Name\n\nN.C. Gen. Stat.\n\nCite Number\n\n\u00a7 87-16",
+  "topic": "licenses",
+  "source": "official-plumbing-nc",
+  "source_url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"
+ },
+ {
+  "fact": "The average processing time for plumbing, heating, and fire sprinkler contractor applications is currently six weeks.",
+  "quote": "The time to process applications is currently averaging six weeks, and applicants are notified by email when the review has been completed.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Applicants who pass the license examination must submit a completed License Activation Form and fee within 45 days to avoid having to retest.",
+  "quote": "Passing applicants will need to submit the completed License Activation Form and fee within 45 days of passing the exam. If this step is not completed, the applicant will have to retest.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Applicants who fail the examination must wait 90 days before retesting and must submit a Re-Examination Application.",
+  "quote": "Failing applicants must wait 90 days before retesting, and must submit a Re-Examination Application.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "The license examination must be taken within 90 days of the notification date of exam eligibility.",
+  "quote": "Contact the exam provider for scheduling. The exam must be taken within 90 days of the notification date and examinees must bring all allowed reference materials to the testing center.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "There are no license reciprocity agreements with any other state, requiring all applicants to meet North Carolina requirements and pass the applicable examinations.",
+  "quote": "There are no license reciprocity agreements with any other state. All persons desiring to obtain licensure with this Board must meet the requirements listed herein and satisfactorily complete the applicable examination(s).",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "North Carolina has a Technical Examination Waiver Agreement with South Carolina for plumbing and HVAC contractors, but applicants must still pass the North Carolina business law exam.",
+  "quote": "North Carolina does have an Technical Examination Waiver Agreement with South Carolina for plumbing and HVAC contractors; however, applicants must pass the North Carolina business law exam.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Permanent residents of North Carolina who hold licensure in Georgia, South Carolina, Tennessee, Virginia, or West Virginia may be eligible for equivalent licensure in North Carolina under the Neighbor State Licensing Recognition Act.",
+  "quote": "Neighbor State Licensing Recognition Act - Individuals who are currently permanent residents of North Carolina and also currently hold licensure in the neighboring states of Georgia, South Carolina, Tennessee, Virginia, or West Virginia may be eligible for equivalent licensure in North Carolina.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Plumbing, Heating Group No. 1, 2, or 3 Contractor examination, an applicant must have 2 years (4,000 hours) of on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems.",
+  "quote": "Plumbing and/or Heating Contractor License: To be eligible to take the Plumbing, Heating Group No. 1, Heating Group No. 2 and/or Heating Group No. 3 Contractor examination(s), an applicant must have 2 years (4,000 hours) on-site full-time experience in the installation, maintenance, service, or repair of plumbing or heating systems related to the category for which license is sought, whether or not license was required for the work performed.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Up to one-half (2,000 hours) of the experience requirement for a Plumbing or Heating Contractor license may be in academic or technical training directly related to the field.",
+  "quote": "However, up to one-half (2,000 hours) (45 quarter hours or 30 semester hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Applicants for a Class I Plumbing, Heating & Fuel Piping Technician license must have 18 months (3,000 hours) of on-site full-time experience.",
+  "quote": "Applicants for Class I licensure must have 18 months (3,000 hours) of the required experience, while an applicant for Class II licensure must have 15 months (2,500 hours) of the required experience.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Applicants for a Class II Plumbing, Heating & Fuel Piping Technician license must have 15 months (2,500 hours) of on-site full-time experience.",
+  "quote": "Applicants for Class I licensure must have 18 months (3,000 hours) of the required experience, while an applicant for Class II licensure must have 15 months (2,500 hours) of the required experience.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Class I or Class II Fuel Piping Technician examination, an applicant must have 9 months (1,500 hours) of on-site full-time experience in fuel piping systems.",
+  "quote": "To be eligible to take the Class I or Class II Fuel Piping Technician examination, an applicant must have 9 months (1,500 hours) of on-site full-time experience in the installation, maintenance, service or repair of fuel piping systems.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Restricted Limited Plumbing Contractor examination, an applicant must have 9 months (1,500 hours) of full-time experience in plumbing systems.",
+  "quote": "Restricted Limited Plumbing Contractor License: To be eligible to take the Restricted Limited Plumbing Contractor examination, an applicant must have 9 months (1,500 hours) of full-time experience in the installation, maintenance, service, or repair of plumbing systems, whether or not license was required for the work performed.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Up to one-half (750 hours) of the experience requirement for a Restricted Limited Plumbing Contractor license may be in academic or technical training.",
+  "quote": "However, up to one-half (750 hours) of the experience requirement may be in academic or technical training directly related to the field of endeavor for which the examination is requested.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Fuel Piping Contractor examination, an applicant must have 1 year (2,000 hours) of experience in the installation, maintenance, service, or repair of fuel piping.",
+  "quote": "Fuel Piping Contractor License: To be eligible to take the Fuel Piping Contractor examination, an applicant must have 1 year (2,000 hours) of experience in the installation, maintenance, service, or repair of fuel piping.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Fire Sprinkler Installation Contractor examination, an applicant must hold a current NICET certification for Fire Protection Engineering, Level III, Automatic Sprinkler System Layout.",
+  "quote": "Fire Sprinkler Installation and/or Inspection Contractor license: To be eligible to take the Fire Sprinkler Installation Contractor examination, an applicant must hold a current certification by NICET for \"Fire Protection Engineering, Level III, Automatic Sprinkler System Layout\".",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Fire Sprinkler Inspection Contractor examination, an applicant must hold a current NICET or ACE certification for Inspection and Testing of Water-Based Systems, Level III.",
+  "quote": "To be eligible to take the Fire Sprinkler Inspection Contractor examination, an applicant must hold a current certification by NICET or ACE for \"Inspection and Testing of Water-Based Systems, Level III\".",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Residential Fire Sprinkler Contractor examination, an applicant must have held an active Plumbing Contractor license for a minimum of 2 years and complete a 16-hour Board-approved course.",
+  "quote": "Residential Fire Sprinkler Installation Contractor license: To be eligible to take the Residential Fire Sprinkler Contractor examination, an applicant must have held an active Plumbing Contractor license issued by this Board for a minimum of 2 years, and must complete a 16 hour course approved by the Board.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Fire Sprinkler Inspection Technician examination, an applicant must have 2 years (4,000 hours) of full-time experience in the inspection, testing, or installation of fire sprinkler systems.",
+  "quote": "Fire Sprinkler Inspection Technician license: To be eligible to take the Fire Sprinkler Inspection Technician examination, an applicant must have 2 years (4,000 hours) of full-time experience in the inspection and testing of previously installed fire sprinkler systems, the installation of fire sprinkler systems, or a combination of inspection, testing and installation.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To obtain the Fire Sprinkler Inspection Technician license without an examination, an applicant must hold a current NICET or ACE certification for Inspection and Testing of Water-Based Systems, Level II.",
+  "quote": "To obtain the license without examination, an applicant must hold a current certification by NICET or ACE for \"Inspection and Testing of Water-Based Systems, Level II\".",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "To be eligible for the Limited Fire Sprinkler Maintenance Technician examination, an applicant must have 1 year (2,000 hours) of full-time experience as a maintenance employee with exposure to periodic maintenance of fire sprinkler systems.",
+  "quote": "Fire Sprinkler Maintenance Technician license: To be eligible to take the Limited Fire Sprinkler Maintenance Technician examination, an applicant must have 1 year (2,000 hours) of full-time experience at the place for which license is sought as a full-time maintenance employee with exposure to periodic maintenance of fire sprinkler systems.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "Applicants who wish to visit the Board office in person to speak with the Exam Coordinator must have an appointment requested at least three days in advance.",
+  "quote": "Appointments can be made by calling the Exam Coordinator at 984-884-5753, and must be requested at least three (3) days in advance of the desired date.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "In-person meetings with the Exam Coordinator are only available on Thursdays or Fridays.",
+  "quote": "Applicants who wish to visit the office in person to speak with the Exam Coordinator regarding the application may do so on Thursday or Friday only.",
+  "topic": "process",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "The Board offers 31 different license qualifications for plumbing, heating, and fire sprinkler contractors and technicians.",
+  "quote": "License Definitions: The Board currently offers 31 different license qualifications.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-applicant-info",
+  "source_url": "https://nclicensing.org/applicant-information/"
+ },
+ {
+  "fact": "The North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors does not require licensees to complete continuing education classes as a condition of renewal.",
+  "quote": "No. The requirement for continuing education as a condition of renewal was eliminated on December 31, 2012.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "The mandatory continuing education requirement was replaced with a Disciplinary Education program established on January 1, 2013.",
+  "quote": "The mandatory continuing education requirement was replaced with Disciplinary Education.\n\nHow can I find information on continuing education or exam preparation courses?\n\nThe Education page lists a number of course categories including Business, Fire Sprinkler, Fuel Gas, HVAC, Plumbing and Well, with items including code, design, examination and more. Selecting a category will provide a listing of independent education providers that have informed the Board that they wish to offer these courses. You must contact the provider directly for information on their class offerings, dates, fees and registration procedures.\n\nWhat is Disciplinary Education and who is required to complete it?\n\nThe Board established the Disciplinary Education program on January 1, 2013.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Licensees may reschedule their exam at no additional charge if they contact PSI at least three days in advance.",
+  "quote": "If you contact PSI at least three (3) days in advance, you may reschedule at no additional charge.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "If a candidate does not reschedule or take the exam, the exam fee is forfeited and must be paid again to retest.",
+  "quote": "If you do not reschedule or take the exam, the exam fee is forfeited. You will need to contact the Board's Exam Coordinator and pay the exam fee again.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Applicants who have previously taken a test for the same classification only need to submit a Re-Examination application.",
+  "quote": "If applying for the same classification previously taken, you only need to complete and submit a Re-Examination application.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "A criminal background report that is more than six months old requires the applicant to obtain and submit an updated report.",
+  "quote": "If your criminal background report is more than six (6) months old, you will need to obtain and submit an updated report.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Examinations are based on the current North Carolina State Building Codes, and candidates must bring the required books to the exam.",
+  "quote": "All examinations are based on the current North Carolina State Building Codes and other references. You will need the books to study for the test, and you also must take the books with you to use during your exam.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "The examination application fee is $150.00 and is non-refundable.",
+  "quote": "The examination application fee is $150.00 and is non-refundable.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Examinations are computer-based and offered throughout the year through PSI Services LLC.",
+  "quote": "Testing is computer based and offered throughout the year through PSI.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Candidates must take their exam within a 90-day window listed in their approval letter.",
+  "quote": "Your examination approval letter will list your \u201cAuthorization Period\u201d, a 90-day window during which you must take your exam.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "There is a 90-day waiting period before a candidate can retest after failing an examination.",
+  "quote": "If you fail an examination, there is a 90-day waiting period before you can retest.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "PSI testing centers in North Carolina are located in Asheville, Charlotte, Fayetteville, Greenville, Raleigh, Wilmington, and Winston Salem.",
+  "quote": "Testing centers are located in Asheville, Charlotte, Fayetteville, Greenville, Raleigh, Wilmington and Winston Salem.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Applicants may apply for the exam anytime throughout the year.",
+  "quote": "Applicants may apply anytime throughout the year.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "A license must be listed with the Board in the name in which business is being conducted and cannot be used for contracting or permitting under a different name.",
+  "quote": "No. The license must be listed with the Board in the name in which business is being conducted and may only be used for contracting and permitting in that name. Performing work in any name or capacity other than what is listed with the Board is not allowed.",
+  "topic": "red-flags",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Each place of business of a licensed firm must have at least one listed qualified individual regularly on active duty to supervise and direct all licensed work.",
+  "quote": "No. Each place of business of a licensed firm must have at least one listed qualified individual regularly on active duty to supervise and direct all licensed work, which may be performed by the license or by the firm's bonafide W2 employees.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Contractors are not required to hold a North Carolina license to perform work on Federal projects located on federally-owned land within North Carolina.",
+  "quote": "This means that a contractor not licensed in North Carolina can perform work on a Federal project located on federally-owned land within North Carolina without holding a North Carolina license.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "North Carolina licensing regulations apply to contractors performing work on properties owned by the State, counties, municipalities, or private owners.",
+  "quote": "On properties owned by the State of North Carolina, such as colleges, universities, and correctional facilities; on properties owned by counties or municipalities; and on properties under private ownership, North Carolina licensing regulations are applicable and any contractor bidding or performing plumbing, HVAC, fuel piping or fire sprinkler work on such project would have to conform with North Carolina licensing requirements.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "If the license holder of a firm is unable to perform their duties, all contracting activity, including quoting, bidding, obtaining permits, and performing work, must cease until another licensee is appointed.",
+  "quote": "If the license holder of the firm is unable to perform the duties required of a licensee for any reason (including illness, injury, death, termination, resignation, active military duty, etc.) all contracting activity (including quoting, bidding, contracting, obtaining permits, and performing work - including work in progress) must cease until another licensee is put in place as the firm's qualifier.",
+  "topic": "red-flags",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Licenses issued by the Board must be renewed annually and expire on December 31st of each year.",
+  "quote": "The license must be renewed annually to remain active and valid. All licenses issued by the Board expire on December 31st of each year.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "An expired license may be renewed for up to three years after expiration with payment of back fees and late fees.",
+  "quote": "An expired license may be renewed for up to three years after expiration with payment of back fees and late fees.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "If a license remains expired for more than three years, it cannot be renewed and the licensee must take and pass the required examinations to reinstate it.",
+  "quote": "If a license remains expired for more than three years, it cannot be renewed and the licensee must take and pass the required examinations in order to reinstate the license.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "The license renewal period begins 90 days prior to the expiration date, usually on October 1st.",
+  "quote": "The renewal period begins 90 days prior to expiration date, usually on October 1st.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Renewal invoices are mailed to the licensee's address on file in early October, and email notices are sent to those with a valid email address.",
+  "quote": "Renewal invoices are mailed to address on file for the licensee in early October, and email notices are also sent to licensees who have provided us with a valid email address.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Licensees who renew online are responsible for printing their own license certificate, as the Board will not mail one.",
+  "quote": "When renewing online you are responsible for printing your own license certificate; WE WILL NOT MAIL YOU ONE.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "The Board will only mail a license certificate if the renewal application and payment are mailed or delivered to the Board's office.",
+  "quote": "The Board will only mail you a certificate if you mail or deliver your renewal application and payment to the Board's office.",
+  "topic": "process",
+  "source": "plumbing-nc-board-faq",
+  "source_url": "https://nclicensing.org/faq/"
+ },
+ {
+  "fact": "Licenses that expired in 2023 may be renewed before December 31, 2026, after which they will be retired and the licensee must pass exams to reinstate.",
+  "quote": "Licenses that expired in 2023 may be renewed before December 31, 2026. If not renewed, the license will be retired and the licensee must pass the exams to reinstate the license.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Licenses that expired in 2022 or earlier cannot be renewed and require the licensee to take and pass licensing exams to reinstate.",
+  "quote": "Licenses that expired in 2022 or earlier cannot be renewed, and the licensee must take and pass the licensing exams in order to reinstate the license.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Online renewal is available for licenses expiring in 2024, 2025, 2026, and 2027, as well as those that expired in 2023, 2024, or 2025.",
+  "quote": "Licenses that expired in 2023, 2024, or 2025, or are expiring in 2026 may be renewed online.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "A convenience fee applies to online license renewals paid by credit card, and debit cards should not be used.",
+  "quote": "You are encouraged to renew online using a credit card to avoid the cost and uncertainty of mailing. A convenience fee will apply to credit card renewals. Please do not use a debit card for online renewal, as those may also incur fees.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Renewal invoices containing login credentials were mailed on September 30, 2026, and also sent via email if a valid address was on file.",
+  "quote": "Renewal invoices were mailed on September 30, 2026, which contained your username and password. If the Board had a valid e-mail address on file, licensees also received the renewal invoice via e-mail.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Paper renewal forms must be mailed with a check or money order payable to \"State Board of Examiners\"; counter checks, purchase orders, cash, and mailed credit card information are not accepted.",
+  "quote": "Please make checks or money orders payable to \"State Board of Examiners\" and mail to the address on the invoice. Please note that we do not accept \"counter checks\" or \"starter checks\" that do not bear the pre-printed account holder information and check number, nor do we accept purchase orders, online or telephone payments. Please do not send cash or credit card information through the mail.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Renewals are processed within 2-3 business days of receipt, and printed licenses arrive in the mail 3-5 days after processing.",
+  "quote": "Renewals are currently being processed within 2-3 business days of receipt, and the new expiration date is displayed on this website immediately upon processing. Please allow 3-5 days after processing for your printed license to arrive in the mail.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "Homeowners can verify a license's current expiration date by entering the license number on the website; a \"License Not Found\" message indicates the license has not been renewed or is invalid.",
+  "quote": "You may check a license for the current expiration date by entering the license number . If the message \"License Not Found\" is displayed, the license has not been renewed for 2026 or may not be valid due to another issue.",
+  "topic": "checklist",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "All plumbing licenses expire on the last day of December each year, and there is no grace period during which licensed activities may continue.",
+  "quote": "General Statutes 87-22 provides in part \"...All licenses expire on the last day of December in each year following their issuance or renewal.\" Contrary to popular belief, there is NO GRACE PERIOD following the expiration of a license, and all activities that require a license (bidding, contracting, supervising, installing, etc.) must cease until the license is renewed.",
+  "topic": "red-flags",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "The Board imposes a $25.00 late renewal fee if the license is not renewed and the required fee is not paid during the month of January.",
+  "quote": "General Status 87-22 provides in part \"...In the event of failure on the part of any person, firm or corporation to renew the license certificate annually and pay the required fee during the month of January in each year, the Board shall increase the license by twenty-five dollars ($25.00) to cover any additional expense associated with late renewal.\"",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "An expired license can be reinstated within three years of expiration upon written request and payment of the current fee, unpaid prior year fees, and the statutory processing fee.",
+  "quote": "21 NCAC 50.0409 REINSTATEMENT OF EXPIRED LICENSE - A license which expires may be reinstated within three years of the date of expiration upon written request and upon payment of the current license fee, the license fee for the unpaid prior years together with the processing fee imposed by G.S. 87-22.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "If the correct renewal form and fees are not received by January 31, the Board may require payment of all unpaid annual fees before reissuing the license.",
+  "quote": "If the correct renewal form(s) and fee(s) are not received in the office by January 31, the Board may require payment of all unpaid annual fees before reissuing a license.",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "If a license is not renewed within three years after expiration, the Board requires the licensee to pass reexamination to reinstate it.",
+  "quote": "I f a license is not renewed within three years after expiration, the Board requires reexamination.\n\nGeneral Statutes 87-22 provides in part \"...the Board requires reexamination upon failure of a licensee to renew license within three years after expiration.\"",
+  "topic": "process",
+  "source": "plumbing-nc-board-renewal",
+  "source_url": "https://nclicensing.org/license-renewal/"
+ },
+ {
+  "fact": "The North Carolina State Board of Examiners of Plumbing, Heating, and Fire Sprinkler Contractors was created by the North Carolina General Assembly in 1931.",
+  "quote": "The State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors is a professional occupational licensing board that was created by the North Carolina General Assembly in 1931.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board is composed of 7 members serving at the pleasure of the Governor and 13 staff members.",
+  "quote": "The Board is comprised of 7 members serving at the pleasure of the Governor, with 13 staff members and retained legal counsel performing a wide range of daily activities.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board is a self-supporting quasi-state agency that operates solely on revenue generated from fees approved by the State of North Carolina and does not receive state or federal funding from taxes.",
+  "quote": "It is a self-supporting quasi-state agency operating solely on revenue generated from fees approved by the State of North Carolina and does not receive any State or Federal funding from income taxes, property taxes, or other sources.",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's purpose includes protecting public health, safety, and welfare by prescribing standards of competence, experience, and efficiency for applicants seeking licensure by examination.",
+  "quote": "To protect the public health, safety, and welfare by prescribing the standard of competence, experience, and efficiency of applicants for licensure by examination.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board enforces the statutory requirements of General Statutes Chapter 87, Article 2 and 21 North Carolina Administrative Code, Chapter 50.",
+  "quote": "To enforce the statutory requirements of General Statutes Chapter 87, Article 2 (Board Laws) and 21 North Carolina Administrative Code, Chapter 50 (Board Rules).",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's mission is to ensure applicants meet minimum qualifications to be licensed for contracting in plumbing, HVAC, fuel gas piping, and fire sprinkler trades.",
+  "quote": "Ensure applicants meet minimum qualifications to be licensed for contracting in plumbing, HVAC, fuel gas piping, and fire sprinkler trades.",
+  "topic": "licenses",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's mission includes holding licensed contractors accountable for complying with Board Laws and Rules.",
+  "quote": "Hold licensed contractors accountable for complying with Board Laws and Rules.",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's mission includes assisting licensed contractors in providing competent workmanship to the general public.",
+  "quote": "Assist licensed plumbing, HVAC, fuel gas piping, and fire sprinkler contractors in providing competent workmanship to the general public.",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board office is closed for lunch daily from 12:00 pm to 12:30 pm.",
+  "quote": "Office closed for lunch daily 12:00 - 12:30 pm",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board office is open Monday through Friday from 8:00 am to 12:00 pm and 12:30 pm to 4:00 pm, except on holidays.",
+  "quote": "Monday - Friday: 8:00 am - 12:00 pm\n\n12:30 pm - 4:00 pm",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's physical office is located at 1109 Dresser Ct. in Raleigh, NC.",
+  "quote": "Board Office\n1109 Dresser Ct.\nRaleigh, NC",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board can be contacted by phone at 919-875-3612.",
+  "quote": "919-875-3612",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board provides a license search function for the public.",
+  "quote": "LICENSE SEARCH",
+  "topic": "checklist",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "Applicants interested in obtaining a license are directed to the Applicant Information page for details on available licenses, experience requirements, application forms, and exam materials.",
+  "quote": "If you are interested in obtaining a license, please visit the Applicant Information\n\npage and review the information available there before submitting questions about the available licenses, experience requirements, application forms, exam materials, or anything else pertaining to the application and examination process.",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's website offers a license renewal section for existing licensees.",
+  "quote": "License Renewal",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's website provides an online application service for licensing.",
+  "quote": "Online Application",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's website includes a section for consumers to file complaints.",
+  "quote": "Complaint Info.",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's website provides access to Board Laws and Rules.",
+  "quote": "Board Laws & Rules",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "The Board's website provides access to Board Forms.",
+  "quote": "Forms",
+  "topic": "process",
+  "source": "plumbing-nc-board-home",
+  "source_url": "https://nclicensing.org/"
+ },
+ {
+  "fact": "Plumbing work related to renovating, altering, or repairing existing plumbing systems on residential dwellings requires a permit.",
+  "quote": "Plumbing work related to renovating, altering or repairing existing plumbing systems or equipment on residential dwellings. Does not apply to a water meter request or water main clean out.",
+  "topic": "permits",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "Residential plumbing permit applications are generally submitted through the Permit and Development Portal.",
+  "quote": "Plumbing work related to renovating, altering or repairing existing plumbing systems or equipment on residential dwellings. Does not apply to a water meter request or water main clean out.\n\nSubmit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).\nPortal or Email",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "Homeowners applying for a plumbing trade permit without a trade license must submit the application by email and include a completed Owner Exemption Affidavit.",
+  "quote": "Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "Plumbing permit applications must be submitted by email if the property is located in a floodplain.",
+  "quote": "Submit by email only if the property is in a floodplain or if a homeowner is applying for a trade permit without a trade license ( Owner Exemption Affidavit required).",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "Email submissions for residential permits must be sent to DowntownDS@raleighnc.gov with the subject line \u201cResidential New Submittal\u201d or \u201cResidential Resubmittal.\u201d",
+  "quote": "If you are submitting by email, you must include a completed Residential Permit Application . Send your application and required documents to DowntownDS@raleighnc.gov using the subject line \u201cResidential New Submittal\u201d or \u201cResidential Resubmittal.\u201d",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "The Permit and Development Portal allows users to submit applications, check project status, pay fees, view project information, and schedule inspections.",
+  "quote": "If you know what you need or already have a project, go directly to the Permit and Development Portal to:\nSubmit an application\nCheck your project status\nPay fees\nView project information\nSchedule inspections",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "City inspectors check construction work at key stages before project completion to ensure it meets applicable safety requirements.",
+  "quote": "Permits and inspections work together to help make sure construction meets applicable safety requirements. When inspections are required, City inspectors check the work at key stages of construction before the project is completed.",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "The Planning and Development department is the lead department for residential permits in Raleigh.",
+  "quote": "Lead Department:\nPlanning and Development",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "The Permit Helpline for questions about residential permits is 919-996-2500.",
+  "quote": "Permit Helpline\n919-996-2500",
+  "topic": "process",
+  "source": "plumbing-nc-raleigh-residential-permits",
+  "source_url": "https://raleighnc.gov/permits/services/find-my-residential-permit"
+ },
+ {
+  "fact": "The State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors provides a public tool to verify license status.",
+  "quote": "Verify License Search - State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Plumbing Class I and Class II Contractors.",
+  "quote": "Classification Type\n\nPlumbing Class I Contractor\nPlumbing Class II Contractor",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Restricted Limited Plumbing Contractors.",
+  "quote": "Restricted Limited Plumbing Contractor",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including various Heating Group and Class contractor levels.",
+  "quote": "Heating Group 3 - Class I Contractor\nHeating Group 3 - Class II Contractor\nHeating Group 2 Contractor\nHeating Group 1 - Class I Contractor\nHeating Group 1 - Class II Contractor",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Fuel Piping Contractors and Technicians.",
+  "quote": "Fuel Piping Contractor\nFuel Piping Class I Technician\nFuel Piping Class II Technician",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Fire Sprinkler Installation, Inspection, and Maintenance roles.",
+  "quote": "Fire Sprinkler Installation Contractor\nFire Sprinkler Inspection Contractor\nFire Sprinkler Inspection Technician",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Residential Fire Sprinkler Installation and Design Contractors.",
+  "quote": "Residential Fire Sprinkler Installation Contractor\nResidential Fire Sprinkler Design Contractor",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Plumbing Class I and Class II Technicians.",
+  "quote": "Plumbing Class I Technician\nPlumbing Class II Technician",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to filter results by specific classification types, including Heating Group 1, 2, and 3 Technicians.",
+  "quote": "Heating Group 3 Class I Technician\nHeating Group 3 Class II Technician\nHeating Group 1 Class I Technician\nHeating Group 1 Class II Technician\nHeating Group 2 Technician",
+  "topic": "licenses",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search requires at least one field to be entered, though all fields are optional.",
+  "quote": "Note: All fields are optional, but at least one must be entered",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to look up licenses by License Number.",
+  "quote": "License Number",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to look up licenses by Company Name.",
+  "quote": "Company Name",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to look up licenses by First Name and Last Name.",
+  "quote": "First Name\n\nLast Name",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to look up licenses by Phone Number.",
+  "quote": "Phone Number",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search allows users to look up licenses by Street Address, Zip, City, and State.",
+  "quote": "Street Address\n\nZip\n\nCity\n\nState",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ },
+ {
+  "fact": "The license verification search includes an option to include like-sounding names in the results.",
+  "quote": "Include like sounding names",
+  "topic": "process",
+  "source": "plumbing-nc-license-search",
+  "source_url": "https://public.nclicensing.org/Public/Search"
+ }
+]

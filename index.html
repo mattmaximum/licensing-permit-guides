@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licensing &amp; Permit Guide Sites</title>
+<style>
+  :root { --fg:#1a1a1a; --bg:#ffffff; --accent:#1a5fb4; --muted:#6b6b6b; --callout:#f0f4f8; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); margin: 0; line-height: 1.6; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1 { font-size: 1.7rem; margin: 0 0 .25rem; }
+  .sub { color: var(--muted); margin: 0 0 2rem; }
+  .card { display: block; border: 1px solid #d7dee6; border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: .9rem; text-decoration: none; color: inherit; background: var(--bg); }
+  .card:hover, .card:focus-visible { border-color: var(--accent); outline: 3px solid #0d47a1; outline-offset: 2px; }
+  .card h2 { margin: 0 0 .2rem; font-size: 1.15rem; color: var(--accent); }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .meta { background: var(--callout); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0; font-size: .95rem; }
+  .meta a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .85rem; border-top: 1px solid #d7dee6; margin-top: 2rem; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Licensing &amp; Permit Guide Sites</h1>
+  <p class="sub">Three informational guides to trade licensing and permits, built in an autonomous agent run (December 2026). Every claim links to an official source.</p>
+
+  <a class="card" href="site/">
+    <h2>Texas Plumbing — Licensing &amp; Permits</h2>
+    <p>7 pages · TSBPE license classes, local permits, red flags, hiring checklist · 11 official sources</p>
+  </a>
+  <a class="card" href="sites/hvac-fl/">
+    <h2>Florida HVAC — Licensing Guide</h2>
+    <p>6 pages · DBPR certification &amp; registration, license verification, local permits · 7 official sources</p>
+  </a>
+  <a class="card" href="sites/roofing-fl/">
+    <h2>Florida Roofing — Licensing Guide</h2>
+    <p>6 pages · certified vs registered roofing contractors, exam &amp; experience, verification · 11 official sources</p>
+  </a>
+
+  <div class="meta">
+    <strong>About this repository:</strong> full run report in
+    <a href="https://github.com/mattmaximum/licensing-permit-guides/blob/main/REPORT.md">REPORT.md</a>,
+    per-cycle scorecards in <code>cycles/</code>, saved copies of every cited source in
+    <code>research/sources/</code>, and the verification harness in <code>tools/</code>.
+    Final checks: 0 unverified claims, 0 HTML validation errors, 0 broken links.
+  </div>
+
+  <footer>
+    Informational only — not legal advice. Licensing rules change; always confirm requirements
+    with the issuing agency. Sources were saved in December 2026; see each page's citations.
+  </footer>
+</div>
+</body>
+</html>

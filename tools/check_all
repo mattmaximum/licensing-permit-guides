@@ -1,0 +1,341 @@
+#!/usr/bin/env python3
+"""check_all — Run 2 consolidated site scorecard (consolidates run-1 verify scripts).
+
+usage: check_all <site_dir> [--sources DIR] [--out FILE] [--skip-links] [--skip-overflow]
+
+JSON scorecard fields:
+  pages, page_list, cited_official_sources (unique official URLs cited),
+  sources_saved (.url files in sources dir), cited_without_saved_copy,
+  unverified_claims (data-unverified flags; cross-checked vs unverified.json),
+  html_validation_errors, broken_links, overflow_390 (horizontal overflow at 390px).
+
+Conventions (recorded assumptions):
+  - Pages = *.html in site dir excluding files starting with "_" (templates).
+  - Official host = host ends .gov/.mil/.us OR host appears in saved research sources.
+  - Overflow = document.documentElement.scrollWidth > window.innerWidth at 390px viewport.
+  - External links: HEAD (GET fallback), 3 attempts; <400 = ok.
+"""
+import sys, os, re, json, glob, html as htmllib, subprocess, time, socket
+import urllib.request, urllib.parse, urllib.error
+
+W = "/home/hermes/overnight-licensing-site"
+HTML_VALIDATE = os.path.realpath(os.path.join(W, "tmp/tools/node_modules/.bin/html-validate"))
+HEADLESS = os.path.expanduser(
+    "~/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell")
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+VIEWPORT_W = 390
+
+
+def norm_url(u):
+    p = urllib.parse.urlsplit(u)
+    return f"{p.scheme}://{p.netloc}{p.path.rstrip('/')}"
+
+
+def saved_source_index(sources_dir):
+    """-> {normalized_url: filename}, {hosts:set}"""
+    urls, hosts = {}, set()
+    if not os.path.isdir(sources_dir):
+        return urls, hosts
+    for fn in sorted(os.listdir(sources_dir)):
+        if fn.endswith(".url"):
+            try:
+                u = open(os.path.join(sources_dir, fn)).read().strip()
+                if u:
+                    urls[norm_url(u)] = fn
+                    hosts.add(urllib.parse.urlsplit(u).netloc.lower())
+            except Exception:
+                pass
+    return urls, hosts
+
+
+def is_official(host, saved_hosts):
+    host = host.lower()
+    if host in saved_hosts:
+        return True
+    return host.endswith(".gov") or host.endswith(".mil") or host.endswith(".us")
+
+
+def main():
+    args = sys.argv[1:]
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__)
+        sys.exit(0)
+    site_dir = os.path.abspath(args[0])
+    sources_dir = None
+    out_file = None
+    skip_links = "--skip-links" in args
+    skip_overflow = "--skip-overflow" in args
+    if "--sources" in args:
+        sources_dir = os.path.abspath(args[args.index("--sources") + 1])
+    if "--out" in args:
+        out_file = os.path.abspath(args[args.index("--out") + 1])
+    if sources_dir is None:
+        cand = os.path.join(site_dir, "research", "sources")
+        sources_dir = cand if os.path.isdir(cand) else os.path.join(W, "research", "sources")
+
+    saved_urls, saved_hosts = saved_source_index(sources_dir)
+
+    pages = sorted(p for p in glob.glob(os.path.join(site_dir, "*.html"))
+                   if not os.path.basename(p).startswith("_"))
+    page_names = [os.path.basename(p) for p in pages]
+
+    # ---------- unverified claims ----------
+    unverified_per_page, unverified_total = {}, 0
+    for p in pages:
+        txt = open(p, encoding="utf-8", errors="replace").read()
+        n = len(re.findall(r'data-unverified="true"', txt))
+        if n:
+            unverified_per_page[os.path.basename(p)] = n
+        unverified_total += n
+    unverified_json = []
+    uj = os.path.join(site_dir, "unverified.json")
+    if os.path.exists(uj):
+        try:
+            unverified_json = json.load(open(uj))
+        except Exception:
+            unverified_json = []
+
+    # ---------- collect links ----------
+    all_ext = set()
+    link_entries = []
+    for p in pages:
+        name = os.path.basename(p)
+        txt = open(p, encoding="utf-8", errors="replace").read()
+        for h in re.findall(r'(?:href|src)="([^"]+)"', txt):
+            if h.startswith(("http://", "https://")):
+                all_ext.add(h)
+                link_entries.append({"page": name, "href": h, "kind": "external"})
+            elif h.startswith(("#", "mailto:", "javascript:", "data:")):
+                continue
+            else:
+                target = os.path.normpath(os.path.join(site_dir, h.split("#")[0].split("?")[0]))
+                link_entries.append({"page": name, "href": h, "kind": "internal",
+                                     "ok": os.path.exists(target) if target else False})
+    # de-dupe external checks
+    seen, ext_checks = set(), []
+    for e in link_entries:
+        if e["kind"] == "external":
+            if e["href"] in seen:
+                continue
+            seen.add(e["href"])
+            ext_checks.append(e)
+        else:
+            ext_checks.append(e)
+
+    # ---------- HTML validation ----------
+    val_errors, val_details = 0, {}
+    hv_bin = HTML_VALIDATE if os.path.exists(HTML_VALIDATE) else None
+    for p in pages:
+        name = os.path.basename(p)
+        if hv_bin is None:
+            val_details[name] = {"errors": ["html-validate binary missing"], "warnings": []}
+            val_errors += 1
+            continue
+        try:
+            r = subprocess.run([hv_bin, "--formatter", "json", name], cwd=site_dir,
+                               capture_output=True, text=True, timeout=120)
+            data = json.loads(r.stdout)
+            errs = [f"{m.get('line')}:{m.get('column')} {m.get('message')} [{m.get('ruleId')}]"
+                    for d in data for m in d.get("messages", []) if m.get("severity", 2) >= 2]
+            warns = [f"{m.get('line')}:{m.get('column')} {m.get('message')} [{m.get('ruleId')}]"
+                     for d in data for m in d.get("messages", []) if m.get("severity") == 1]
+            val_details[name] = {"errors": errs, "warnings": warns}
+            val_errors += len(errs)
+        except Exception as e:
+            val_details[name] = {"errors": [f"validator-failure: {type(e).__name__}: {str(e)[:150]}"],
+                                 "warnings": []}
+            val_errors += 1
+
+    # ---------- external link check ----------
+    broken = [e for e in ext_checks if e["kind"] == "internal" and not e.get("ok")]
+    if not skip_links:
+        for e in ext_checks:
+            if e["kind"] != "external":
+                continue
+            u, ok, status = e["href"], False, None
+            for attempt in range(3):
+                try:
+                    req = urllib.request.Request(u, headers=UA, method="HEAD")
+                    with urllib.request.urlopen(req, timeout=25) as r:
+                        status, ok = r.status, r.status < 400
+                        break
+                except urllib.error.HTTPError as he:
+                    status = he.code
+                    if he.code in (403, 405, 501) and attempt == 1:
+                        try:
+                            req = urllib.request.Request(u, headers=UA)
+                            with urllib.request.urlopen(req, timeout=25) as r:
+                                r.read(2000)
+                                status, ok = r.status, r.status < 400
+                                break
+                        except Exception as e2:
+                            status = f"GET {type(e2).__name__}: {str(e2)[:80]}"
+                    elif attempt == 0:
+                        time.sleep(1)
+                except Exception as e:
+                    status = f"{type(e).__name__}: {str(e)[:80]}"
+                    if attempt < 2:
+                        time.sleep(1)
+            e["status"], e["ok"] = status, ok
+            if not ok:
+                broken.append(e)
+
+    # ---------- cited official sources ----------
+    cited_official = []
+    for u in sorted(all_ext):
+        host = urllib.parse.urlsplit(u).netloc.lower()
+        if is_official(host, saved_hosts):
+            cited_official.append(u)
+    cited_without_saved = []
+    for u in cited_official:
+        n = norm_url(u)
+        if n in saved_urls:
+            continue
+        if any(saved.startswith(n) or n.startswith(saved) for saved in saved_urls):
+            continue
+        cited_without_saved.append(u)
+
+    # ---------- overflow at 390px ----------
+    overflow_pages, overflow_skipped = [], skip_overflow
+    if not skip_overflow:
+        overflow_pages, overflow_skipped = overflow_check(site_dir, page_names)
+
+    scorecard = {
+        "site": site_dir,
+        "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "sources_dir": sources_dir,
+        "pages": len(pages),
+        "page_list": page_names,
+        "cited_official_sources": len(cited_official),
+        "cited_official_urls": cited_official,
+        "sources_saved": len(saved_urls),
+        "cited_without_saved_copy": cited_without_saved,
+        "unverified_claims": unverified_total,
+        "unverified_per_page": unverified_per_page,
+        "unverified_json_entries": len(unverified_json),
+        "html_validation_errors": val_errors,
+        "html_validation_details": val_details,
+        "links_checked": len(ext_checks),
+        "broken_links": len(broken),
+        "broken_link_details": broken[:30],
+        "overflow_390": overflow_pages,
+        "overflow_check_skipped": overflow_skipped,
+    }
+    out = json.dumps(scorecard, indent=1)
+    print(out)
+    if out_file:
+        os.makedirs(os.path.dirname(out_file), exist_ok=True)
+        open(out_file, "w").write(out + "\n")
+
+
+def _free_port(start=9333):
+    for port in range(start, start + 50):
+        s = socket.socket()
+        try:
+            s.bind(("127.0.0.1", port))
+            s.close()
+            return port
+        except OSError:
+            s.close()
+    return start
+
+
+def overflow_check(site_dir, page_names):
+    """Launch chrome-headless-shell, measure scrollWidth vs innerWidth at 390px per page.
+    Returns (list_of_overflowing_pages, skipped_bool)."""
+    import websockets.sync.client as wsc
+    proc = None
+    try:
+        port = _free_port()
+        profile = os.path.join(W, "tmp", f"chrome-profile-{port}")
+        os.makedirs(profile, exist_ok=True)
+        proc = subprocess.Popen(
+            [HEADLESS, "--headless", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage",
+             f"--remote-debugging-port={port}", f"--user-data-dir={profile}", "about:blank"],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        ver = None
+        for _ in range(60):
+            try:
+                with urllib.request.urlopen(f"http://127.0.0.1:{port}/json/version", timeout=1) as r:
+                    ver = json.loads(r.read().decode())
+                break
+            except Exception:
+                time.sleep(0.25)
+        if ver is None:
+            return [], True  # browser never came up -> mark skipped, not passed
+        overflowing = []
+        for name in page_names:
+            url = "file://" + os.path.join(site_dir, name)
+            target = None
+            for method in ("PUT", "GET"):
+                try:
+                    req = urllib.request.Request(f"http://127.0.0.1:{port}/json/new?{url}", method=method)
+                    with urllib.request.urlopen(req, timeout=10) as r:
+                        target = json.loads(r.read().decode())
+                    break
+                except Exception:
+                    continue
+            if target is None:
+                overflowing.append({"page": name, "error": "target-create-failed"})
+                continue
+            ws_url = target.get("webSocketDebuggerUrl")
+            try:
+                with wsc.connect(ws_url, max_size=None) as ws:
+                    mid = [0]
+
+                    def send(method, params=None):
+                        mid[0] += 1
+                        i = mid[0]
+                        ws.send(json.dumps({"id": i, "method": method, "params": params or {}}))
+                        while True:
+                            m = json.loads(ws.recv(timeout=30))
+                            if m.get("id") == i:
+                                return m
+                    send("Emulation.setDeviceMetricsOverride",
+                         {"width": VIEWPORT_W, "height": 844, "deviceScaleFactor": 1, "mobile": True})
+                    send("Page.navigate", {"url": url})
+                    metrics = None
+                    deadline = time.time() + 20
+                    while time.time() < deadline:
+                        try:
+                            m = send("Runtime.evaluate", {"expression":
+                                "JSON.stringify({rs: document.readyState,"
+                                " sw: document.documentElement.scrollWidth,"
+                                " iw: window.innerWidth})",
+                                "returnByValue": True})
+                            val = json.loads(m["result"]["result"]["value"])
+                            if val.get("rs") == "complete":
+                                metrics = val
+                                break
+                        except Exception:
+                            break
+                        time.sleep(0.3)
+                    if metrics is None:
+                        overflowing.append({"page": name, "error": "metrics-timeout"})
+                    elif metrics["sw"] > metrics["iw"]:
+                        overflowing.append({"page": name, "scrollWidth": metrics["sw"],
+                                            "innerWidth": metrics["iw"]})
+                # close target
+                try:
+                    tid = target.get("id")
+                    if tid:
+                        urllib.request.urlopen(
+                            f"http://127.0.0.1:{port}/json/close/{tid}", timeout=5).read()
+                except Exception:
+                    pass
+            except Exception as e:
+                overflowing.append({"page": name, "error": f"{type(e).__name__}: {str(e)[:100]}"})
+        return overflowing, False
+    except Exception:
+        return [], True
+    finally:
+        if proc is not None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=5)
+            except Exception:
+                proc.kill()
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,65 @@
+{
+ "site": "/home/hermes/overnight-licensing-site/site",
+ "generated_at": "2026-12-19T14:37:38Z",
+ "sources_dir": "/home/hermes/overnight-licensing-site/research/sources",
+ "pages": 6,
+ "page_list": [
+  "index.html",
+  "permits.html",
+  "process.html",
+  "red-flags.html",
+  "sources-faq.html",
+  "verify-license.html"
+ ],
+ "cited_official_sources": 6,
+ "cited_official_urls": [
+  "https://tsbpe.texas.gov/",
+  "https://tsbpe.texas.gov/file-a-complaint/",
+  "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "https://tsbpe.texas.gov/license-types/",
+  "https://www.austintexas.gov/development-services/types-permits",
+  "https://www.tdlr.texas.gov/verify.htm"
+ ],
+ "sources_saved": 19,
+ "cited_without_saved_copy": [],
+ "unverified_claims": 9,
+ "unverified_per_page": {
+  "permits.html": 1,
+  "process.html": 2,
+  "red-flags.html": 5,
+  "sources-faq.html": 1
+ },
+ "unverified_json_entries": 9,
+ "html_validation_errors": 0,
+ "html_validation_details": {
+  "index.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "permits.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "process.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "red-flags.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "sources-faq.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "verify-license.html": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "links_checked": 59,
+ "broken_links": 0,
+ "broken_link_details": [],
+ "overflow_390": [],
+ "overflow_check_skipped": false
+}

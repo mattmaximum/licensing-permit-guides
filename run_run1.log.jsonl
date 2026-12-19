@@ -1,0 +1,65 @@
+{"ts": "2026-12-19T03:03:28Z", "stage": "stage1", "action": "init state.json + assumptions", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:03:29Z", "stage": "stage1", "action": "search demand hvac-fl q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:30Z", "stage": "stage1", "action": "search demand hvac-fl q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:31Z", "stage": "stage1", "action": "fetch official hvac-fl", "result": "ok", "note": "200 fetched (text/html) <- https://flofr.gov/education/verify-a-license"}
+{"ts": "2026-12-19T03:03:31Z", "stage": "stage1", "action": "search demand plumbing-nc q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:31Z", "stage": "stage1", "action": "search demand plumbing-nc q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:32Z", "stage": "stage1", "action": "fetch official plumbing-nc", "result": "ok", "note": "200 fetched (text/html) <- https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8"}
+{"ts": "2026-12-19T03:03:32Z", "stage": "stage1", "action": "search demand roofing-fl q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:33Z", "stage": "stage1", "action": "search demand roofing-fl q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:33Z", "stage": "stage1", "action": "fetch official roofing-fl", "result": "ok", "note": "200 fetched (text/html) <- https://coastlineroofs.com/learn/verify-florida-roofing-license"}
+{"ts": "2026-12-19T03:03:34Z", "stage": "stage1", "action": "search demand pest-ca q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:34Z", "stage": "stage1", "action": "search demand pest-ca q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:35Z", "stage": "stage1", "action": "fetch official pest-ca", "result": "ok", "note": "200 fetched (text/html) <- https://www.pestboard.ca.gov/license.shtml"}
+{"ts": "2026-12-19T03:03:36Z", "stage": "stage1", "action": "search demand landscaping-nc q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:36Z", "stage": "stage1", "action": "search demand landscaping-nc q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:45Z", "stage": "stage1", "action": "fetch official landscaping-nc", "result": "ok", "note": "200 fetched (text/html) <- https://public-nclclb.arlsys.com/Public/Search"}
+{"ts": "2026-12-19T03:03:45Z", "stage": "stage1", "action": "search demand hvac-tx q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:46Z", "stage": "stage1", "action": "search demand hvac-tx q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:46Z", "stage": "stage1", "action": "fetch official hvac-tx", "result": "ok", "note": "200 fetched (text/html) <- https://www.tdlr.texas.gov/"}
+{"ts": "2026-12-19T03:03:47Z", "stage": "stage1", "action": "search demand plumbing-tx q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:47Z", "stage": "stage1", "action": "search demand plumbing-tx q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:48Z", "stage": "stage1", "action": "fetch official plumbing-tx", "result": "ok", "note": "200 fetched (text/html) <- https://tsbpe.texas.gov/license-types/"}
+{"ts": "2026-12-19T03:03:48Z", "stage": "stage1", "action": "search demand pest-tx q1", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:49Z", "stage": "stage1", "action": "search demand pest-tx q2", "result": "ok", "note": "15 results"}
+{"ts": "2026-12-19T03:03:49Z", "stage": "stage1", "action": "fetch official pest-tx", "result": "ok", "note": "200 fetched (text/html) <- https://texasagriculture.gov/Licenses-Registrations"}
+{"ts": "2026-12-19T03:03:49Z", "stage": "stage1", "action": "candidates.json written", "result": "ok", "note": "8 candidates, 8 gate-eligible"}
+{"ts": "2026-12-19T03:04:30Z", "stage": "stage1", "action": "fix official roofing-fl", "result": "error", "note": "no .gov found, kept previous"}
+{"ts": "2026-12-19T03:04:31Z", "stage": "stage1", "action": "fix official hvac-fl", "result": "ok", "note": "https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All"}
+{"ts": "2026-12-19T03:04:32Z", "stage": "stage1", "action": "fix official landscaping-nc", "result": "ok", "note": "https://bc.governor.nc.gov/BoardDetails/6ad763c4-c50e-e811-8123-1458d04dc8c8"}
+{"ts": "2026-12-19T03:04:33Z", "stage": "stage1", "action": "fix official hvac-tx", "result": "ok", "note": "https://vo.licensing.tdlr.texas.gov/"}
+{"ts": "2026-12-19T03:05:01Z", "stage": "stage1", "action": "fix official roofing-fl", "result": "ok", "note": "https://www.myfloridalicense.com/portalsearches/VerifyLicensee"}
+{"ts": "2026-12-19T03:07:06Z", "stage": "stage2", "action": "decision.md written", "result": "ok", "note": "winner plumbing-tx"}
+{"ts": "2026-12-19T03:07:06Z", "stage": "stage3", "action": "fetch extra tdlr-verify", "result": "ok", "note": "200 fetched (text/html)"}
+{"ts": "2026-12-19T03:07:06Z", "stage": "stage3", "action": "fetch extra tsbpe-home", "result": "ok", "note": "200 fetched (text/html)"}
+{"ts": "2026-12-19T03:07:07Z", "stage": "stage3", "action": "fetch local permit example", "result": "ok", "note": "https://www.austintexas.gov/development-services/types-permits"}
+{"ts": "2026-12-19T03:07:43Z", "stage": "stage3", "action": "fetch src-tsbpe-complaint", "result": "ok", "note": "200 fetched (text/html)"}
+{"ts": "2026-12-19T03:07:44Z", "stage": "stage3", "action": "fetch src-tsbpe-license-search", "result": "ok", "note": "200 fetched (text/html)"}
+{"ts": "2026-12-19T03:14:13Z", "stage": "stage3-build", "action": "delegate task1_template.prompt", "result": "ok", "note": "-> tmp/task1_out.txt (649 chars)"}
+{"ts": "2026-12-19T03:22:48Z", "stage": "stage3-build", "action": "delegate task1_template.prompt", "result": "ok", "note": "-> tmp/task1_out.txt (5720 chars)"}
+{"ts": "2026-12-19T03:23:07Z", "stage": "stage3", "action": "template+css split into site/", "result": "ok", "note": "2 files"}
+{"ts": "2026-12-19T03:24:21Z", "stage": "stage3", "action": "delegate+commit index.html", "result": "ok", "note": "ok 3160 chars, committed, 49s"}
+{"ts": "2026-12-19T03:25:43Z", "stage": "stage3", "action": "delegate+commit verify-license.html", "result": "ok", "note": "ok 5425 chars, committed, 82s"}
+{"ts": "2026-12-19T03:26:47Z", "stage": "stage3", "action": "delegate+commit permits.html", "result": "ok", "note": "ok 4543 chars, committed, 65s"}
+{"ts": "2026-12-19T03:27:32Z", "stage": "stage3", "action": "delegate+commit process.html", "result": "ok", "note": "ok 3495 chars, committed, 45s"}
+{"ts": "2026-12-19T03:28:18Z", "stage": "stage3", "action": "delegate+commit red-flags.html", "result": "ok", "note": "ok 3377 chars, committed, 46s"}
+{"ts": "2026-12-19T03:29:20Z", "stage": "stage3", "action": "delegate+commit sources-faq.html", "result": "ok", "note": "ok 4561 chars, committed, 62s"}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check index.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check verify-license.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check permits.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check process.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check red-flags.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:31Z", "stage": "stage3", "action": "serve check sources-faq.html", "result": "ok", "note": ""}
+{"ts": "2026-12-19T03:29:42Z", "stage": "stage4", "action": "html validation", "result": "error", "note": "6 errors across 6 pages"}
+{"ts": "2026-12-19T03:29:49Z", "stage": "stage4", "action": "link check", "result": "ok", "note": "99 links, 0 broken"}
+{"ts": "2026-12-19T03:29:52Z", "stage": "stage4", "action": "source check", "result": "ok", "note": "22 cited official URLs, 0 problems"}
+{"ts": "2026-12-19T03:29:52Z", "stage": "stage4", "action": "unverified extraction", "result": "ok", "note": "9 claims"}
+{"ts": "2026-12-19T03:30:39Z", "stage": "stage4", "action": "html validation", "result": "ok", "note": "0 errors across 6 pages"}
+{"ts": "2026-12-19T03:30:44Z", "stage": "stage4", "action": "link check", "result": "ok", "note": "99 links, 0 broken"}
+{"ts": "2026-12-19T03:30:48Z", "stage": "stage4", "action": "source check", "result": "ok", "note": "22 cited official URLs, 0 problems"}
+{"ts": "2026-12-19T03:30:48Z", "stage": "stage4", "action": "unverified extraction", "result": "ok", "note": "9 claims"}
+{"ts": "2026-12-19T03:33:10Z", "stage": "stage4", "action": "html validation", "result": "ok", "note": "0 errors across 6 pages"}
+{"ts": "2026-12-19T03:33:15Z", "stage": "stage4", "action": "link check", "result": "ok", "note": "99 links, 0 broken"}
+{"ts": "2026-12-19T03:33:19Z", "stage": "stage4", "action": "source check", "result": "ok", "note": "22 cited official URLs, 0 problems"}
+{"ts": "2026-12-19T03:33:19Z", "stage": "stage4", "action": "unverified extraction", "result": "ok", "note": "9 claims"}
+{"ts": "2026-12-19T03:35:55Z", "stage": "stage5", "action": "REPORT.md written", "result": "ok", "note": "outcome: done"}

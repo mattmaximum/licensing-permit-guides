@@ -1,0 +1,232 @@
+[
+ {
+  "id": "uv-site1-01",
+  "type": "improve",
+  "title": "Resolve unverified claim (permits.html)",
+  "target": "site1",
+  "detail": "Claim: Every Texas city and county runs its own permit office and requirements differ by jurisdiction. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 11,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-02",
+  "type": "improve",
+  "title": "Resolve unverified claim (process.html)",
+  "target": "site1",
+  "detail": "Claim: This is a common best practice for clarity, but it is not a legal requirement. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 12,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-03",
+  "type": "improve",
+  "title": "Resolve unverified claim (process.html)",
+  "target": "site1",
+  "detail": "Claim: Specific inspection rules and local variations are not detailed in the provided sources and should be confirmed with your local jurisdiction. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 13,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-04",
+  "type": "improve",
+  "title": "Resolve unverified claim (red-flags.html)",
+  "target": "site1",
+  "detail": "Claim: The contractor cannot or will not give you a license name or number to check. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 14,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-05",
+  "type": "improve",
+  "title": "Resolve unverified claim (red-flags.html)",
+  "target": "site1",
+  "detail": "Claim: There is strong pressure to pay in full before any work begins. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 15,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-06",
+  "type": "improve",
+  "title": "Resolve unverified claim (red-flags.html)",
+  "target": "site1",
+  "detail": "Claim: No written scope of work, timeline, or payment schedule is offered. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 16,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-07",
+  "type": "improve",
+  "title": "Resolve unverified claim (red-flags.html)",
+  "target": "site1",
+  "detail": "Claim: The contractor proposes skipping a permit that the local office requires. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 17,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-08",
+  "type": "improve",
+  "title": "Resolve unverified claim (red-flags.html)",
+  "target": "site1",
+  "detail": "Claim: There is no local business address or registration information available to verify. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 18,
+  "status": "open"
+ },
+ {
+  "id": "uv-site1-09",
+  "type": "improve",
+  "title": "Resolve unverified claim (sources-faq.html)",
+  "target": "site1",
+  "detail": "Claim: Whether a specific plumbing job requires a permit varies by jurisdiction and scope of work. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
+  "source": "site/unverified.json",
+  "priority": 19,
+  "status": "open"
+ },
+ {
+  "id": "explore-hvac-fl",
+  "type": "explore",
+  "title": "Build site: HVAC in Florida",
+  "target": "new-site",
+  "detail": "Official source on file: https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-plumbing-nc",
+  "type": "explore",
+  "title": "Build site: Plumbing in North Carolina",
+  "target": "new-site",
+  "detail": "Official source on file: https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8 (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-roofing-fl",
+  "type": "explore",
+  "title": "Build site: Roofing in Florida",
+  "target": "new-site",
+  "detail": "Official source on file: https://www.myfloridalicense.com/portalsearches/VerifyLicensee (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-pest-ca",
+  "type": "explore",
+  "title": "Build site: Pest control in California",
+  "target": "new-site",
+  "detail": "Official source on file: https://www.pestboard.ca.gov/license.shtml (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-landscaping-nc",
+  "type": "explore",
+  "title": "Build site: Landscaping in North Carolina",
+  "target": "new-site",
+  "detail": "Official source on file: https://bc.governor.nc.gov/BoardDetails/6ad763c4-c50e-e811-8123-1458d04dc8c8 (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-hvac-tx",
+  "type": "explore",
+  "title": "Build site: HVAC in Texas",
+  "target": "new-site",
+  "detail": "Official source on file: https://vo.licensing.tdlr.texas.gov/ (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "explore-pest-tx",
+  "type": "explore",
+  "title": "Build site: Pest control in Texas",
+  "target": "new-site",
+  "detail": "Official source on file: https://texasagriculture.gov/Licenses-Registrations (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
+  "source": "research/candidates.json",
+  "priority": 20,
+  "status": "open"
+ },
+ {
+  "id": "imp-license-classes",
+  "type": "improve",
+  "title": "Add sourced depth page: Texas plumbing license classes and requirements",
+  "target": "site1",
+  "detail": "New page on site1 covering TSBPE license types (Janitor's, Type I, II, III, Master,RG), experience/exam requirements per class. Every claim sourced from tsbpe.texas.gov pages saved in research/sources/. Adds a 7th page.",
+  "source": "idea-list",
+  "priority": 30,
+  "status": "open"
+ },
+ {
+  "id": "imp-renewal-ce",
+  "type": "improve",
+  "title": "Add sourced depth page: renewal and continuing education",
+  "target": "site1",
+  "detail": "New page on site1: license renewal cycle, CE hours, late renewal/penalty rules per TSBPE. All claims sourced from saved official pages.",
+  "source": "idea-list",
+  "priority": 31,
+  "status": "open"
+ },
+ {
+  "id": "imp-city-permits",
+  "type": "improve",
+  "title": "Add sourced depth page: permits in large Texas metros (Houston, Dallas, San Antonio)",
+  "target": "site1",
+  "detail": "Resolve/ground the 'every city runs its own permit office' claim with saved official permit pages for 2-3 large metros + a comparison table. Sources saved under research/sources/.",
+  "source": "idea-list",
+  "priority": 32,
+  "status": "open"
+ },
+ {
+  "id": "imp-hire-checklist",
+  "type": "improve",
+  "title": "Add 'Before you hire' checklist page (vanilla JS, print styling)",
+  "target": "site1",
+  "detail": "Interactive checklist with localStorage persistence + @media print styles on site1. No new unsourced claims; links to existing sourced content.",
+  "source": "idea-list",
+  "priority": 33,
+  "status": "open"
+ },
+ {
+  "id": "imp-a11y",
+  "type": "improve",
+  "title": "Accessibility pass on site1: contrast, heading order, alt text, tap targets, focus states",
+  "target": "site1",
+  "detail": "Audit + fix; verify heading order has no skips, all img have alt, tap targets >= 44px, visible focus styles. Scorecard must stay clean.",
+  "source": "idea-list",
+  "priority": 34,
+  "status": "open"
+ },
+ {
+  "id": "imp-plain-language",
+  "type": "improve",
+  "title": "Plain-language copy-edit pass on site1",
+  "target": "site1",
+  "detail": "Shorten sentences, active voice, define jargon inline. No new unsourced claims added. Scorecard must stay clean.",
+  "source": "idea-list",
+  "priority": 35,
+  "status": "open"
+ },
+ {
+  "id": "imp-shared-css",
+  "type": "improve",
+  "title": "Extract shared CSS/templates once two or more sites exist",
+  "target": "all-sites",
+  "detail": "After EXPLORE produces site 2: extract common CSS (layout, footer disclaimer, unverified marker styling) into a shared asset pattern both sites use; verify scorecards unchanged.",
+  "source": "idea-list",
+  "priority": 36,
+  "status": "open"
+ }
+]

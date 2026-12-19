@@ -1,0 +1,3 @@
+
+# run 2: new sites are their own git repos (see sites/<slug>/)
+sites/

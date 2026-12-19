@@ -287,7 +287,7 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "complete",
- "updated": "2026-12-19T17:17:01Z",
+ "updated": "2026-12-19T17:25:28Z",
  "wrapup": {
   "started_epoch": 1797700400,
   "elapsed_s_at_start": 9620,
@@ -298,6 +298,13 @@
    "cycles/015-final-roof.json"
   ],
   "vision": "skipped (no vision-capable oMLX model)",
-  "secrets_scan": "key not present in any workdir file"
+  "secrets_scan": "key not present in any workdir file",
+  "report_posted": {
+   "discord_msg_id": "1583898026269868167",
+   "epoch": 1797701116,
+   "elapsed_s": 10336,
+   "window": "2h50m-3h10m OK",
+   "channel": "1500218527947427920"
+  }
  }
 }

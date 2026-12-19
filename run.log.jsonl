@@ -70,3 +70,10 @@
 {"ts": "2026-12-19T14:48:20Z", "cycle": "003", "event": "orient", "elapsed_s": 920, "elapsed_hm": "0h15m"}
 {"ts": "2026-12-19T14:53:50Z", "cycle": "003", "event": "result", "delta_achieved": true, "commit": "95ac94d", "unverified": "3->0", "milestone": "site1 fully sourced"}
 {"ts": "2026-12-19T14:53:57Z", "cycle": "004", "event": "orient", "elapsed_s": 1257, "elapsed_hm": "0h20m"}
+{"ts": "2026-12-19T15:00:30Z", "cycle": "004", "event": "result", "delta_achieved": true, "commits": ["499ff4c", "4692f4c"], "decision": "hvac-fl", "sources_saved_delta": "+7"}
+{"ts": "2026-12-19T15:01:09Z", "cycle": "005", "event": "orient", "elapsed_s": 1689, "elapsed_hm": "0h28m"}
+{"ts": "2026-12-19T15:07:40Z", "cycle": "005", "event": "result", "delta_achieved": true, "commit": "08962bd", "pages": "0->3", "delegations": 3}
+{"ts": "2026-12-19T15:08:06Z", "cycle": "006", "event": "orient", "elapsed_s": 2106, "elapsed_hm": "0h35m"}
+{"ts": "2026-12-19T15:13:30Z", "cycle": "006", "event": "result", "delta_achieved": true, "commit": "9441aee", "pages": "3->6", "served": "http://192.168.88.99:8018/", "milestone": "site 2 complete, all checks clean"}
+{"ts": "2026-12-19T15:14:05Z", "cycle": "007", "event": "orient", "elapsed_s": 2465, "elapsed_hm": "0h41m"}
+{"ts": "2026-12-19T15:25:31Z", "cycle": "007", "event": "result", "delta_achieved": true, "pages": "6->7", "note": "batch overflow probe timeout; page passes clean 390px probe"}

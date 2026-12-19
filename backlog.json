@@ -106,7 +106,8 @@
   "detail": "Official source on file: https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
   "source": "research/candidates.json",
   "priority": 20,
-  "status": "open"
+  "status": "done",
+  "done_cycle": "004-006"
  },
  {
   "id": "explore-plumbing-nc",

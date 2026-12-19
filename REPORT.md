@@ -119,6 +119,13 @@ Qwen3-Embedding-0.6B-4bit-DWQ, Qwen3-Reranker-0.6B-mlx-8Bit). `verify/vision/` i
    in cycle 004); TSBPE saved pages were JS-rendered nav chrome (killed the
    license-classes item); the iteration cap was invisible from inside the session until it
    fired.
+5. **Post-publication scrub (before sharing the public link):**
+   `research/sources/official-roofing-fl.html` — a research-phase save that turned out to be
+   a contractor's marketing page (coastlineroofs.com), not an official source — contained a
+   third-party business email and was removed from the repo AND from git history. It was
+   never cited by any site page; scorecards were re-verified after the scrub
+   (cycles/016-post-scrub-*.json). SHAs in the appendix below are the pre-rewrite originals,
+   preserved in the local branch `pre-scrub-backup` (never pushed).
 
 ## Assumptions (recorded in state.json)
 
@@ -143,6 +150,9 @@ Qwen3-Embedding-0.6B-4bit-DWQ, Qwen3-Reranker-0.6B-mlx-8Bit). `verify/vision/` i
 - Servers (left running): :8017 site/, :8018 sites/hvac-fl/, :8019 sites/roofing-fl/
 
 ## Git history (main repo)
+
+(SHAs below are pre-rewrite; main was rewritten once to remove the mis-saved source
+described in caveat 5. Originals: local branch `pre-scrub-backup`.)
 
 ```
 7d54482 cycle 014: IMPROVE hvac-fl+roofing-fl plain-language (both sites clean)

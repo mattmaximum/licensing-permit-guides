@@ -1,0 +1,400 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+
+
+
+<script>
+	
+	var skipText = 'Based on your previous answers you are not required to fill in the information in this section.';
+	var startFromSummary = false;
+	
+
+	 window.onload = function() {
+	     var callAddErrorsMessageCont=function() {
+             if (window.addErrorsMessageCont===undefined) {
+                 $.getScript( "/datamart/js/common.js" )
+                  .done(function( script, textStatus ) {
+                      addErrorsMessageCont();
+                       addWarningMessage();
+					   addSoftWarningMessage();
+			      });
+             } else {
+                 addErrorsMessageCont();
+                 
+				 addWarningMessage();
+				 
+				 addSoftWarningMessage();
+				 
+             }
+         };
+		 
+         if (!window.jQuery) {
+        	var script = document.createElement('script');
+      	    script.src = "/datamart/js/JQuery/js/jquery-3.6.0.min.js";
+      	    script.onload = function () {
+      	        callAddErrorsMessageCont();
+      	    };
+          } else {
+     	 	callAddErrorsMessageCont();
+          }
+
+      }
+
+</script>
+
+
+
+	<link rel="stylesheet" type="text/css" href="/datamart/js/JQuery/css/ui-lightness/jquery-ui-override.css" />
+
+<html>
+<head>
+	<title>
+		Select Search Type
+	</title>
+	<META http-equiv="Content-Type" content="text/html" />
+	<link rel="stylesheet" type="text/css" href="/css/global.css"/>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-3.6.0.min.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-corner.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-ui-1.13.1.min.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/tooltip.js"></script>
+	<script type="text/javascript" src="/datamart/js/sessionTimeoutMain.js"></script>
+	<script>
+		var warningSessionTimeOut = 1680000; //900000 = 15 minutes
+		var expireSessionTimeOut = 120000;
+
+		$(document).ready(function(){
+		   setTimeout('sessionAboutExpireFromHeader('+ expireSessionTimeOut +')', warningSessionTimeOut);
+		});
+	</script>
+	<link rel="stylesheet" type="text/css" href="/datamart/js/JQuery/css/ui-lightness/jquery-ui-1.13.1.min.css" />
+	<script>
+		//Focus on first element on page
+		$(window).load(function () {
+			$(':input:not([readonly]):visible:enabled:first').focus();
+		});
+		//Make the default behavior of the enter key on inputs to trigger the next / continue button
+		 $(document).keypress(function(event){
+			if((event.keyCode ? event.keyCode : event.which) == '13'){
+				if (event.target.tagName.toLowerCase() != "textarea" && (event.target.type == null || (event.target.type.toLowerCase() != "submit"))) {
+					inputs = $("input:not([readonly],:hidden):visible:enabled, textarea:not([readonly]):visible:enabled, select:not([readonly]):visible:enabled");
+					currentIndex = inputs.index($(event.target));
+					if(inputs[currentIndex + 1] != null){
+						event.preventDefault();
+						inputs[currentIndex + 1].focus();
+						if(inputs[currentIndex + 1].type == 'submit' && $(inputs[currentIndex + 1]).val() == 'Log On'){
+							$(inputs[currentIndex + 1]).click();
+						}
+					}
+					return false;
+				}
+			}
+			return true;
+		});
+	</script>
+    <style type="text/css" media="all">
+		div#main {
+			display: block;
+			font: 12px arial,verdana,sans-serif;
+			margin: 0 auto;
+			text-align: left;
+		}
+		td.headerBar {
+			 background-color: #FFFFFF;
+    background-position: 150px 0px;
+    background-repeat: no-repeat;
+    width: 980px;
+    background-size:118px 77px;
+		}
+		img#logo {
+			float:left;
+			width:354px;
+			height:72px;
+		}
+
+		a:hover {
+			cursor:pointer;
+		}
+		.buttonMiddle {
+			font:12px arial, verdana, sans-serif;
+			font-weight: bold;
+		}
+		font{
+
+			font:normal normal 12px/14px arial, verdana, sans-serif;
+		}
+		th {
+			color:#000000;
+			font:bold 12px/14px arial, verdana, sans-serif;
+		}
+		table tbody th font{
+			font:bold 12px/14px arial, verdana, sans-serif;
+		}
+		.instructionFont {
+			font:12px/14px arial, verdana, sans-serif;
+			margin-top: 4px;
+			padding-left: 10px;
+		}
+
+		label {
+			font:12px/14px arial, verdana, sans-serif;
+			float: left;
+		}
+		.label {
+			font:12px/14px arial, verdana, sans-serif;
+		}
+		.labelleft {
+			font:12px/14px arial, verdana, sans-serif;
+		}
+		.listingHeader {
+			font-family: 12px/14px arial, verdana, sans-serif;
+			padding-top: 4px;
+			padding-right: 4px;
+			padding-bottom: 4px;
+			padding-left: 4px;
+			margin: 0px;
+			margin-top: 5px;
+			text-align: left;
+			background: #DEDEDE;
+		}
+		.listingHeader2 {
+			font-family: 12px/14px arial, verdana, sans-serif;
+			padding: 0px;
+			padding: 4px;
+			margin: 0px;
+			margin-top: 5px;
+			text-align: left;
+			background: #DEDEDE;
+		}
+		h2 {
+			color: #113366;
+			bold 12px/14px arial, verdana, sans-serif;
+			font-size: 100%;
+			padding-top: 10px;
+			padding-left: 10px;
+			padding-right: 4px;
+			padding-bottom: 5px;
+			margin: 0px;
+		}
+		#contentBox {
+			height: auto;
+			border: 0px;
+			margin: 0px;
+			padding: 0px;
+		}
+		.itemText {
+			Font:14px/18px arial, verdana, sans-serif;
+			color:#1A4F20;
+		}
+		#wrapperContent {
+               margin:auto;
+               width:986px;
+               min-width:800px;
+               min-height:550px;
+		}
+		#accessibility {
+			visibility: hidden;
+			display:none;
+		}
+	</style>
+
+	<link rel="P3Pv1" href="/w3c/p3p.xml">
+
+	<meta http-equiv="Content-Language" content="en-US">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta content="no-cache" http-equiv="Pragma" />
+  <meta content="no-cache" http-equiv="Cache-Control" />
+  <meta content="no-store" http-equiv="Cache-Control" />
+  <meta content="max-age=0" http-equiv="Cache-Control" />
+  <meta content="1" http-equiv="Expires" />
+</head>
+<body id = "wrapperContent" onload="blBodyLoaded='true';">
+
+
+<div id="main" >
+
+<div id="pageTop" width="100%" >
+	<table cellpadding="0" cellspacing="0" border="1" width="100%">
+	<tr>
+		<td class="headerBar">
+			<!--img width="118" height="77" border="0" src ="/images/dphhslogo.jpg" alt="CAdotGov Logo"-->
+			<img height="140" border="0" src ="/images/header-rdb.jpg" alt="TXHPC Logo">
+			<!--img id="logo" width="326" height="73" src="/images/banner_left.gif" title="Iron Data" alt="Iron Data" border="0"-->
+			<div id="accessibility"><a href="#" class="accessibility"><img src="/images/blank.gif" title="Accessibility" alt="Accessibility" width="0" height="0" border="0" /></a>
+			<a href="#skiptocontent"><img src="/images/blank.gif" class="accessibility" title="Skip to Main Content" alt="Skip to Main Content" width="0" height="0" border="0" /></a></div>
+		</td>
+	</tr>
+</table>
+</div>
+
+
+
+
+
+
+<div id="applicationBox">
+
+	<p class="applicationLinksFont">&nbsp;<a href="login.do?header=true" class="applicationLink">Logon</a></p>
+
+</div>
+
+<div id="container">
+<div id="contentBox0">
+<div id="contentBox1">
+<div id="contentBox2">
+<div id="innerContent">
+<div id="innerContent2">
+
+    <div class="air_rounded_bluebox_top"></div>
+
+
+	<div id="contentBox">
+		
+		
+		
+		
+		
+		<h2>Select Search Type</h2>
+		<div class="instructionFont">
+		
+		</div>
+	
+
+	
+	<p class="instructionFont">
+		Click on the type of search below to enter the search criteria.
+	</p>
+	<p class="instructionFont">
+		Press "Back" to return to the previous screen.
+	</p>
+
+<form name="BaseForm" method="post" action="/datamart/selSearchType.do;jsessionid=SU29cGD-vJPRoJVwHtMbVOBx_qvv9O1P2vdkAsla.i-0cd2bbe5066e1b950" class="formDetails">
+<p class="instructionFont">
+	<a href="searchByName.do">Search by Name</a>
+</p>
+
+<p class="instructionFont">
+	<a href="selLicType.do?type=name">Search by Name for a Specified License Type</a>
+</p>
+          
+<p class="instructionFont">
+	<a href="searchByLicNumber.do">Search by License Number</a>
+</p>
+
+<p class="instructionFont">
+	<a href="selLicType.do?type=city">Search by City</a>
+</p>
+
+<p class="instructionFont">
+	<a href="selLicType.do?type=county">Search by County</a>
+</p>
+<table width="100%"><tr><td colspan=3>	
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+
+
+
+<script>
+	
+	var skipText = 'Based on your previous answers you are not required to fill in the information in this section.';
+	var startFromSummary = false;
+	
+
+	 window.onload = function() {
+	     var callAddErrorsMessageCont=function() {
+             if (window.addErrorsMessageCont===undefined) {
+                 $.getScript( "/datamart/js/common.js" )
+                  .done(function( script, textStatus ) {
+                      addErrorsMessageCont();
+                       addWarningMessage();
+					   addSoftWarningMessage();
+			      });
+             } else {
+                 addErrorsMessageCont();
+                 
+				 addWarningMessage();
+				 
+				 addSoftWarningMessage();
+				 
+             }
+         };
+		 
+         if (!window.jQuery) {
+        	var script = document.createElement('script');
+      	    script.src = "/datamart/js/JQuery/js/jquery-3.6.0.min.js";
+      	    script.onload = function () {
+      	        callAddErrorsMessageCont();
+      	    };
+          } else {
+     	 	callAddErrorsMessageCont();
+          }
+
+      }
+
+</script>
+
+
+
+	<link rel="stylesheet" type="text/css" href="/datamart/js/JQuery/css/ui-lightness/jquery-ui-override.css" />
+
+
+
+
+
+
+
+
+
+<script src="/datamart/js/navigation.js"></script>
+
+
+<input type="hidden" id="contextPath" value="/datamart"/>
+<input type="hidden" id=param_applicationId value='null'/>
+<input type="hidden" id="param_moduleCode" value='null'/>
+<input type="hidden" id="param_rsdIndex" name="param_rsdIndex" value='null'/>
+
+<input type="hidden" id="param_fakeCode" value='null'/>
+<input type="hidden" id="param_fakeCode2" value='null'/>
+
+</td></tr>
+<tr><td colspan=3>		
+<div class="buttonBar">
+ <div class="buttonBarRight">
+<input type="submit" name="back" value="Back" class="buttonMiddle">
+</div>
+	</div>
+</td></tr></table>	
+	</form>  		
+
+
+	</div>
+
+    <div class="air_rounded_bluebox_btm"></div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="clear"></div>
+
+
+</div>
+		<div id="pageBottom" class="footer">
+		<font size="1">&copy; 2025 Tyler Technologies Version: 2.11.10.1046</font>
+			<hr width="100%" height="1px"><br>
+		<font size="5">
+		<br><br>
+
+		</div>
+
+</body>
+</html>
+

@@ -1,0 +1,36 @@
+You are writing ONE page of a small static informational site: "Texas Plumbing Licensing & Permit Guide" (Texas, homeowners). Plain HTML only, no JS, no external assets.
+
+TEMPLATE (use exactly; replace {{PAGE_TITLE}} and {{MAIN_CONTENT}}):
+{{TEMPLATE}}
+
+FACTS you may use (everything below is sourced; cite the given official URL as a visible link on the claim):
+A. TSBPE (Texas State Board of Plumbing Examiners) is the state agency that licenses plumbers in Texas; it issues licenses, endorsements, registrations. URL: https://tsbpe.texas.gov/license-types/
+   - Four license types: Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, Plumbing Inspector. To obtain: meet eligibility requirements, pass an exam, pay a fee.
+   - Licenses renew annually; first expiration is a random date 6–18 months after passing the exam (except Plumbing Inspector).
+   - Renewal requires six hours of continuing professional education.
+   - A license expired more than two years cannot be renewed; it must be reinstated by registering as a Plumber's Apprentice and passing all applicable exams again.
+   - Endorsements (Medical Gas Piping Installation; Multipurpose Residential Fire Protection Sprinkler Specialist; Water Supply Protection Specialist) attach to Journeyman/Master/Inspector licenses and renew every three years.
+B. TSBPE public license/registration search: https://tsbpe.texas.gov/find-a-licenseregistration/ (do NOT describe specific search fields — you don't have them; just say the board runs a public search where license status can be checked, and link it).
+C. TDLR runs a separate verify portal (https://www.tdlr.texas.gov/verify.htm) but TDLR's regulated industries do NOT include plumbing — plumbers are TSBPE's domain. TDLR covers e.g. air conditioning contractors, electricians.
+D. Permits are issued by local city/county permit offices, not TSBPE. Example — City of Austin Development Services (DSD) https://www.austintexas.gov/development-services/types-permits :
+   - Stand-alone plumbing trade permits: Plumbing Repairs, Plumbing Change Out, Plumbing Auxiliary Water, Plumbing Irrigation, Plumbing Service Line, Plumbing New Construction in ETJ, Plumbing Repairs in ETJ, Grease Interceptor Replacement.
+   - Austin requires contractor registration before applying for these permits.
+   - Interior Remodel building permit required if structural components change and/or plumbing fixtures are new/relocated.
+   - Austin has a "Do I Need A Permit?" interactive tool.
+E. TSBPE complaint page: https://tsbpe.texas.gov/file-a-complaint/ ; TSBPE contact (512) 936-5200, Mon–Fri 7:30am–4:30pm (https://tsbpe.texas.gov/).
+
+STRICT RULES:
+- Every licensing/permit claim must carry a visible <a href="..."> link to the official URL above, inline with the sentence.
+- Any statement NOT directly supported by facts A–E must be wrapped in <span data-unverified="true">claim text</span>.
+- No business names, no listings, no price claims, no legal advice.
+- Do not invent URLs, phone numbers, or field names.
+
+YOUR PAGE: index.html (Home)
+- {{PAGE_TITLE}} = "Home"
+- {{MAIN_CONTENT}} should contain:
+  1. <h1> matching the site purpose: a plain-language guide to verifying a plumbing contractor and pulling a plumbing permit in Texas.
+  2. One short paragraph: what the site covers and who it is for (Texas homeowners), informational-only framing.
+  3. A <ul> or set of <div class="callout"> blocks linking to the five subpages with one-line descriptions: verify-license.html, permits.html, process.html, red-flags.html, sources-faq.html.
+  4. A "Key facts" section with 3–4 bullet points, each citing its source: TSBPE licenses plumbers (A); public license search exists (B); permits come from local city/county offices with the Austin example (D).
+  5. A <div class="callout"> disclaimer: informational only, not legal advice, confirm with official sources.
+Output ONLY the complete final HTML document (template placeholders filled). No markdown fences, no commentary.

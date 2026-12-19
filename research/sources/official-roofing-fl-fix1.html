@@ -1,0 +1,788 @@
+
+<head>
+<title>Licensing Portal - DBPR Online Applications</title>
+
+<!--BEGIN QUALTRICS WEBSITE FEEDBACK SNIPPET-->
+
+<script type='text/javascript'>
+
+(function(){var g=function(g){
+
+this.go=function(){var a=document.createElement("script");a.type="text/javascript";a.src=g;document.body&&document.body.appendChild(a)};
+
+this.start=function(){var t=this;"complete"!==document.readyState?window.addEventListener?window.addEventListener("load",function(){t.go()},!1):window.attachEvent&&window.attachEvent("onload",function(){t.go()}):t.go()};};
+
+try{(new g("https://zn24bfwwczgsdffv1-fldbpr.siteintercept.qualtrics.com/SIE/?Q_ZID=ZN_24BFWWczgsDfFv1")).start()}catch(i){}})();
+
+</script><div id='ZN_24BFWWczgsDfFv1'><!--DO NOT REMOVE-CONTENTS PLACED HERE--></div>
+
+<!--END WEBSITE FEEDBACK SNIPPET-->
+
+</head>
+
+<style type="text/css">
+
+	
+li {
+font-size:.8em;
+padding:3px;
+}
+
+li.list {
+font-size:1em;
+padding:3px;
+}
+
+th.list	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-size:.8em;
+	text-align: left;
+	padding:5px;
+	background-color: #e3e3e3
+}
+
+td.list	{
+
+	font-size:.8em;
+	padding:3px;
+}
+
+td {
+    color:rgb(16,26,88);
+    font-family:verdana, arial, helvetica, sans-serif;
+    font-size:.8em;
+}
+
+h1	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-top:0;
+	margin-top:0px;
+	margin-bottom:.5em;
+	text-transform:uppercase; 
+}
+
+h2	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-bottom:.2em;
+	padding-top:0;
+	margin-bottom:0;
+	margin-top:0;
+}
+
+th	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-bottom:.2em;
+	padding-top:0;
+	margin-bottom:0;
+	margin-top:0;
+}
+
+a:link.hnav {
+	color:white;
+	text-decoration:none;
+}
+
+a:visited.hnav {
+	color:white;
+	text-decoration:none;
+}
+
+a:hover.hnav {
+	text-decoration:underline;
+	color:white;
+}
+
+a:active.hnav {
+	text-decoration:underline;
+	color:white;
+}
+	
+a:link	{
+	color:rgb(77,87,122);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-weight:bold;
+}
+
+a:visited	{
+	color:rgb(77,87,122);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-weight:bold;
+}
+
+a:hover	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-weight:bold;
+}
+
+a:active	{
+	color:rgb(16,26,88);
+	font-family:verdana, arial, helvetica, sans-serif;
+	font-weight:bold;
+}
+a.main:link {font-weight:normal;}
+a.main:visited {font-weight:normal;}
+a.main:hover {font-weight:normal;}
+a.main:active {font-weight:normal;}
+
+</style>
+
+<script language="javascript">
+function int_switch () {
+	frm = document.forms["fIntentions2"];
+	url = frm.profession[frm.profession.selectedIndex].value;
+	sids = frm.SID.value
+	
+	if (url == 'EL' || url  == 'CN') {
+	window.top.document.location.href = "intentions2.asp?subdoc=" + url + "&SID=" + sids;
+	} else {
+	window.top.document.location.href = "intentions2.asp?intentions=" + url + "&SID=" + sids;
+	}
+}
+
+function sub_switch () {
+	url = fIntentions2.profession_sub.value
+	first = fIntentions2.profession.value
+	sids = fIntentions2.SID.value
+	
+	document.location.href = "intentions2.asp?subdoc=" + first + "&intentions=" + url + "&SID=" + sids;
+}
+
+function getArgs() { 
+   var args = new Object(); 
+   var query = location.search.substring(1); 
+   var pairs = query.split(","); 
+   for (var i = 0; i < pairs.length; i++) { 
+        var pos = pairs[i].indexOf('='); 
+        if (pos == -1) continue; 
+        var argname = pairs[i].substring(0, pos); 
+        var value = pairs[i].substring(pos + 1); 
+        args[argname] = unescape(value); 
+     } 
+   return args; 
+     // access fields based on args.x 
+}
+
+function info(trans) {
+var winl = (screen.width - 500) / 2;
+var wint = (screen.height - 300) / 2;
+var winvar = 'top=' +wint+',left='+winl+',location=no,scrollbars=no,menubars=no,toolbars=no,resizable=no,width=400,height=300'
+window.open('InfoBubble.asp?Bubble='+ trans,'Information',winvar);
+} 
+
+function appinstructions() {
+var winl = (screen.width - 500) / 2;
+var wint = (screen.height - 300) / 2;
+var winvar = 'top=' +wint+',left='+winl+',location=no,scrollbars=yes,menubars=no,toolbars=no,resizable=yes,width=400,height=250'
+window.open('appinstructions.htm','Instructions',winvar);
+} 
+
+</script>
+<!--***START TOP INCLULDE FILE***-->
+
+
+
+<!-- <script language="JavaScript">function LaunchHelp() { // in a new window  window.open("http://bprtlcn04/help.htm",'','alwaysRaised=1,dependent=1,directories=0,height=400,hotkeys=0,location=0,menubar=0,resizable=1,screenX=200,screenY=200,scrollbars=0,status=1,toolbar=0,width=500');}</script> -->
+<style type="text/css">
+	<!--
+	@media all
+	{
+	#main	{border:none;}
+	A.main:link {color:"#0000FF"; text-decoration: none; font-size:12px; font-weight:normal;}
+	A.main:visited {color:"#ffffff"; text-decoration: none; font-size:12px; font-weight:normal;}
+	A.main:hover {color:"red"; text-decoration: none; font-size:12px; font-weight:normal;}
+	
+	A.log:link {color:"#ffffff"; text-decoration: none; font-size:12px}
+	A.log:visited {color:"#ffffff"; text-decoration: none; font-size:12px}
+	A.log:hover {color:"red"; text-decoration: none; font-size:12px}
+	
+	A.footer:link {color:"blue"; text-decoration: none; font-size:11px}
+	A.footer:visited {color:"blue"; text-decoration: none; font-size:11px}
+	A.footer:hover {color:"blue"; text-decoration: underline; font-size:11px}
+
+	td.main { line-height : 100% }
+	td.main a:active { color : #052A73; text-decoration: none;  font-size:12px}
+	td.main a:link { color : #052A73; text-decoration: none;  font-size:12px}
+	td.main a:visited { color : #A9A9A9; text-decoration: none;  font-size:12px}
+	td.main a:hover { color : #016ddc; text-decoration: none;  font-size:12px}
+	}
+	
+li {
+font-size:12px;
+padding:3px;
+list-style: none;
+}
+
+li:top {
+font-size:12px;
+/*padding:3px;*/
+list-style: none;
+}
+
+li a:top {
+display: block;
+  padding: 8px!important;
+  margin: 5px!important;
+color:red;
+}	
+
+li.list {
+font-size:12px;
+padding:3px;
+list-style: none;
+}
+
+li.listtop {
+font-size:12px;
+padding:0;
+list-style: none;
+margin-left:40px;
+}
+
+th.list	{
+	color:#016ddc;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-size:12px;
+	text-align: left;
+	padding:5px;
+	background-color: #e3e3e3
+}
+
+td.list	{
+
+	font-size:12px;
+	padding:3px;
+}
+
+td {
+    color:#333;
+    font-family: "Arial",Helvetica, sans-serif;
+    font-size:12px;
+}
+
+h1	{
+	color:#016ddc;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-top:0;
+	margin-top:0px;
+	margin-bottom:.5em;
+	text-transform:uppercase; 
+}
+
+h2	{
+	color:#333;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-bottom:.2em;
+	padding-top:0;
+	margin-bottom:0;
+	margin-top:0;
+}
+
+th	{
+	color:#016ddc;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-size:1em;
+	font-weight:bold;
+	padding-bottom:.2em;
+	padding-top:0;
+	margin-bottom:0;
+	margin-top:0;
+}
+
+a:link.hnav {
+	color:white;
+	text-decoration:none;
+}
+
+a:visited.hnav {
+	color:white;
+	text-decoration:none;
+}
+
+a:hover.hnav {
+	text-decoration:underline;
+	color:white;
+}
+
+a:active.hnav {
+	/*text-decoration:underline;*/
+	color:white;
+}
+	
+a:link	{
+	color:#016ddc;
+	font-family: "arial",Helvetica, sans-serif;
+	font-weight:normal;
+    font-size: 12px;
+	text-decoration: none;
+    
+}
+	a:link:hover	{
+	color:#0277f0;
+	font-family: "arial",Helvetica, sans-serif;
+	font-weight:normal;
+    font-size: 12px;
+	text-decoration: underline;
+    
+}
+    a.top:link	{
+	display: block;
+	font-family: 'Arial',Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: 600;	
+    padding: 8px;
+	float:left;
+	text-decoration: none;	
+}
+
+	a.topbutton:link	{
+	background-color: #016ddc;
+	font-size: 12px;	
+	color:#fff;	
+  	display: block;
+    padding: 8px;
+    float:left;
+	text-decoration: none;
+}
+	a.topbutton:active	{
+	
+	color:#fff;	
+  	
+}
+	a.topbutton:visited	{
+	
+	color:#fff;	
+  	
+}
+	a.topbutton:link:hover	{
+	background-color: #0277f0;
+    color:#fff;
+	text-decoration: none;	
+}
+.button {
+  background-color: #0262c4;
+  border: none;
+  font-family: "Arial",Helvetica, sans-serif;
+  color: white!important;
+  padding: 5px 10px;
+  font-weight: 300;
+  /*text-align: left;*/
+  text-decoration: none;
+  /*display: inline-block;*/
+  /*float: right;*/
+  font-size: 13px!important;
+  margin: 5px 3px;
+  cursor: pointer;
+}	
+ .button:hover {
+  color: white;
+  background-color: #016ddc;
+}
+ .button:visited {
+  color: white!important;
+  
+}
+	a.button:visited{
+	color:#ffffff;
+	font-size: 13px!important;
+	background-color: #0262c4;
+	padding: 5px 10px;
+	margin: 5px 3px;
+	font-family: "Arial",Helvetica, sans-serif;
+	text-decoration: none;
+}
+	a.button:hover{
+	color:yellow;
+	font-size: 13px!important;
+	background-color: #016ddc;
+	padding: 5px 10px;
+	margin: 5px 3px;
+	font-family: "Arial",Helvetica, sans-serif;
+	text-decoration: none;
+}
+a:visited	{
+	color:#DE5427;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-weight:normal;
+}
+    
+    a.top:visited	{
+	color:#DE5427;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-weight:bold;
+    text-decoration: none;
+}
+
+a:hover	{
+	color:#016ddc;
+	font-family: "Arial",Helvetica, sans-serif;
+	font-weight:normal;
+    text-decoration: underline
+}
+    a.top:hover	{
+	color:#016ddc;
+	text-decoration: underline;
+	}
+
+a:active	{
+	color:rgb(16,26,88);
+	font-family: "Arial",Helvetica, sans-serif;
+	font-weight:bold;
+	font-size:15px;
+	}
+a.main:link {font-weight:normal;}
+a.main:visited {font-weight:normal;}
+a.main:hover {font-weight:normal; text-decoration: 525353}
+a.main:active {font-weight:normal;}
+
+
+	#contact	{
+	clear:both;
+    background-color: #ffffff;    
+	color:#3D3D3D;
+	font-family: "Arial",Helvetica, sans-serif;
+    font-size:11px;
+    padding-top:10px;
+	text-align:center;
+	border-top: 1px dashed #c1c0bf;
+    }
+    .contact    {
+    font-size:11px;
+    background-color:#ffffff;    
+    padding: 0 25px 10px 25px; 
+    margin: 0;    
+    }
+    #footer	{
+	clear:both;
+	color:rgb(77,87,122);
+	font-family: "Arial",Helvetica, sans-serif;
+	font-size:10px;
+	margin:100%;
+	text-align:center;
+	width:100%;
+	
+    }
+	input[type=text] {
+  
+  color:#333;
+  font-size:14px;    
+  padding: 5px 10px;
+  margin: 0 10px 5px 6px;
+  display: inline-block;
+  border: 1px solid #999;
+  border-radius: 2px;
+  box-sizing: border-box;
+}
+	select.select {
+  padding: 3px 10px;
+  color:#333;
+  background-color: #fff;
+  font-size:14px;    
+  border: 1px solid #999;
+  border-radius: 2px;
+  box-sizing: border-box;
+}
+    .optgroup { font-size:14px; color:#333333; padding: 0 3px 5px 3px;}
+	
+	@media print
+	{
+	#main   {border:none; 
+	               width: 7in;
+	               margin-left: -.25in; height: auto;}
+	.leftNav {display:none;}
+	.banner {display:none;}
+	body	{background-image:url("../../portal/images/bg2.png")
+	        background-color:#fff;}
+    
+
+   ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+
+}
+
+   ul.b {
+  list-style-type: disc;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+
+}
+li.top {
+  float: left;
+  /*margin: 3px;
+  padding: 0;	*/
+}
+
+li a:top {
+  display: block;
+  padding: 8px;
+  margin: 5px;
+  }
+     li a:top:hover{
+  text-decoration: underline!important;
+ list-style: none;
+		 color:#016ddc;
+}
+
+li a:top:hover:not(.active) {
+  list-style: none;
+  color:#016ddc;
+ 
+    
+}
+
+
+    
+	-->
+</style>
+
+
+
+<BODY margin-left:50; margin-right:50; bgColor="#fff" background="../../images/bg2.png" style="min-height: 100vh; background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;background-size: cover; margin: 0 auto; max-width: 935px;">
+
+<!--BEGIN MY FLORIDA LICENSE LOGO-->
+<TABLE style="margin-top:45px; margin-left: auto; margin-right: auto" cellSpacing="0" cellPadding="0" width="100%"  bgcolor="#ffffff" id="main">
+     <tr>
+        <td>
+    <table width="100%" cellspacing="0">
+        <tr align="center">
+            <td style="align-content: center; background-color: #58555A; height: 50px; color:#f2f2f2; padding:25px 0; letter-spacing: 3px; font-family: "Arial",Helvetica, sans-serif; font-size: 12px; font-weight:600"><b>THE OFFICIAL SITE OF THE FLORIDA DEPARTMENT OF BUSINESS & PROFESSIONAL REGULATION</b></td>
+        </tr>
+    </table>
+    
+    <table style="width: 100%; background-color:white; padding:20px 0 0 10px" cellspacing="0">
+        <tr>
+   			<td><a href="https://www2.myfloridalicense.com/"><img ALT="Click here to access the department's home page" SRC="../../images/top_logo2.gif" BORDER="0"></a></td>
+            <td style="width: 300px;">
+                <ul style="list-style-type: none; margin: 0 0 15px 0; padding: 015px 0 0 0; overflow: hidden;font-size: 13px; font-weight:600;">
+                 <li class="listtop"><a class="top" href="https://www2.myfloridalicense.com/">HOME</a></li>
+				 <li class="listtop"><a class="top"  href="https://www2.myfloridalicense.com/contact-us/">CONTACT US</a></li>
+				 <li class="listtop"><a class="topbutton" href="https://www2.myfloridalicense.com/mydbpr/">MY ACCOUNT</a></li>	 
+                 </ul>
+            </td> 
+        </tr>
+    </table>
+	<!--END MY FLORIDA LICENSE LOGO-->
+   
+			<table CELLSPACING="0" CELLPADDING="0" WIDTH="100%" ALIGN="CENTER" BORDER="0" VALIGN="top" bgcolor="ffffff">
+                
+  				
+					
+					<!--START BANNER & TOP NAV & LOGGED IN AS-->
+					
+					<!--END BANNER & TOP NAV & LOGGED IN AS-->
+				
+   				<tr VALIGN="TOP">
+					<!--LEFT NAVIGATION-->
+   					<td>
+						<table cellpadding="0" cellspacing="0" border="0" width="225px; margin-bottom:15px" >
+							<tr>
+
+								<td style="text-align: left; font-size: 15px; font-weight:600; padding: 10px 0 11px 15px; color:#016DDC;">ONLINE SERVICES</td>
+                			</tr>
+							<tr>
+
+							<!--	<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:10px 15px 5px 15px;"><a class="main" href="/intentions2.asp?SID=" title="Click here to apply for a new license.">Apply for a License</a></td> -->
+								<td BGCOLOR="#b6c9dc"><font size="-1">&nbsp;&nbsp;&nbsp;<a class="main" href="https://www2.myfloridalicense.com/licensing-and-regulation/" title="Click here to apply for a new license."><font face="verdana">Apply for a License</font></a></font></td> 
+							</tr>
+							<tr>
+
+							<!--	<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/wl11.asp?mode=0&SID=" title="Click here to search for an individual or organization.">Verify a Licensee</a></td>  -->
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/VerifyLicensee?Mode=0" title="Click here to search for an individual or organization.">Verify a Licensee</a></td>
+							</tr>
+							<tr>
+							<!--		<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/wl11.asp?mode=0&SID=&brd=H" title="Click here to View Food and Lodging Inspections.">View Food & Lodging Inspections</a></td> -->
+							
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/VerifyLicensee?Mode=0&BoardType=H" title="Click here to View Food and Lodging Inspections.">View Food & Lodging Inspections</a></td>
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="https://www2.myfloridalicense.com/file-a-complaint/" title="Click here to submit a complaint to the Department.">File a Complaint</a></td>
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/CESearch" title="Click here to search for a CE Course.">Continuing Education Course Search</a></td> 
+							<!--	<td BGCOLOR="#b6c9dc"><font size="-1">&nbsp;&nbsp;&nbsp;<a class="main" href="/dbpr/business-and-professions/" title="Click here to apply for a new license."><font face="verdana">Apply for a License</font></a></font></td> -->
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/ViewApps" title="Click here to view your application status.">View Application Status</a></td>
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/ExamSchedule" title="Click here to find out more information about your examination registration or the results.">Find Exam Information</a></td>
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px;"><a class="main" href="/portalsearches/UnlicensedActivity" title="Click here to view unlicensed activity.">Unlicensed Activity Search </a></td>
+							</tr>
+							<tr>
+
+								<td style="height: 20px; background-color: #f7f7f7; font-size:14px; padding:7px 15px 15px 15px;"><a class="main" href="/portalsearches/DelinquencySearch" title="Click here to search the Alcoholic Beverages and Tobacco delinquency search">AB&amp;T Delinquent Invoice & Activity List Search</a></td>
+							</tr>
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+														
+							
+							
+							
+							
+							
+							
+							
+														<tr>
+
+								<td BGCOLOR="#f7f7f7"></td>
+							</tr>
+							
+						</table>
+					</td>
+
+				
+					<!--END LEFT NAV-->
+<!--***END TOP INCLULDE FILE***-->
+	<td COLSPAN="2" VALIGN="TOP" width="100%">
+		<!--START LOGGED IN AS & TIME BAR-->
+		<table cellSpacing="0" cellPadding="0" width="100%" border="0">
+			<tr>
+				<td COLSPAN="2" noWrap bgColor="#dbebf8"><img height="6" alt="Clear Dot Image" src="portal/images/cleardot.gif" width="10" border="0"></td>
+			</tr>
+			<tr>
+				<td align="left" bgcolor="#dbebf8" class="subject">&nbsp;</td>
+				<td align="right" bgcolor="#dbebf8"><font face="arial, helvetica, verdana, sans-serif" size="-2"><em>10:04:29 PM&nbsp;12/18/2026 &nbsp;EST</em></font></td>
+			</tr>
+			<tr>
+				<td COLSPAN="2" noWrap bgColor="#dbebf8"><img height="6" alt="Clear Dot Image" src="portal/images/cleardot.gif" width="10" border="0"></td>
+			</tr>
+		</table>
+		<!--END LOGGED IN AS & TIME BAR-->
+						<table cellSpacing="0" cellPadding="0" width="100%" border="0">
+							<tr>
+								<table cellspacing="0" cellpadding="5" border="0" width="100%" align="center">
+									<tr>
+										<td align="left">
+										<!--**************************										*   INSERT MAIN CONTENT HERE *										***************************-->
+										
+<form name="fIntentions2" method="post" action="intentions2.asp?redirect=true&SID=&intentions=">
+<input name="SID" type="hidden" value="">
+
+
+
+<table WIDTH="100%" border="0">
+                           
+<tr>
+                                                <td colspan="2" width="100%" bgcolor="#dbebf8" style="padding:10px;">
+                                                <h1 style="text-transform:none;">Welcome to the Department of Business and Professional Regulation's Application Center.</h1> <br />
+                                                <h2>Using the links below, you can get information on licensing requirements, check the status of an existing application, apply using a printable application, or access the online application system if available for the specific business or profession.</h2><br />
+                                                <h2>If you are updating or changing the status of an existing license or licenses, you will most likely be required to submit an application.</h2> <br />
+                                                </td></tr>
+
+	<tr>
+		<td colspan="2"><h1>Certified Roofing Contractor</h1></td>
+	</tr>
+	<tr>
+		<td colspan="2" width="100%">
+		
+		    <!-- <h2>Please select a license:&nbsp;&nbsp;</h2> -->
+          <h2>Please choose from the menu below:</h2>
+			
+		</td>	
+	</tr>
+</table>
+
+
+
+<table width="100%" class="list">
+    <tr>
+        <td width=50% valign=top>
+            <table class="list">
+                
+            </table>
+        </td>
+        <td width=50% valign=top>
+            <table class="list">
+                
+            </table>
+        </td>
+    </tr>
+</table>
+<!-- Start Temp Code -->
+<!-- -->
+
+<!-- End Temp Code -->
+<table class='list'><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1010&clientCode=0603&XACT_DEFN_ID=3048'>CILB 1 - Initial and Retake Examination Application</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1028&clientCode=0603&XACT_DEFN_ID=17396'>Professional Licensure for Military Personnel/Veterans/Military Spouses (MVL 003)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022'>CILB 5-I - Certified Roofing Contractor as an Individual</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1031&clientCode=0603&XACT_DEFN_ID=3039'>Certification of Registered Contractor (Grandfathering) as an Individual - Active (CILB 29)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1032&clientCode=0603&XACT_DEFN_ID=3044'>CILB 9 - Qualify Additional Business Entity with an existing license</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1034&clientCode=0603&XACT_DEFN_ID=4891'>Certified Roofing Contractor as an Individual - Inactive (CILB 5-I)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1035&clientCode=0603&XACT_DEFN_ID=9200'>Endorsement as Individual or Qualify a Business - Certified Roofing Contractor (CILB 10)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1038&clientCode=0603&XACT_DEFN_ID=12307'>Certified Roofing Contractor - Reinstate Null and Void Certification (CILB 26)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1042&clientCode=0603&XACT_DEFN_ID=18294'>Certified Roofing Contractor as an Individual - Active (CILB 5-I)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1043&clientCode=0603&XACT_DEFN_ID=18346'>Certified Roofing Contractor who is Qualifying a Business (CILB 6-I)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1044&clientCode=0603&XACT_DEFN_ID=18307'>Certified Roofing Contractor Qualifying an Additional Business as a Business (CILB 7-I)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1045&clientCode=0603&XACT_DEFN_ID=18390'>Certified Roofing Contractor Qualifying an Additional Business as an Individual (CILB 7-I)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1046&clientCode=0603&XACT_DEFN_ID=18403'>Certified Roofing Contractor Qualifying an Additional Business with Existing License as a Business (CILB 9)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1047&clientCode=0603&XACT_DEFN_ID=18429'>Certified Roofing Contractor Qualifying an Additional Business with Existing License as an Individual (CILB 9)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1048&clientCode=0603&XACT_DEFN_ID=18825'>Certification of Registered Contractor (Grandfathering) as an Individual - Inactive (CILB 29)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1049&clientCode=0603&XACT_DEFN_ID=18838'>Certification of Registered Contractor (Grandfathering) Qualifying Business (CILB 30)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1050&clientCode=0603&XACT_DEFN_ID=18851'>Certification of Registered Contractor (Grandfathering) Qualify Additional Business Entity as Business (CILB 31)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1058&clientCode=0603&XACT_DEFN_ID=18864'>Certification of Registered Contractor (Grandfathering) Qualify Additional Business Entity as Individual (CILB 31)</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=3020&clientCode=0603&XACT_DEFN_ID=3041'>CILB 11 - Change of Status- Inactive to Active Individual</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=3021&clientCode=0603&XACT_DEFN_ID=3045'>CILB 15 - Change of Status - Individual to Qualifying Business</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=4020&clientCode=0603&XACT_DEFN_ID=3040'>CILB 14 - Change of Status- Active to Inactive</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8010&clientCode=0603&XACT_DEFN_ID=12984'>CILB 23 - Request for Name Change for Construction Business Entity</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8020&clientCode=0603&XACT_DEFN_ID=3024'>CILB 6-I - Certified Roofing Contractor Qualifying Business</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8030&clientCode=0603&XACT_DEFN_ID=3026'>CILB 7-I - Certified Roofing Contractor Qualify Additional Business Entity- new license</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8045&clientCode=0603&XACT_DEFN_ID=3028'>CILB 13 - Change of Status- Inactive to Active and Qualify Additional Business Entity</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8046&clientCode=0603&XACT_DEFN_ID=3029'>CILB 16 - Change of Status - Individual to Qualifying Additional Business</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8047&clientCode=0603&XACT_DEFN_ID=3034'>CILB 19 - Change of Status - One Qualified Business to Another - Qualifying an Additional Business Entity</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8060&clientCode=0603&XACT_DEFN_ID=3030'>CILB 12 - Change of Status- Inactive to Active and Qualify a Business</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=8061&clientCode=0603&XACT_DEFN_ID=3031'>CILB 24 - Add or change a Qualifying Agent</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=9001&clientCode=0603&XACT_DEFN_ID=3046'>CILB 18 - Change of Status - One Qualified Business to Another Qualified Business</a></td></tr><tr><td class='list'><a href='CheckListDetail.asp?SID=&xactCode=1030&clientCode=0628&XACT_DEFN_ID=2968'>Add, change, or remove a Financially Responsible Officer (CILB 8)</a></td></tr></table> 
+
+
+ 
+
+<table border="0" width="100%">
+	<tr>
+		<td colspan="2" width="100%">
+		<table border="0" CELLPADDING="0" width="100%">
+			<tr>	
+				<td COLSPAN="2">
+				    
+					<!-- This is where the subdoc comes in -->
+						
+				</td>
+			</tr>	
+		</td>
+	</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+</form>
+
+						<!--***************************    END MAIN CONTENT HERE   ****************************-->
+<!--***END MAIN BODY INSERT***-->
+</table></table><tr style="padding: 10px 0;"></tr>
+<!--***START BOTTOM INCLUDE FILE***-->
+<table style="background-color:white; margin-bottom: 20px;">
+<tr>
+    <td style="padding: 15px 0;" colspan="3" align="center";>
+                    <div id="contact" class="contact">
+                        <a style="color: blue; font-weight: 600; font-family: Arial; font-size: 10px;" class="footer" target=_blank href="https://www.google.com/maps/place/2601+N+Blair+Stone+Rd,+Tallahassee,+FL+32301/@30.425336,-84.248805,16z/data=!4m6!3m5!1s0x88ec5fbfde4e8707:0x65a6d50a8531fb03!8m2!3d30.4261405!4d-84.2487879!16s%2Fg%2F11c23qhnk5?hl=en&entry=ttu">2601 Blair Stone Road, Tallahassee FL 32399</a> 
+                        :: Email: <a style="color: blue; font-weight: 600; font-family: Arial; font-size: 10px;" class="footer" href="https://www2.myfloridalicense.com/contact-us/">Customer Contact Center</a> :: Customer Contact Center: 850.487.1395
+                    </div>
+		<!--START DISCLAIMER--> 
+                    <p style="font-size:10px;font-family: Arial; padding: 0 45px 10px 45px; margin: 0; width:auto; text-align: center; color:#3D3D3D">The State of Florida is an AA/EEO employer. <a style="color: blue; font-weight: 600; font-size: 10px;font-family: 'Arial', Helvetica,  'sans-serif'" class="footer" href="http://www.myflorida.com/myflorida/copyright.html">Copyright 2007-2010 State of Florida.</a>  <a style="color: blue; font-weight: 600; font-size: 10px;" class="footer" href="https://www2.myfloridalicense.com/privacy-policy/">Privacy Statement</a></p>
+                    <p style="font-size:10px; font-weight:400;font-family: Arial; padding: 0 45px 10px 45px; margin: 0; width:auto; text-align: center; color:#3D3D3D;">Under Florida law, email addresses are public records. If you do not want your email address released in response to a public-records request, do not send electronic mail to this entity. Instead, contact the office by phone or by traditional mail. 
+	    If you have any questions, please contact 850.487.1395.  *Pursuant to Section 455.275(1), Florida Statutes, effective October 1, 2012, licensees licensed under Chapter 455, F.S. must provide the Department with an email address if they have one.  
+	    The emails provided may be used for official communication with the licensee.  However email addresses are public record. If you do not wish to supply a personal address, please provide the Department with an email address which can be made available to the public.  
+	    Please see our <a style="color: blue; font-weight: 600; font-family: Arial; font-size: 10px;" class="footer" target=_blank href="http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0455/0455ContentsIndex.html&StatuteYear=2021&Title=%2D%3E2021%2D%3EChapter%20455">Chapter 455</a> page to determine if you are affected by this change.</p>
+    </td>
+               
+</table>
+
+
+</body></html><!--***END BOTTOM INCLUDE FILE***-->

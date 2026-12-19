@@ -1,0 +1,555 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+
+
+
+<script>
+	
+	var skipText = 'Based on your previous answers you are not required to fill in the information in this section.';
+	var startFromSummary = false;
+	
+
+	 window.onload = function() {
+         var callAddErrorsMessageCont=function() {
+             if (window.addErrorsMessageCont===undefined) {
+                 $.getScript( "/datamart/js/common.js" )
+                  .done(function( script, textStatus ) {
+                      addErrorsMessageCont();
+                  });
+             } else {
+                 addErrorsMessageCont();
+             }
+         };
+
+         if (!window.jQuery) {
+        	var script = document.createElement('script');
+      	    script.src = "/datamart/js/JQuery/js/jquery-3.3.1.min.js";
+      	    script.onload = function () {
+      	        callAddErrorsMessageCont();
+      	    };
+          } else {
+     	 	callAddErrorsMessageCont();
+          }
+
+      }
+
+</script>
+
+<script type="text/javascript" src="js/complient508.js"></script>
+
+
+
+
+<html lang="en">
+<head>
+                
+	<title>
+		checkCookies
+	</title>
+	<META http-equiv="Content-Type" content="text/html" />
+	<link rel="stylesheet" type="text/css" href="/css/global.css"/>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-3.3.1.min.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-corner.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/jquery-ui-1.12.1.min.js"></script>
+	<script type="text/javascript" src="/datamart/js/JQuery/js/tooltip.js"></script>
+	<script type="text/javascript" src="/datamart/js/sessionTimeoutMain.js"></script>
+	<link rel="stylesheet" type="text/css" href="/datamart/js/JQuery/css/ui-lightness/jquery-ui-1.12.1.min.css" />
+	<script>
+		//Focus on first element on page
+		$(window).on('load', function () {
+			$(':input:not([readonly]):visible:enabled:first').focus();
+		});
+		//Make the default behavior of the enter key on inputs to trigger the next / continue button
+		 $(document).keypress(function(event){
+			var tgt = event.target;
+			var tag = tgt.tagName && tgt.tagName.toLowerCase();
+
+			if ((event.keyCode ? event.keyCode : event.which) == 13) {
+
+				var $t = $(tgt);
+
+				if ($t.is('input[type="button"], button, , input[type="file"]') ) {
+					return true; // allow normal behavior
+				}
+
+				if (tag != "textarea" && (tgt.type == null || tgt.type.toLowerCase() != "submit")) {
+					
+					var inputs = $("input:not([readonly],:hidden):visible:enabled, textarea:not([readonly]):visible:enabled, select:not([readonly]):visible:enabled");
+					var currentIndex = inputs.index($(tgt));
+
+					if (inputs[currentIndex + 1] != null) {
+						event.preventDefault();
+						inputs[currentIndex + 1].focus();
+
+						if (inputs[currentIndex + 1].type == 'submit' && $(inputs[currentIndex + 1]).val() == 'Log On') {
+							$(inputs[currentIndex + 1]).click();
+						}
+					}
+					return false;
+				}
+
+				return true;
+			}else if((event.keyCode ? event.keyCode : event.which) == '32' && (event.target.tagName.toLowerCase() == "legend")) {
+				event.preventDefault();
+				event.target.click();
+			}
+			return true;
+		});
+	</script>
+	<!--[if IE]>
+    <style type="text/css">
+        @import url("/common/styleSheet/navigation-ie-1024.css");
+    </style>
+    <![endif]-->
+    <style type="text/css" media="all">
+		div#main {
+			display: block;
+			font: 12px arial,verdana,sans-serif;
+			margin: 0 auto;
+			text-align: left;
+		}
+		td.headerBar {
+			 background-color: #28709A;
+    background-position: 150px 0px;
+    background-repeat: no-repeat;
+    width: 980px;
+    background-size:118px 77px;
+		}
+		img#logo {
+			float:left;
+			width:354px;
+			height:72px;
+		}
+
+		a:hover {
+			cursor:pointer;
+		}
+		.buttonMiddle {
+			font:12px arial, verdana, sans-serif;
+			font-weight: bold;
+		}
+		font{
+
+			font:normal normal 12px/14px arial, verdana, sans-serif;
+		}
+		th {
+			color:#000000;
+			font:bold 12px/14px arial, verdana, sans-serif;
+		}
+		table tbody th font{
+			font:bold 12px/14px arial, verdana, sans-serif;
+		}
+		.instructionFont {
+			font:12px/14px arial, verdana, sans-serif;
+			margin-top: 4px;
+			padding-left: 10px;
+		}
+
+		label {
+			font:12px/14px arial, verdana, sans-serif;
+			float: left;
+		}
+		.label {
+			font:12px/14px arial, verdana, sans-serif;
+		}
+		.labelleft {
+			font:12px/14px arial, verdana, sans-serif;
+		}
+		.listingHeader {
+			font-family: 12px/14px arial, verdana, sans-serif;
+			padding-top: 4px;
+			padding-right: 4px;
+			padding-bottom: 4px;
+			padding-left: 4px;
+			margin: 0px;
+			margin-top: 5px;
+			text-align: left;
+			background: #DEDEDE;
+		}
+		.listingHeader2 {
+			font-family: 12px/14px arial, verdana, sans-serif;
+			padding: 0px;
+			padding: 4px;
+			margin: 0px;
+			margin-top: 5px;
+			text-align: left;
+			background: #DEDEDE;
+		}
+		h1 {
+			color: #113366;
+			bold 12px/14px arial, verdana, sans-serif;
+			font-size: 100%;
+			padding-top: 10px;
+			padding-left: 10px;
+			padding-right: 4px;
+			padding-bottom: 5px;
+			margin: 0px;
+		}
+		h2 {
+			color: #113366;
+			bold 12px/14px arial, verdana, sans-serif;
+			font-size: 100%;
+			padding-top: 10px;
+			padding-left: 10px;
+			padding-right: 4px;
+			padding-bottom: 5px;
+			margin: 0px;
+		}
+		#contentBox {
+			height: auto;
+			border: 0px;
+			margin: 0px;
+			padding: 0px;
+		}
+		.itemText {
+			Font:14px/18px arial, verdana, sans-serif;
+			color:#1A4F20;
+		}
+		#wrapperContent {
+               margin:auto;
+               width:auto;
+               min-width:800px;
+               min-height:550px;
+		}		
+		#accessibility a { 
+		    position: absolute; 
+		    left: -10000px; 
+		    width: 1px; 
+		    height: 1px; 
+		    overflow: hidden; 
+		}
+		#accessibility a:focus, #accessibility a:active {
+		    position: relative; 
+		    left: 2px; 
+		    top: 1px; 
+		    width: auto; 
+		    height: auto; 
+		    overflow: visible; 
+		    text-decoration: underline; 
+		    background: white;
+		}
+		.imageAnchor:focus img{
+    		border: 2px solid red;
+		}
+
+		 .toolTip_big:before {
+ 			display: -moz-inline-stack;
+     		vertical-align: top;
+     		zoom: 1;
+     		*display: inline;
+     		display: inline-block;
+ 		}
+
+		/* ---- Compact layout overrides ---- */
+		#header-right {
+			height: 55px !important;
+			min-height: 55px !important;
+			font-size: 1.6em !important;
+			padding: 8px 20px !important;
+			font-weight: bold !important;
+			color: white !important;
+		}
+		td.headerBar {
+			height: 0 !important;
+			padding: 0 !important;
+			line-height: 0 !important;
+			font-size: 0 !important;
+			overflow: hidden !important;
+		}
+		#contentBox0 {
+			margin: 4px !important;
+		}
+		#pageBottom {
+			margin-top: 8px;
+		}
+		#pageBottom #Table1 td {
+			padding: 4px 10px !important;
+		}
+		#pageBottom #Table1 i {
+			font-size: 11px;
+		}
+		#accessibility-mode-switch {
+			height: 55px !important;
+		}
+
+ 	</style>
+
+
+	<link rel="P3Pv1" href="/w3c/p3p.xml">
+
+	<meta http-equiv="Content-Language" content="en-US">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta content="no-cache" http-equiv="Pragma" />
+  <meta content="no-cache" http-equiv="Cache-Control" />
+  <meta content="no-store" http-equiv="Cache-Control" />
+  <meta content="max-age=0" http-equiv="Cache-Control" /> 
+ <meta content="1" http-equiv="Expires" /> 
+</head>
+<body id = "wrapperContent" onload="blBodyLoaded='true';">
+
+
+<div id="main" >
+
+<div id="pageTop" width="100%" >
+	<table cellpadding="0" cellspacing="0" border="0" width="100%">
+		<tr>
+				<td id="header-left">
+					<a href="https://www.tdlr.texas.gov/"><img src="/images/logo.png" alt="TDLR Logo"></a>
+				</td>
+				<td>
+					<table>
+						<tr>
+							<td id="header-right">
+							Texas Department of Licensing and Regulation
+							</td>
+						</tr>
+						<tr>
+							<td class="headerBar"><span id="accessibility-mode-switch" style="float: right; min-height: 75px; font-size: 14px; font-weight: normal; background-color: #28709A;min-width:20%;  position: relative; z-index: 1000;">
+  <label for="ada508-toggle" style="display: flex; align-items: center; margin: 20px;">
+    <span style="margin-right: 5px; white-space: nowrap; color:#FFF;">Accessibility Mode:</span>
+    <div class="toggle-switch" style="position: relative; display: inline-block; width: 50px; height: 28px;">
+      <input type="checkbox" id="ada508-toggle" style="opacity: 0; width: 0; height: 0;"  aria-label="Toggle accessibility mode">
+      <span class="ada508-slider" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; transition: all 0.4s ease; border-radius: 28px;" onclick="toggleAccessibilityMode()" tabindex="0" role="button" aria-label="Toggle accessibility mode" aria-pressed="false"></span>
+    </div>
+    <span style="margin-left: 8px; font-weight: normal; white-space: nowrap; color:#FFF;" id="ada508-status">OFF</span>
+    <a onblur="toolTipLinkBlur(this);" onfocus="toolTipLink(this);" alt="Toggle accessibility features. When ON, enables responsive design optimized for screen readers and high zoom levels (200%-400%). When OFF, displays the standard layout." href="#" class="toolTipLink ada508-help-button" aria-label="Toggle accessibility features. When ON, enables responsive design optimized for screen readers and high zoom levels (200%-400%). When OFF, displays the standard layout.">
+        <span class="toolTip_big">?</span>
+    </a>
+  </label>
+</span>
+<style>
+#accessibility-mode-switch .toggle-switch .ada508-slider { background-color: #ffffff !important; border: 1px solid #ccc !important; }
+#accessibility-mode-switch .toggle-switch input:checked + .ada508-slider { background-color: #545454 !important; border: 1px solid #545454 !important; }
+#accessibility-mode-switch .toggle-switch .ada508-slider:before { position: absolute !important; content: '' !important; height: 80% !important; width: 50% !important; left: 0px !important; bottom: 3px !important; background-color: #545454 !important; transition: all 0.4s ease !important; border-radius: 50% !important; }
+#accessibility-mode-switch .toggle-switch input:checked + .ada508-slider:before { transform: translateX(22px) !important; -webkit-transform: translateX(22px) !important; -moz-transform: translateX(22px) !important; -ms-transform: translateX(22px) !important; -o-transform: translateX(22px) !important; background-color: white !important; }
+#accessibility-mode-switch .toggle-switch .ada508-slider:focus { box-shadow: 0 0 1px #2196F3; outline: 2px solid #2196F3; }
+/* Help button styling */
+.ada508-help-button { display: inline-flex !important; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background-color: #0D47A1; color: white !important; text-decoration: none !important; font-weight: bold; font-size: 13px; margin-left: 8px; position: relative; z-index: 10; }
+.ada508-help-button:hover, .ada508-help-button:focus { background-color: #1565C0; outline: 2px solid #0D47A1; outline-offset: 2px; }
+.ada508-help-button .toolTip_big { background: none !important; padding: 0 !important; color: white !important; }
+.ada508-help-button .toolTip_big:before { content: none !important; display: none !important; }
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  #accessibility-mode-switch { float: none; display: block; margin: 0px 0; }
+  #accessibility-mode-switch label { justify-content: center; }
+}
+</style>
+<script>
+function toggleAccessibilityMode() {
+  var toggle = document.getElementById('ada508-toggle');
+  var status = document.getElementById('ada508-status');
+  var slider = document.querySelector('.ada508-slider');
+  toggle.checked = !toggle.checked;
+  var newValue = toggle.checked ? 'Y' : 'N';
+  
+  // Update status text and ARIA attributes
+  status.textContent = toggle.checked ? 'ON' : 'OFF';
+  slider.setAttribute('aria-pressed', toggle.checked ? 'true' : 'false');
+  
+  // Send AJAX request to update database
+  var xhr = new XMLHttpRequest();
+  xhr.open('POST', '/datamart/updateAccessibilityMode.do', true);
+  xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+  xhr.onreadystatechange = function() {
+    if (xhr.readyState === 4) {
+      if (xhr.status === 200) {
+        // Refresh page to apply changes
+        window.location.reload();
+      } else {
+        alert('Error updating accessibility mode. Please try again.');
+        // Revert toggle state
+        toggle.checked = !toggle.checked;
+        status.textContent = toggle.checked ? 'ON' : 'OFF';
+        slider.setAttribute('aria-pressed', toggle.checked ? 'true' : 'false');
+      }
+    }
+  };
+  xhr.send('ada508Mode=' + newValue);
+}
+
+// Keyboard support for the toggle
+document.addEventListener('DOMContentLoaded', function() {
+  var slider = document.querySelector('.ada508-slider');
+  if (slider) {
+    slider.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleAccessibilityMode();
+      }
+    });
+  }
+});
+</script>
+				
+							</td>
+						</tr>
+					</table>
+					
+				</td>
+				
+			</tr>
+</table>
+</div>
+
+
+
+
+
+
+<div id="applicationBox">
+
+	<p class="applicationLinksFont"></p>
+
+</div>
+
+<div id="container">
+<div id="contentBox0">
+<div id="contentBox1">
+<div id="contentBox2">
+<div id="innerContent">
+<div id="innerContent2">
+
+    <div class="air_rounded_bluebox_top"></div>
+
+
+	<div id="contentBox">
+		
+		<div id="errorBox">
+			<p>Error</p>
+			<ul>
+	<li>cookiesNotEnabled</li>
+</ul>
+		</div>
+		
+		
+		<h2>checkCookies</h2>
+		<div class="instructionFont">
+		
+		</div>
+	
+
+	<br/>
+	<div class="instructionFont">
+		[[ enableCookiesInstruction ]]
+	</div>
+
+	<form action="checkCookies.do" class="formDetails" method="POST">
+		<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+
+
+
+<script>
+	
+	var skipText = 'Based on your previous answers you are not required to fill in the information in this section.';
+	var startFromSummary = false;
+	
+
+	 window.onload = function() {
+         var callAddErrorsMessageCont=function() {
+             if (window.addErrorsMessageCont===undefined) {
+                 $.getScript( "/datamart/js/common.js" )
+                  .done(function( script, textStatus ) {
+                      addErrorsMessageCont();
+                  });
+             } else {
+                 addErrorsMessageCont();
+             }
+         };
+
+         if (!window.jQuery) {
+        	var script = document.createElement('script');
+      	    script.src = "/datamart/js/JQuery/js/jquery-3.3.1.min.js";
+      	    script.onload = function () {
+      	        callAddErrorsMessageCont();
+      	    };
+          } else {
+     	 	callAddErrorsMessageCont();
+          }
+
+      }
+
+</script>
+
+<script type="text/javascript" src="js/complient508.js"></script>
+
+
+
+
+
+
+
+
+
+
+<script src="/datamart/js/navigation.js"></script>
+
+
+<input type="hidden" id="contextPath" value="/datamart"/>
+<input type="hidden" id=param_applicationId value='null'/>
+<input type="hidden" id="param_moduleCode" value='null'/>
+<input type="hidden" id="param_rsdIndex" name="param_rsdIndex" value='null'/>
+
+<input type="hidden" id="param_fakeCode" value='null'/>
+<input type="hidden" id="param_fakeCode2" value='null'/>
+
+
+		<br/><br/>
+		<div class="buttonBarRight">
+			<input type="submit" name="continue" class="buttonMiddle" value="Next" />
+		</div>
+	</form>
+
+
+	</div>
+
+    <div class="air_rounded_bluebox_btm"></div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="pageBottom">
+	<table bgcolor="#243D73" width="100%" id="footer">
+	    <tr>
+	        <td align="middle"><font color="white"></font>
+	        </td>
+            </tr>
+        </table>
+
+                <!-- Footer added as requested by Regulatory Services  - sherbert 4/16/2007 -->
+		        <TABLE id="Table1" width="100%" border="0" cellspacing="0" cellpadding="0">
+							<TR>
+								<TD align="center"><font size = "2">
+								<!--a href="http://www.dshs.state.tx.us/regulatory/online-licensing/contact.aspx"
+									target="blank_">DSHS Certifications, Licenses and Permits</a>&nbsp;<font color="darkblue"><b>|</b></font-->
+								<a title="Texas DLR" href="http://www.tdlr.texas.gov/" target="blank_">Department of Licensing and Regulation</a>&nbsp;<font color="darkblue"></font>
+								<br>
+								<i>The Texas Department of Licensing and Regulation certifies that it maintains the information for the license verification function of this website, performs daily updates to the information, and considers the website to be a secure, primary source for license verification.</i>
+								</font>
+								</TD>
+							</TR>
+							<TR>
+								<TD align="center"><br><i><font size="2">
+									Last Updated Jan 01, 2017</font></i></TD>
+							</TR>
+				</TABLE>
+				<!-- end of Footer addition -->
+
+</div>
+<div class="clear"></div>
+
+
+</div>
+
+</body>
+</html>
+

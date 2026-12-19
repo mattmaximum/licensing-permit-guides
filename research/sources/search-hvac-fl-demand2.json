@@ -1,0 +1,551 @@
+{
+ "query": "Florida HVAC contractor permit requirements",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:30Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Registered Air Conditioning Contractor - MyFloridaLicense.com",
+   "content": "Registered Air Conditioning Contractor - Limited Non-Renewable Registration (CILB 20) Individuals licensed in another state may obtain a limited, nonrenewal registration to complete a single project in Florida. Air Conditioning contractor licenses are available in two categories - Class-A and Class-B.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1,
+    5
+   ],
+   "score": 2.4,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/CheckListDetail.asp",
+    "",
+    "xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC License & Certification | 2026 Contractor Guide",
+   "content": "Discover how you can get your HVAC license in Florida, how much it costs, how long it takes and much more.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.servicetitan.com/licensing/hvac/florida",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "www.servicetitan.com",
+    "/licensing/hvac/florida",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC Technician License Requirements (2026) | CLR",
+   "content": "Florida CAC (HVAC) license: 4 years' experience incl. 1 as foreman, two open-book exams at 70%, $295 exam + $245 state fee, $205 renewal every 2 years.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://contractorlicenserequirements.com/florida/hvac-license-requirements/",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "contractorlicenserequirements.com",
+    "/florida/hvac-license-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC Permits in Florida: What They Are and Why They Matter",
+   "content": "6 days ago ... In Florida, replacing or installing HVAC equipment generally requires a permit from the local building department, and a licensed contractor\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://blumeservice.com/learn/hvac-permit-florida",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "blumeservice.com",
+    "/learn/hvac-permit-florida",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licensing Portal - DBPR Online Applications",
+   "content": "Welcome to the Department of Business and Professional Regulation's Application Center. Using the links below, you can get information on licensing requirements, check the status of an existing application, apply using a printable application, or access the online application system if available for the specific business or profession.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0601",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/intentions2.asp",
+    "",
+    "chBoard=true&boardid=06&professionid=0601",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC Permit Requirements in Florida (2026)",
+   "content": "Do you need a hvac permit in Florida? Learn Florida's requirements, typical costs ($75-$350), and how to apply. Most states require a licensed HVAC contractor to both perform and permit HVAC work.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://permitrequirements.com/hvac-permit/florida/",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "permitrequirements.com",
+    "/hvac-permit/florida/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC License Requirements (2026)",
+   "content": "Florida hvac license requirements (2026): classes, experience, exams, fees, insurance, bonds, renewal, and reciprocity \u2014 verified against official board rules.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://contractorlicensingguide.com/hvac/fl",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "contractorlicensingguide.com",
+    "/hvac/fl",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Certified Air Conditioning Contractor as an Individual - Active (CILB ...",
+   "content": "EXPERIENCE/EDUCATION: Applicants are required to have four years of experience or a combination of college and experience. This is not a complete listing of\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1042&clientCode=0601&XACT_DEFN_ID=18292",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/CheckListDetail.asp",
+    "",
+    "xactCode=1042&clientCode=0601&XACT_DEFN_ID=18292",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC Licensing Requirements and Contractor Credentials",
+   "content": "Permit drawings must reflect compliance with the Florida Building Code HVAC Standards and the Florida Energy Code. Inspections are mandatory before ductwork is concealed. Subcontractor relationships: A licensed mechanical contractor may employ subcontractors for portions of HVAC work, but the license holder's qualifier assumes liability.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://floridahvacauthority.com/florida-hvac-licensing-requirements/",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "floridahvacauthority.com",
+    "/florida-hvac-licensing-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get an HVAC License in Florida (2026 Guide) - Cinderblock",
+   "content": "Oct 28, 2026 ... Florida licenses HVAC contractors through the Department of Business and Professional Regulation (DBPR). You'll need qualifying experience,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQoxgBVrSg95BD0cV275sp8F7IIfRzRlQfuRMuOnO5VaL4IZ95YHZv4h7c",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://cinderblock.com/blog/hvac-contractor-license-florida/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "cinderblock.com",
+    "/blog/hvac-contractor-license-florida/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get Your HVAC License in Florida (2026) - Gold Coast Schools",
+   "content": "The air conditioning contractor program will help you get licensed and well on your way to success out in the field. Learn more about how our Florida HVAC course works, check out our Florida HVAC license practice test simulator, or contact a helpful career counselor at 1-800-732-9140.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRNiPUGzqX8ZlsHvvd5R0N5x_8v1dlduvS-sSwg6jtTzxcMsR4HZAa5YJw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    19,
+    7
+   ],
+   "score": 0.39097744360902253,
+   "category": "general",
+   "url": "https://goldcoastschools.com/news/construction-news/how-to-get-a-hvac-contractor-license-in-florida/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "goldcoastschools.com",
+    "/news/construction-news/how-to-get-a-hvac-contractor-license-in-florida/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC Permit Requirements by County",
+   "content": "Florida HVAC licensing requirements govern who is qualified to pull permits: in Florida, permits for HVAC systems are typically pulled by the contractor holding\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTV4u_gx0sfPipMCwb8r2t-3vcwtygM1P_U3s-CJjh9UDD-6KNOoSB7bY30",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://floridahvacauthority.com/florida-hvac-permit-requirements/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "floridahvacauthority.com",
+    "/florida-hvac-permit-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC License Requirements: What You Need to Know",
+   "content": "Step 1: Meet the Eligibility Requirements \u00b7 Step 2: Complete Required Education \u00b7 Step 3: Pass the Florida HVAC License Exam \u00b7 Step 4: Submit Your Application.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQDk8-hsqrlArJGY32Uk182Zw6jNnvYLsBjgcnHhMJxmJLVAmsPYnUAkRY",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.athomeprep.com/florida-hvac-license-requirements-what-you-need-to-know/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.athomeprep.com",
+    "/florida-hvac-license-requirements-what-you-need-to-know/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Class B Air Conditioning Contractor License",
+   "content": "Licensing Requirements \u00b7 Age: Must be at least 18 years of age. \u00b7 Examination: Must take and pass the state certification examinations (Air Conditioning B Trade\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQXdwRQM8lBU9NQ42zd0G8V4b6-ubKsVRWeiwBG9qAligk72qOy6C6bBw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://www.camtechschool.com/details.php?license=air_conditioning_b",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.camtechschool.com",
+    "/details.php",
+    "",
+    "license=air_conditioning_b",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida General Contractor License: The Complete 2026 Guide",
+   "content": "Requirements for Florida Contractor License (CILB Standards) ; Path 2, 1 year applicable experience, 4-year construction degree (= 3 yrs credit), 4 years ; Path 3\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ2CnoPn04j7glPilNgIy6bt8yvZWTet0wLvvGMqqGQbS9lhBpbn7owiwc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://1examprep.com/pages/contractor-license-florida",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "1examprep.com",
+    "/pages/contractor-license-florida",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

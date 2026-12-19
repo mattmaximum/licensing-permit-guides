@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- favicons -->
+    <link rel="icon" href="/images/favicons/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" type="image/png" href="/images/favicons/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" href="/images/favicons/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/images/favicons/apple-touch-icon.png" sizes="180x180">
+
+    <!-- theme -->
+    <script type="module" crossorigin src="/lib/tdlr-web-design-system/base-page-slim.js"></script>
+    <link rel="stylesheet" crossorigin href="/lib/tdlr-web-design-system/base-page-slim.css">
+	<script type="module" crossorigin src="/lib/misc/banner-messages.js?r=6"></script>
+	
+	<!-- generative search -->
+	<script type="module" crossorigin src="/lib/misc/gen-search/functions.js"></script>
+
+        <title>Search / Verify Licenses or Projects</title>
+        <meta name="description" content="" />
+
+    </head>
+
+    <body>
+        <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MPP5WF5" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- <tdlr-banner level="danger" icon="true" dismissable="true" sticky="true" hidden>
+    <div class="banner-title">Scheduled Maintenance</div>
+    <p>All online applications are currently unavailable. We apologize for any inconvenience.</p>
+</tdlr-banner> -->
+
+<!-- <tdlr-banner level="danger" icon="true" dismissable="true" sticky="true" hidden>
+    <div class="banner-title">Scheduled Maintenance</div>
+    <p>Online applications associated with TULIP are currently unavailable. These include TOOLS, SHEARS, TABS, Online Apps, DPS, Palms, TULIP Dashboard and other online applications. We apologize for any inconvenience.</p>
+</tdlr-banner> -->
+
+<header id="top-navigation-menu" data-twe-navbar-ref>
+    <div id="skip-links">
+        <p><a href="#content" class="sr-only">Skip to main content</a></p>
+    </div>
+
+    <div id="top-row">
+        <a href="/" id="logo-link">
+            <picture>
+                <source srcset="/images/logo/desktop.svg" media="(min-width: 1024px)" width="387" height="38" />
+                <source srcset="/images/logo/mobile.svg" media="(max-width: 1023px)" width="280" height="43" />
+                <img src="/images/logo/mobile.svg" alt="TDLR Logo" />
+            </picture>
+        </a>
+
+        <img src="/images/logo/Texas-America-250-logo.jpg" class="texas-america-250" alt="America's 250th celebration logo for state agencies comprising of a star to the left and the words Texas America 250 stacked to the right." />
+
+        <div id="top-row-menu">
+            <div id="translate-menu-wrapper" class="notranslate" height="18"></div>
+            <span id="translate-pipe"> | </span>
+            <a href="/verify.htm" data-menu="search">Search Everything</a> <span> | </span>
+            <a href="https://www.tdlr.texas.gov/LicenseSearch/" data-menu="search">Verify a License</a>
+            <div class="search-box-container">
+                <form id="site-search-top">
+                    <input type="search" class="search-input" placeholder="Search Website" aria-label="Search Website" />
+                    <button type="submit" class="search-button" data-twe-ripple-init data-twe-ripple-color="light" aria-label="Search">Go</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="offcanvas-menu-trigger">
+        <button type="button" id="offcanvas-menu-button" data-twe-offcanvas-toggle data-twe-target="#offcanvas-menu" aria-controls="offcanvas-menu" data-twe-ripple-init data-twe-ripple-color="light">
+            <span role="heading" aria-level="2">Site Navigation</span>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <title>click to expand</title>
+                <path d="M4 18L20 18" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                <path d="M4 12L20 12" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                <path d="M4 6L20 6" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+            </svg>
+        </button>
+    </div>
+
+    <div id="navigation-menu">
+        <div id="primary-nav-menu" role="navigation" aria-label="Main" data-twe-collapse-item>
+            <div class="sr-only" role="heading" aria-level="2">Site Navigation</div>
+            <ul data-twe-navbar-nav-ref>
+                <li><a data-menu="licensing" href="/renew/">Renew a License</a></li>
+                <li><a data-menu="licensing" href="/apply/">Apply for a License</a></li>
+                <li><a data-menu="licensing" href="/manage/">Manage Your License</a></li>
+                <li class="megamenu-item" data-twe-nav-item-ref data-twe-dropdown-ref>
+                    <button type="button" class="megamenu-trigger" data-target="/licenses.htm" data-menu="regulated-industries" data-twe-ripple-init data-twe-ripple-color="light" id="regulated-megamenu" data-twe-dropdown-toggle-ref aria-expanded="false" data-twe-nav-link-ref>
+                        Regulated Industries
+                        <span class="ml-2 w-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" height="20" width="20">
+                                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="megamenu-children" aria-labelledby="regulated-megamenu" data-twe-dropdown-menu-ref>
+                        <div class="megamenu-children-inner">
+                            <div class="megamenu-children-grid" role="navigation" aria-label="Regulated Industries">
+                                <div class="sr-only" role="heading" aria-level="3">Regulated Industries Menu</div>
+                                <div>
+                                    <a href="/acr/">Air Conditioning and Refrigeration Contractors</a>
+                                    <a href="/ab/">Elimination of Architectural Barriers</a>
+                                    <a href="/at/">Athletic Trainers</a>
+                                    <a href="/auc/">Auctioneers</a>
+                                    <a href="/barbering-and-cosmetology/">Barbering and Cosmetology</a>
+                                    <a href="/bhv/">Behavior Analysts</a>
+                                    <a href="/boilers/">Boiler Safety</a>
+                                    <a href="/charitable-bingo/">Charitable Bingo</a>
+                                    <a href="/ceo/">Code Enforcement Officers</a>
+                                    <a href="/sports/">Combative Sports</a>
+                                    <a href="/court-ordered/">Court-Ordered Education Programs</a>
+                                </div>
+                                <div>
+                                    <a href="/diet/">Dietitians</a>
+                                    <a href="/driver/">Driver Education and Safety</a>
+                                    <a href="/dtp/">Dyslexia Therapy</a>
+                                    <a href="/electricians/">Electricians</a>
+                                    <a href="/ev-charging/">Electric Vehicle Charging Stations</a>
+                                    <a href="/elevator/">Elevator / Escalator Safety</a>
+                                    <a href="/hearing/">Hearing Instrument Fitters and Dispensers</a>
+                                    <a href="/ihb/">Industrialized Housing and Buildings</a>
+                                    <a href="/las/">Laser Hair Removal</a>
+                                    <a href="/bre/">Licensed Breeders</a>
+                                </div>
+                                <div>
+                                    <a href="/mas/">Massage Therapy</a>
+                                    <a href="/midwives/">Midwives</a>
+                                    <a href="/mld/">Mold Assessors and Remediators</a>
+                                    <a href="/fmq/">Motor Fuel Metering and Quality</a>
+                                    <a href="/mot/">Motorcycle and ATV Operator Safety</a>
+                                    <a href="/op/">Orthotists and Prosthetists</a>
+                                    <a href="/pod/">Podiatry</a>
+                                    <a href="/peo/">Professional Employer Organizations</a>
+                                    <a href="/ptc/">Property Tax Consultants</a>
+                                    <a href="/taxprof/">Property Tax Professionals</a>
+                                    <a href="/residential-solar-retailers/">Residential Solar Retailers</a>
+                                </div>
+                                <div>
+                                    <a href="/san/">Sanitarians</a>
+                                    <a href="/scp/">Service Contract Providers</a>
+                                    <a href="/slpa/">Speech-Language Pathologists and Audiologists</a>
+                                    <a href="/lottery/">Texas Lottery</a>
+                                    <a href="/towing/">Tow Trucks, Operators and VSFs</a>
+                                    <a href="/tnc/">Transportation &amp; Delivery Network Companies</a>
+                                    <a href="/parts/">Used Auto Parts Recyclers</a>
+                                    <a href="/wwd/">Water Well Drillers and Pump Installers</a>
+                                    <a href="/weather/">Weather Modification</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a data-menu="licensing" href="/tdlrce.htm">Continuing Education</a></li>
+                <li><a data-menu="contact" href="/help">Contact Us</a></li>
+            </ul>
+        </div>
+        <div id="secondary-nav-menu" role="navigation" aria-label="Secondary">
+            <ul>
+                <li><a data-menu="agency" href="/laws-rules/">Laws and Rules</a></li>
+                <li><a data-menu="agency" href="/meetings/">Open Meetings</a></li>
+                <li><a data-menu="agency" href="/careers">Careers</a></li>
+                <li><a data-menu="agency" href="/commissioners.htm">Commission</a></li>
+                <li><a data-menu="complaints" href="/complaints-and-enforcement/">Complaints and Enforcement</a></li>
+                <li><a data-menu="complaints" href="/lawful-presence.htm">Lawful Presence</a></li>
+                <li><a data-menu="agency" href="https://public.govdelivery.com/accounts/TXDLR/subscriber/new">Email Updates</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="offcanvas-menu" tabindex="-1" data-twe-offcanvas-init>
+        <div id="offcanvas-header">
+            <h2 aria-label="Site Navigaton Modal Window">Site Navigation</h2>
+            <button id="offcanvas-close-button" type="button" aria-label="close site navigation menu" data-twe-offcanvas-dismiss>
+                <span id="offcanvas-svg-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </span>
+            </button>
+        </div>
+
+        <div id="offcanvas-nav-wrapper">
+            <!-- mobile app drawer renders here -->
+        </div>
+    </div>
+</header>
+
+
+        <div id="content-area">
+            <aside>
+    <div id="page-sidebar">
+
+        <div id="sidecards">
+
+            <div class="sidecard-group">
+                <div class="sidecard-group-title">Do It Online</div>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/coin.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="https://www.tdlr.texas.gov/PenaltyFeeOnlinePayment/PenaltyFeeOnlinePayment.aspx">Enforcement</a>
+                        </div>
+                        <div class="sidecard-item-title">
+                            Pay Penalties Online
+                        </div>
+                        <p>Need to pay a penalty or fine? Start here.</p>
+                        <tdlr-button-link href="https://www.tdlr.texas.gov/PenaltyFeeOnlinePayment/PenaltyFeeOnlinePayment.aspx" color="light">Pay Penalties</tdlr-button-link>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/tools.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/towing/">Towing and VSF Licensing</a>
+                        </div>
+                        <div class="sidecard-item-title">
+                            TOOLS for Towing and VSF Licensing
+                        </div>
+                        <p>The online licensing system for towing companies and vehicle storage facilities</p>
+                        <tdlr-button-link href="/tools/" color="light">Access TOOLS</tdlr-button-link>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/scissors.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/barbering-and-cosmetology/schools/">Barbering and Cosmetology Schools</a>
+                        </div>
+                        <div class="sidecard-item-title">
+                            SHEARS - Report Classroom Hours
+                        </div>
+                        <p>Access the Student Hour and Enrollment Automated Reporting System</p>
+                        <tdlr-button-link href="https://www.tdlr.texas.gov/SHEARS/SchoolLogin.aspx" color="light">Access SHEARS</tdlr-button-link>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/magnifying-glass.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/barbering-and-cosmetology/schools/">Barbering and Cosmetology Schools</a>
+                        </div>
+                        <div class="sidecard-item-title">
+                            Exam Data Search Tool
+                        </div>
+                        <p>Search for exam results, student eligibility, and more</p>
+                        <tdlr-button-link href="https://www.tdlr.texas.gov/BarberCosmetologyDataSearch" color="light">Exam Data Search</tdlr-button-link>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/lightning-bolt.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/electricians/">Electricians</a>
+                        </div>
+                        <div class="sidecard-item-title">
+                            AMPS - Report Apprentice Enrollments
+                        </div>
+                        <p>For apprenticeship training program representatives to record apprenticeship enrollments </p>
+                        <tdlr-button-link href="https://www.tdlr.texas.gov/AMPS/" color="light">AMPS Login</tdlr-button-link>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="sidecard-group">
+                <div class="sidecard-group-title">Inside TDLR</div>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/document-outline.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="https://texreg.sos.state.tx.us/public/readtac$ext.ViewTAC?tac_view=4&ti=16&pt=4&ch=55">TDLR's Administrative Rules</a>
+                        </div>
+                        <p>16 TAC, Chapter 55 - Rules for Administrative Services</p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/document-outline.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="https://texreg.sos.state.tx.us/public/readtac$ext.ViewTAC?tac_view=4&ti=16&pt=4&ch=60">TDLR's Procedural Rules</a>
+                        </div>
+                        <p>16 TAC, Chapter 60 - Procedural Rules of the Commission &amp; Dept.</p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/document-outline.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="https://statutes.capitol.texas.gov/Docs/OC/htm/OC.51.htm">TDLR's Enabling Statute</a>
+                        </div>
+                        <p>Occupations Code, Chapter 51 - Dept. of Licensing &amp; Regulation</p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/heart.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/about.htm">TDLR's Core Values and Mission Statement</a>
+                        </div>
+                        <p>Our mission, vision &amp; philosophy</p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/megaphone.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="/reports.htm">Agency Reports</a>
+                        </div>
+                        <p>Strategic plans, financial &amp; legislative reports</p>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="sidecard-item">
+                    <div class="sidecard-icon">
+                        <img src="/images/sidebar-icons/clipboard-check.svg" loading="lazy" alt="" height="48" width="48">
+                    </div>
+                    <div class="sidecard-item-content">
+                        <div class="sidecard-item-category">
+                            <a href="https://www.tdlr.texas.gov/ContactInfoUpdate/LicenseProgram.aspx">Change Your Contact Info Online</a>
+                        </div>
+                        <p>Update your mailing address, phone, or email</p>
+                    </div>
+                </div>
+            
+            </div>
+
+        </div>
+    </div>
+</aside>
+
+            <main id="content">
+                <h1>Search Everything</h1>
+
+                <h2>License Search</h2>
+                <ul>
+                    <li><a href="https://www.tdlr.texas.gov/LicenseSearch/">Search for Individuals and Businesses</a></li>
+                </ul>
+
+                <hr>
+                <h2>Search by Industry</h2>
+                <ul>
+                    <li><a href="https://www.tdlr.texas.gov/TABS">Architectural Barriers Online System (TABS)</a></li>
+                    <li><a href="https://www.tdlr.texas.gov/TABS/Search ">Architectural Barriers Project Data Search</a></li>
+                    <li><a href="/SchoolCurriculumWebSearch/Default.aspx">Barber and Cosmetology School Approved Curriculum </a></li>
+                    <li><a href="https://www.tdlr.texas.gov/boilerdata/">Boiler Data Search</a></li>
+                    <li><a href="/DESSearch">Driving Safety Certificate Validation</a></li>
+                    <li><a href="/DESSearch">Driver Education - Parent-Taught Course Providers</a></li>
+                    <li><a href="/ElevatorInspection/login.aspx">Elevator Inspection Reports</a></li>
+                    <li><a href="/Elevator_SearchApp">Elevators and Related Equipment Search</a></li>
+                    <li><a href="/tools_search/">Tow Company and Vehicle Storage Facility Search</a></li>    
+                </ul>
+
+                <hr>
+                <h2>Enforcement Actions</h2>
+                <ul>
+                    <li><a href="/cimsfo/">Search for Penalties and Administrative Orders</a></li>
+                </ul>
+
+                <hr>
+                <h2>Search Website</h2>
+                <ul>
+                    <li><a href="/search/">Search the TDLR Web Site</a></li>
+                </ul>
+
+            </main>
+        </div>
+
+        <footer>
+    <div id="footer-body">
+        <div id="footer-links">
+            <!-- About section -->
+            <div id="footer-links-about">
+                <div class="footer-section-header">About This Site</div>
+                <p><a href="/disclaimer.htm#Copyright">Copyright Statement</a></p>
+                <p><a href="/disclaimer.htm">Privacy Policy</a></p>
+                <p><a href="/disclaimer.htm">Security Policy</a></p>
+                <p><a href="/disclaimer.htm#PublicInfoPolicy">Open Records Requests</a></p>
+                <p><a href="/digital-accessibility.htm">Accessibility Policy</a></p>
+                <p><a href="/disclaimer.htm#link">Content Linking Policy</a></p>
+            </div>
+            <!-- Texas Government section -->
+            <div id="footer-links-govt">
+                <div class="footer-section-header">Texas Government</div>
+                <p><a href="/compact.htm">Compact with Texans</a></p>
+                <p><a href="/disclaimer.htm#fraud">Report Fraud, Waste, or Abuse</a></p>
+                <p><a href="https://www.texas.gov/" target="_blank">Texas.gov</a></p>
+                <p><a href="https://www.tsl.texas.gov/trail/index.html" target="_blank">Statewide Search</a></p>
+                <p><a href="https://gov.texas.gov/organization/hsgd" target="_blank">Texas Homeland Security</a></p>
+                <p><a href="https://ga.tdlr.texas.gov:1443/form/Subpoena">Subpoenas</a></p>
+            </div>
+            <!-- Contact section -->
+            <div id="footer-contact-info">
+                <div class="footer-section-header">Contact</div>
+                <div id="footer-contact-inner">
+                    <div class="footer-contact-col">
+                        <p>
+                            <strong>Mailing Address:</strong><br />
+                            P.O. Box 12157<br />
+                            Austin, TX 78711
+                        </p>
+                        <p>
+                            <strong>Main Office:</strong><br />
+                            <a href="https://goo.gl/maps/KpBkMPjXKVAixp1H8" target="_blank">920 Colorado St.<br />Austin, Texas 78701</a>
+                        </p>
+                    </div>
+
+                    <div class="footer-contact-col">
+                        <!--<p>
+                            <strong>Need Help?</strong><br />
+                            <a href="https://ga.tdlr.texas.gov:1443/form/csgeneralinquiry">Send Us a Message</a>
+                        </p>-->
+                        <p>
+                            <strong>Call Us</strong><br />
+                            <a href="tel:512-463-6599">(512) 463-6599</a>
+                            <br />
+                            <a href="tel:800-803-9202">(800) 803-9202</a>
+                        </p>
+                        <p>
+                            <strong>Relay Texas-TDD</strong><br />
+                            <a href="tel:800-735-7989">(800) 735-2989</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="bottom-row">
+        <div id="official-website">
+            <img src="/images/footer/tx-flag-sm.png" alt="" width="37" height="25" loading="lazy" />
+            <span><a href="https://www.tdlr.texas.gov">tdlr.texas.gov</a> is an official website of the State of Texas</span>
+        </div>
+        <div id="footer-social-icons">
+            <a href="https://www.facebook.com/TDLRLicense/" target="_blank">
+                <img src="/images/footer/facebook.svg" alt="facebook" height="16" width="16" loading="lazy" />
+            </a>
+
+            <a href="https://twitter.com/tdlrlicense/" target="_blank">
+                <img src="/images/footer/twitter.svg" alt="twitter" height="16" width="16" loading="lazy" />
+            </a>
+
+            <a href="https://www.instagram.com/tdlrlicense/" target="_blank">
+                <img src="/images/footer/instagram.svg" alt="instagram" height="16" width="16" loading="lazy" />
+            </a>
+
+            <a href="https://www.linkedin.com/company/texas-department-of-licensing-and-regulation/" target="_blank">
+                <img src="/images/footer/linkedin.svg" alt="linkedin" height="16" width="16" loading="lazy" />
+            </a>
+        </div>
+    </div>
+</footer>
+
+    </body>
+</html>

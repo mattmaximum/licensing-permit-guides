@@ -1,0 +1,547 @@
+{
+ "query": "North Carolina Landscape Contractors Licensing Board official website",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:04:31Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "NC Landscape Contractors' Licensing Board",
+   "content": "The Landscape Contractors' Licensing Board consists of nine appointed citizens who are responsible for administering Chapter 89D of the General Statutes of\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSFOcfvbxuzpeA8uqFoMZDURC1T6swmw8ohtaWJnpJweVlysYbnnURTCLU",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://nclclb.com/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Log in - NC Landscape Contractors' Licensing Board - ARL Systems",
+   "content": "Welcome to the NCLCLB Licensee Web Portal! Login using the unique login id and password provided to licensees via email or mail. If you have an individual\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTO3jpkVD_H6zmQ4TsstIeOssrIA_-VChwFcBLN0RhyyXhM8RbMSGxXlkxg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://public-nclclb.arlsys.com/Home/Login",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "public-nclclb.arlsys.com",
+    "/Home/Login",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contact - NCICLB",
+   "content": "NC Landscape Contractors Licensing Board \u00b7 NC Nursery & Landscape Association ... Website by vitalink\u00ae.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS1JwuCFWjzeu-ba3S4ZgdnF-0MusE_xWdbDgybqjhrMbDfsCAb9FqBQfT9",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://www.nciclb.org/contact/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.nciclb.org",
+    "/contact/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Verify License Search - NC Landscape Contractors' Licensing Board",
+   "content": "Note: All fields are optional, but at least one must be entered. License Type. Corporate Landscape Contractor License, Landscape Contractor License.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTO3jpkVD_H6zmQ4TsstIeOssrIA_-VChwFcBLN0RhyyXhM8RbMSGxXlkxg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://public-nclclb.arlsys.com/Public/Search",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "public-nclclb.arlsys.com",
+    "/Public/Search",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Continuing Education - NCICLB",
+   "content": "NC Landscape Contractors Licensing Board \u00b7 NC Nursery & Landscape Association ... Website by vitalink\u00ae.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS1JwuCFWjzeu-ba3S4ZgdnF-0MusE_xWdbDgybqjhrMbDfsCAb9FqBQfT9",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://www.nciclb.org/continuing-education/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.nciclb.org",
+    "/continuing-education/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "NC Licensing Board for General Contractors",
+   "content": "North Carolina Licensing Board for General Contractors. NCLBGC office building in Raleigh, North Carolina. 5400 Creedmoor Rd. Raleigh, NC 27612. Phone: 919-571\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSO-3YuLRXct9S5aSVK-3Tg7WjanKcXVEYhHU3OwnRbzcr1U3t_JZM-xxc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://nclbgc.org/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclbgc.org",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Quick Links - North Carolina Permitting Personnel Association ...",
+   "content": "NC Irrigation Contractors Licensing Board Website \u00b7 \u00b7 NC Landscape Contractors' Licensing Board \u00b7 \u00b7 LiensNC (Online Lien Agent System). NC Licensing Board\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTV7QZb1prJL8vKx9-P-NXiyrpnupyIwzcVIsU4Bm4r21mjr7mEasJDRpA",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://www.ncppa.us/quick-links/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.ncppa.us",
+    "/quick-links/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "NC Landscape Contractors' Licensing Board | Raleigh NC - Facebook",
+   "content": "The NC Landscape Contractors' Licensing Board was established by law Aug. 1, 2014 and is responsible for administering The Landscape Contractors Law.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTNCX3vOkQDjLVzJ4KJKDOSiLdYT_oaqR8kr8saw-MjO_IYU4GIJrCXKHs",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    15
+   ],
+   "score": 0.06666666666666667,
+   "category": "general",
+   "url": "https://www.facebook.com/p/NC-Landscape-Contractors-Licensing-Board-100064779396579/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/p/NC-Landscape-Contractors-Licensing-Board-100064779396579/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "CEClassSearch - NC Landscape Contractors' Licensing Board",
+   "content": "Seven (7) hours are required each licensing year from August 1 - July 31. Two (2) hours must be \"Business\" credits and three (3) must be \"Landscape/Technical\".",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTO3jpkVD_H6zmQ4TsstIeOssrIA_-VChwFcBLN0RhyyXhM8RbMSGxXlkxg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    17
+   ],
+   "score": 0.058823529411764705,
+   "category": "general",
+   "url": "https://public-nclclb.arlsys.com/Public/CEClassSearch",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "public-nclclb.arlsys.com",
+    "/Public/CEClassSearch",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licensees - NC Landscape Contractors' Licensing Board",
+   "content": "Licensee Search \u00b7 Find a License Near Me \u00b7 Portal Login (for licensees). NOTE TO LICENSEES: If you have not received an email from the NCLCLB office by\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://nclclb.com/licensee-search/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/licensee-search/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licensing - NC Landscape Contractors' Licensing Board",
+   "content": "While a licensed landscape contractor* is not required to have a general contractor's license for landscape projects of $30,000 or more, per site, in a 12 month\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://nclclb.com/licensing-2/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/licensing-2/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Individual License Renewal",
+   "content": "All licenses expire July 31 of each year. \u00b7 Continuing Education: All licensed landscape contractors must personally complete seven (7) hours of Board Approved\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://nclclb.com/licensing-2/license-renewal/individual-license-renewal-2/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/licensing-2/license-renewal/individual-license-renewal-2/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Portal Login - NC Landscape Contractors' Licensing Board",
+   "content": "The Licensee Web Portal Login is available for license applicants who have already submitted an application for licensure by mail to the Board and have been\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://nclclb.com/portal-login/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/portal-login/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How To Become Licensed",
+   "content": "The NC Landscape Contractors' Licensing exam consists of three sections. All three sections must be passed to obtain the NC Landscape Contractor license. The\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://nclclb.com/how-to-become-licensed/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/how-to-become-licensed/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contact - NC Landscape Contractors' Licensing Board",
+   "content": "NC Irrigation Contractors Licensing Bd. ... NC Nursery & Landscape Assn. Newsletters \u00b7 Portal Login \u00b7 Public Hearing \u00b7 Rules \u00b7 Rules Comment Period \u00b7 Temporary/\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://nclclb.com/contact/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclclb.com",
+    "/contact/",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

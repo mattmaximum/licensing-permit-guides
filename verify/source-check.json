@@ -1,0 +1,156 @@
+[
+ {
+  "page": "index.html",
+  "url": "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "index.html",
+  "url": "https://tsbpe.texas.gov/license-types/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "index.html",
+  "url": "https://www.austintexas.gov/development-services/types-permits",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "verify-license.html",
+  "url": "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "verify-license.html",
+  "url": "https://tsbpe.texas.gov/license-types/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "verify-license.html",
+  "url": "https://www.tdlr.texas.gov/verify.htm",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "permits.html",
+  "url": "https://www.austintexas.gov/development-services/types-permits",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "process.html",
+  "url": "https://tsbpe.texas.gov/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "process.html",
+  "url": "https://tsbpe.texas.gov/file-a-complaint/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "process.html",
+  "url": "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "process.html",
+  "url": "https://tsbpe.texas.gov/license-types/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "process.html",
+  "url": "https://www.austintexas.gov/development-services/types-permits",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "red-flags.html",
+  "url": "https://tsbpe.texas.gov/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "red-flags.html",
+  "url": "https://tsbpe.texas.gov/file-a-complaint/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "red-flags.html",
+  "url": "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "red-flags.html",
+  "url": "https://www.austintexas.gov/development-services/types-permits",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://tsbpe.texas.gov/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://tsbpe.texas.gov/file-a-complaint/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://tsbpe.texas.gov/find-a-licenseregistration/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://tsbpe.texas.gov/license-types/",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://www.austintexas.gov/development-services/types-permits",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ },
+ {
+  "page": "sources-faq.html",
+  "url": "https://www.tdlr.texas.gov/verify.htm",
+  "resolves": true,
+  "status": 200,
+  "saved_copy": true
+ }
+]

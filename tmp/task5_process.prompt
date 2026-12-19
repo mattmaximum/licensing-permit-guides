@@ -1,0 +1,30 @@
+You are writing ONE page of a small static informational site: "Texas Plumbing Licensing & Permit Guide" (Texas, homeowners). Plain HTML only, no JS, no external assets.
+
+TEMPLATE (use exactly; replace {{PAGE_TITLE}} and {{MAIN_CONTENT}}):
+{{TEMPLATE}}
+
+FACTS you may use (everything below is sourced; cite the given official URL as a visible link on the claim):
+A. TSBPE (Texas State Board of Plumbing Examiners) licenses plumbers in Texas: Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, Plumbing Inspector; exam + fees + eligibility; annual renewal. URL: https://tsbpe.texas.gov/license-types/
+B. TSBPE public license/registration search: https://tsbpe.texas.gov/find-a-licenseregistration/
+D. Local permit example — City of Austin DSD, https://www.austintexas.gov/development-services/types-permits : stand-alone plumbing trade permits (Plumbing Repairs, Change Out, etc.); contractor registration required before applying; interior remodel permit if plumbing fixtures new/relocated; "Do I Need A Permit?" tool; Austin DSD expects inspections context ("Types of Permits" page; do not claim specific inspection rules beyond what is on that page).
+E. TSBPE complaint page: https://tsbpe.texas.gov/file-a-complaint/ ; contact (512) 936-5200 (https://tsbpe.texas.gov/).
+
+STRICT RULES:
+- Every licensing/permit claim must carry a visible <a href="..."> link to the official URL above, inline with the sentence.
+- Any statement NOT directly supported by the facts must be wrapped in <span data-unverified="true">claim text</span>. Generic homeowner advice (get a written scope, keep receipts) is allowed only as advice framing, not as legal requirements.
+- No business names, no listings, no price claims, no legal advice.
+- Do not invent URLs or phone numbers.
+
+YOUR PAGE: process.html (What the process typically looks like)
+- {{PAGE_TITLE}} = "The process"
+- {{MAIN_CONTENT}} should contain:
+  1. <h1> about what hiring for plumbing work typically involves in Texas.
+  2. An ordered list walkthrough of 6 steps, each tied to a source where applicable:
+     (1) Get the scope of work and any quotes in writing (advice framing).
+     (2) Verify the contractor's license via the TSBPE public search (B link); mention license tiers exist (A link).
+     (3) Ask who will pull the permit; permits come from the local city/county office — Austin example (D link).
+     (4) Confirm the work is performed by or under a properly licensed plumber (A link).
+     (5) Expect local requirements such as contractor registration and possible inspections to vary by city — Austin example (D link); generalization flagged unverified.
+     (6) If something goes wrong, TSBPE accepts complaints via its complaint page (E link).
+  3. Callout: this is a typical shape, not a legal checklist; your city's rules govern (informational framing).
+Output ONLY the complete final HTML document (template placeholders filled). No markdown fences, no commentary.

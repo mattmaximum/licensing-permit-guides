@@ -1,0 +1,31 @@
+You are writing ONE page of a small static informational site: "Texas Plumbing Licensing & Permit Guide" (Texas, homeowners). Plain HTML only, no JS, no external assets.
+
+TEMPLATE (use exactly; replace {{PAGE_TITLE}} and {{MAIN_CONTENT}}):
+{{TEMPLATE}}
+
+FACTS you may use (everything below is sourced; cite the given official URL as a visible link on the claim):
+A. TSBPE (Texas State Board of Plumbing Examiners) is the state agency that licenses plumbers in Texas; it issues licenses, endorsements, registrations. URL: https://tsbpe.texas.gov/license-types/
+   - Four license types: Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, Plumbing Inspector. To obtain: meet eligibility requirements, pass an exam, pay a fee.
+   - Licenses renew annually; first expiration is a random date 6–18 months after passing the exam (except Plumbing Inspector).
+   - Renewal requires six hours of continuing professional education.
+   - A license expired more than two years cannot be renewed; it must be reinstated by registering as a Plumber's Apprentice and passing all applicable exams again.
+   - Endorsements (Medical Gas Piping Installation; Multipurpose Residential Fire Protection Sprinkler Specialist; Water Supply Protection Specialist) attach to Journeyman/Master/Inspector licenses and renew every three years.
+B. TSBPE public license/registration search: https://tsbpe.texas.gov/find-a-licenseregistration/ (do NOT describe specific search fields — you don't have them; just say the board runs a public search where license status can be checked, and link it).
+C. TDLR runs a separate verify portal (https://www.tdlr.texas.gov/verify.htm) but TDLR's regulated industries do NOT include plumbing — plumbers are TSBPE's domain. TDLR covers e.g. air conditioning contractors, electricians.
+E. TSBPE contact (512) 936-5200, Mon–Fri 7:30am–4:30pm (https://tsbpe.texas.gov/).
+
+STRICT RULES:
+- Every licensing/permit claim must carry a visible <a href="..."> link to the official URL above, inline with the sentence.
+- Any statement NOT directly supported by facts A–E must be wrapped in <span data-unverified="true">claim text</span>. Practical tips framed as advice (e.g. "ask for the license number and check it yourself") are allowed without the flag ONLY if phrased as advice, not as a legal requirement.
+- No business names, no listings, no price claims, no legal advice.
+- Do not invent URLs, phone numbers, or field names.
+
+YOUR PAGE: verify-license.html (How to verify a plumbing license in Texas)
+- {{PAGE_TITLE}} = "Verify a license"
+- {{MAIN_CONTENT}} should contain:
+  1. <h1> about verifying a plumbing contractor's license in Texas.
+  2. Section: which agency — TSBPE is the licensing authority (A, with link).
+  3. Section: how to check — TSBPE runs a public license/registration search (B, with link); advice: ask the contractor for their license name/number and check it in the search before hiring (framed as advice).
+  4. Section: what the license types mean — table or definition list of the four license types + apprentice registration + the three endorsements, each sentence tied to A with the link; include renewal facts (annual, 6h CPE, random 6–18 month first expiration) and the two-year expired-reinstatement rule.
+  5. Callout: TDLR verify portal is for other trades (air conditioning, electricians), not plumbing (C, with link).
+Output ONLY the complete final HTML document (template placeholders filled). No markdown fences, no commentary.

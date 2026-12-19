@@ -1,0 +1,547 @@
+{
+ "query": "California Pest control contractor license board official",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:35Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Structural Pest Control Board - CA.gov",
+   "content": "INDUSTRY ADVISORY: Updates to Pesticide Application/Fumigation \u00b7 Expedited Licensure Application Processing for Service Members Enrolled in Skillbridge \u00b7 SPCB\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Search For A License - Structural Pest Control Board - CA.gov",
+   "content": "If you are seeking information about cancelled licenses or registrations, please contact the Structural Pest Control Board at 916-561-8704. Department of\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/license.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/license.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Online Services - Structural Pest Control Board - CA.gov",
+   "content": "Online Services \u00b7 Online Licensing System (Connect) \u2013 Apply for Examinations, Individual Licensing, License Renewal, and Company/Branch Office Registrations. \u00b7 E-\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/online_services/index.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/online_services/index.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Forms & Publications - Structural Pest Control Board - CA.gov",
+   "content": "Industry Forms \u00b7 Testing Accommodation Request \u00b7 Affidavit of Lost License/Registration \u00b7 Application for Continuing Education Activity \u00b7 Bond Form \u00b7 Certificate of\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/forms/index.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/forms/index.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How do I become a Structural Pest Control Board licensee? - CA.gov",
+   "content": "The Applicator license is the Board's entry level license. Many will begin working in the industry as an Applicator, although it is not required to hold an\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/howdoi/lic.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/howdoi/lic.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How do I start a structural pest control company?",
+   "content": "1. You must be licensed by the Structural Pest Control Board (Board) as an Operator or be in the process of obtaining an Operator's license. A\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/howdoi/pr.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/howdoi/pr.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Lists of DPR Licensees - Department of Pesticide Regulation - CA.gov",
+   "content": "Persons and businesses that conduct structural pest control for hire are licensed not by DPR but by the California Structural Pest Control Board(external link).",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://apps.cdpr.ca.gov/docs/license/currlic.cfm",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "apps.cdpr.ca.gov",
+    "/docs/license/currlic.cfm",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "California Structural Pest Control Board (SPCB) - Consumer Action",
+   "content": "Nov 9, 2018 ... A division of the California Department of Consumer Affairs, SPCB licenses and regulates pest control operators in the state of California.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://www.consumer-action.org/links/articles/california_structural_pest_control_board_spcb",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.consumer-action.org",
+    "/links/articles/california_structural_pest_control_board_spcb",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contact the Structural Pest Control Board - CA.gov",
+   "content": "Telephone. Main Line: (916) 561-8700; Exams & Licensing: (916) 561-8704; Enforcement/Complaints: (916) 561-8708; WDO Unit: (916) 561-8750\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://www.pestboard.ca.gov/about/contact.shtml",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.pestboard.ca.gov",
+    "/about/contact.shtml",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Structural Pest Control Board (SPCB) - CA.gov",
+   "content": "Dec 30, 2025 ... The Structural Pest Control Board's highest priority is to protect and benefit the public by regulating the pest control industry. Did you find\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT4BAgcoKxDV_dJkPCLa2sqmA-DfzpceJvvVBekW6JR0NoKokPYnX-NDHQ8",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://www.ca.gov/departments/44/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.ca.gov",
+    "/departments/44/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "AB 2529: Structural pest control. - Digital Democracy",
+   "content": "Existing law defines, licenses, and regulates structural pest control operators and creates the Structural Pest Control Board in the Department of Consumers\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTlWI1avG_ydwftEIs12ISoB2FpV0M4DuqV2QwWgr-abIlfKs_uqa31o30a",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-1701",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "calmatters.digitaldemocracy.org",
+    "/bills/b-1701",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "The Structural Pest Control Board: Regulations & Licensing",
+   "content": "The California Structural Pest Control Board is the official agency responsible for overseeing the pest control industry in the state. Sometimes called the SPCB\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcS_YWd-UMPxhiZ5WrjlUY3rxe5HAEYzCRtVuRzdQmNNH6akp3B7ctCs8KkZ",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://www.877termite.com/articles/ca-structural-pest-control-board-regulations-licensing",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.877termite.com",
+    "/articles/ca-structural-pest-control-board-regulations-licensing",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to get Pest Control Contractor License in California - YouTube",
+   "content": "May 9, 2026 ... MyShoeCovers Official Website: https://www.myshoecovers.com MyShoeCovers Amazon Store:\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQXUc7acg6mim6q9UVnjp7ar3Pt-NXmpgmtDZg-stc0blQgw8Xp__-CoBJS",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    15
+   ],
+   "score": 0.06666666666666667,
+   "category": "general",
+   "url": "https://www.youtube.com/watch?v=9lxt84fd6Sc",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.youtube.com",
+    "/watch",
+    "",
+    "v=9lxt84fd6Sc",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "California Structural Pest Control Board: Role, Oversight, and ...",
+   "content": "The California Structural Pest Control Board SPCB is the state agency responsible for licensing, regulating, and disciplining operators and businesses that\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSdLXi7cZTr2vlEpAmd332mLaq6jayJZMqBP2p3B63MBv9WzHCfkjvxzzE",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    18
+   ],
+   "score": 0.05555555555555555,
+   "category": "general",
+   "url": "https://californiapestauthority.com/california-structural-pest-control-board/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "californiapestauthority.com",
+    "/california-structural-pest-control-board/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Pest Control Businesses | Santa Barbara County, CA - Official Website",
+   "content": "All agricultural pest control businesses, structural pest control businesses, pest control advisers, aircraft pilots, and farm labor contractors must\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTiw8tWfH6PUnSSrK8WAFTbNveHImQ_EA4pZktycSRygUwlW-7t3lF4GY0",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    19
+   ],
+   "score": 0.05263157894736842,
+   "category": "general",
+   "url": "https://www.countyofsb.org/agwm-pest-control-businesses?contentId=1aa13beb-603e-450e-ae53-d05548cca7d5",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.countyofsb.org",
+    "/agwm-pest-control-businesses",
+    "",
+    "contentId=1aa13beb-603e-450e-ae53-d05548cca7d5",
+    ""
+   ]
+  }
+ ]
+}

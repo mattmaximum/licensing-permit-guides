@@ -1,0 +1,547 @@
+{
+ "query": "how to verify a Plumbing contractor license in Texas",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:47Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Search / Verify Licenses or Projects",
+   "content": "Search Everything \u00b7 License Search \u00b7 Search by Industry \u00b7 Enforcement Actions \u00b7 Search Website.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.tdlr.texas.gov/verify.htm",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.tdlr.texas.gov",
+    "/verify.htm",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Select Search Type",
+   "content": "Press \"Back\" to return to the previous screen. Search by Name \u00b7 Search by Name for a Specified License Type \u00b7 Search by License Number \u00b7 Search by City \u00b7 Search\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "vo.licensing.hpc.texas.gov",
+    "/datamart/selSearchType.do",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Plumbing License Lookup: Verify a Plumber (TSBPE) - Zabalist",
+   "content": "Look up a Texas plumbing license on TSBPE's Public License Search, confirm it is current, and find the company's Responsible Master Plumber (RMP).",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www.zabalist.com/tools/license-lookup/plumber",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.zabalist.com",
+    "/tools/license-lookup/plumber",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Contractor License Search - Uhire",
+   "content": "If your project requires electricians, HVACR contractors, or plumbers, you can verify that they have valid state-issued licenses online via the TDLR's\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://uhire.com/texas",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "uhire.com",
+    "/texas",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Online Licensing Services",
+   "content": "Check License Status or Search for a License \u00b7 Apply for a New License \u00b7 Renew Your License \u00b7 Asbestos Notifications \u00b7 Lead Notifications.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://vo.ras.dshs.state.tx.us/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "vo.ras.dshs.state.tx.us",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Verify a Contractor License in Texas - TradesAPI",
+   "content": "Look up and verify a Texas contractor license: license status, expiration, and disciplinary history via one normalized API. Source: Texas open data portal\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    15
+   ],
+   "score": 0.06666666666666667,
+   "category": "general",
+   "url": "https://www.tradesapi.com/guides/texas-contractor-license-lookup",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.tradesapi.com",
+    "/guides/texas-contractor-license-lookup",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to verify that a general contractor is licensed? : r/houston - Reddit",
+   "content": "Apr 26, 2023 ... There are no GC license requirements in Texas, so anyone can fake it til they make it. In order to protect yourself, ask for their insurance and\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    19
+   ],
+   "score": 0.05263157894736842,
+   "category": "general",
+   "url": "https://www.reddit.com/r/houston/comments/12zs1sc/how_to_verify_that_a_general_contractor_is/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.reddit.com",
+    "/r/houston/comments/12zs1sc/how_to_verify_that_a_general_contractor_is/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Consumer Information - Texas State Board of Plumbing Examiners",
+   "content": "Call the Enforcement Department at (512) 936-5200, ext. 65249 to see if the plumber has had any valid complaints filed against his or her license. 4. Check with\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    20
+   ],
+   "score": 0.05,
+   "category": "general",
+   "url": "https://tsbpe.texas.gov/consumer-information/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "tsbpe.texas.gov",
+    "/consumer-information/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas State Board of Plumbing Examiners \u2013 Licensing and ...",
+   "content": "The TSBPE has launched a new version of Ask Kevin that can answer code-related questions and analyze user-submitted photos for plumbing related-issues. Read\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQcSHtuHTkISuGQBxYyUkRUdy3fwBKL8OHPg55sA3nXgno2HMuvAvaLlQkg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://tsbpe.texas.gov/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "tsbpe.texas.gov",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to verify a contractor's license in Texas: 2026 homeowner guide",
+   "content": "Jan 25, 2026 ... The TSBPE license lookup at https://tsbpe.texas.gov/ allows homeowners to verify active plumbing licenses and review disciplinary records when\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRyuyL6bOABat6jT6awAh4i1DzjZ4DC6RVDzPqhEbPnJpPFyhoOq9D7F5ZX",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.callateamtoday.com/blog/2026/january/how-to-verify-a-contractor-s-license-in-texas-20/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.callateamtoday.com",
+    "/blog/2026/january/how-to-verify-a-contractor-s-license-in-texas-20/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas State Board of Plumbing Examiners - PHCC Texas",
+   "content": "The best way to confirm that you have met all TSBPE requirements is to check your current license using the TSBPE's Public License Search. This page lists\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQYh2AuMBNY8DQjPWycM2nqnZSfR8s2l4WPCNdPe_gcOxZcMazIWIwwuQse",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://phcc-tx.org/page/tsbpe",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "phcc-tx.org",
+    "/page/tsbpe",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to verify a contractor license online in Texas - YouTube",
+   "content": "Jul 16, 2026 ... https://semenata.org Navigating the complexities of verifying a contractor's license online in Texas can be a daunting task,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSq1cAamT9mROIoAb7ufyJR1q2jOpqSTrdaoPOyG9CLmFH0CzpncLCFuwk",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.youtube.com/watch?v=Od1scQGytgw",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.youtube.com",
+    "/watch",
+    "",
+    "v=Od1scQGytgw",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Contractor License Lookup & TDLR License Search - Zabalist",
+   "content": "Quick answer: To verify a Texas contractor license, search the agency for the trade: TDLR for electricians and HVAC (ACR) contractors, TSBPE for plumbers, and\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTx8RhpHu0n1Iw9twCwo8ZzobK2_iI4eZV0AFurI_dgBcRX_mGcY72WrG8",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://www.zabalist.com/tools/license-lookup",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.zabalist.com",
+    "/tools/license-lookup",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Verify a Contractor License in Any State - TrackMyVendor",
+   "content": "Each state maintains its own lookup. Texas uses the TDLR (Texas Department of Licensing and Regulation), Florida uses the DBPR (Department of Business and\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSPbYgCJiooXatFzj87oK3XwXoc5OGG8eNz9fE6FgGJCNH_ZpPxXeWhYGk",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://trackmyvendor.com/resources/how-to-verify-contractor-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "trackmyvendor.com",
+    "/resources/how-to-verify-contractor-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to verify a plumber's license in Texas? - Facebook",
+   "content": "Oct 8, 2025 ... \u2713 Pro Tip: You can search for licensed plumbers through the Texas State Board of Plumbing Examiners at tsbpe.texas.gov J5 Plumbing Co. is proud\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSS37XVzW3BFmnbZclsKP-fz1xVYBDWixPkaKrK8urAgGQ8PEd4L3U5z120",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://www.facebook.com/groups/dfwtrustedcontractors/posts/3766753716793011/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/groups/dfwtrustedcontractors/posts/3766753716793011/",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

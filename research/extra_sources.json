@@ -1,0 +1,22 @@
+{
+ "extra_sources": [
+  {
+   "url": "https://www.tdlr.texas.gov/verify.htm",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/src-tdlr-verify.html"
+  },
+  {
+   "url": "https://tsbpe.texas.gov/",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/src-tsbpe-home.html"
+  },
+  {
+   "url": "https://www.austintexas.gov/development-services/types-permits",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/src-local-plumbing-permit.html"
+  }
+ ]
+}

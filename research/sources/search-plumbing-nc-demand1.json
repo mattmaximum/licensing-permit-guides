@@ -1,0 +1,547 @@
+{
+ "query": "how to verify a Plumbing contractor license in North Carolina",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:31Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Verify License Search - State Board of Examiners of Plumbing ...",
+   "content": "Note: All fields are optional, but at least one must be entered. Classification Type. Plumbing Class I Contractor, Plumbing Class II Contractor\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRffy_EFxLhn8y2DBnTHH9ot5gnXN-sRpBZUCF_jmYgG52dXm2c5qbnmUS7",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://public.nclicensing.org/Public/Search",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "public.nclicensing.org",
+    "/Public/Search",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Verify License Search - NCLBGC",
+   "content": "Note: All fields are optional, but at least one must be entered. Classification Type. Accredited Builder, Accredited Master Builder, Building\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSs0GbCibOzkwWpdsMHhbXC-8BAmc-ImTThZv5WCGsPfZTeS5yrsGbzK29h",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://portal.nclbgc.org/Public/Search",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "portal.nclbgc.org",
+    "/Public/Search",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "State Board of Examiners of Plumbing, Heating & Fire Sprinkler ...",
+   "content": "State Board of Examiners of Plumbing, Heating & Fire Sprinkler Contractors \u00b7 Searches \u00b7 Find License Near Me \u00b7 Verify License Search \u00b7 CE Class Search \u00b7 Online\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRffy_EFxLhn8y2DBnTHH9ot5gnXN-sRpBZUCF_jmYgG52dXm2c5qbnmUS7",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://public.nclicensing.org/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "public.nclicensing.org",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licensee Search - NCICLB",
+   "content": "Raleigh, NC 27629-1421 ... NC Landscape Contractors Licensing Board \u00b7 NC Nursery & Landscape Association \u00b7 Board of Plumbing, Heating and Fire Sprinkler\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQqubbSnDhELnzQNtRU4d-_VUllCJA0Xr5I7ShGtwAr9KB7aKNVMtUPYgw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://www.nciclb.org/licensee-search/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.nciclb.org",
+    "/licensee-search/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Consumer Resources",
+   "content": "Ask for the contractor's license number and verify it through the North Carolina State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRYUyDo9cYjYHKW7_XBO2986k4OmIZiw_yISRCR22coB_hBxyD8ipp5ONo",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://phccnc.com/consumer-resources/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "phccnc.com",
+    "/consumer-resources/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "North Carolina State Board of Examiners of Plumbing, Heating, and ...",
+   "content": "The State Board of Examiners of Plumbing, Heating and Fire Sprinkler Contractors is a professional occupational licensing board that was created by the\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTTKHxCORgMRBUtdefETdlho4uAp8jm7IfyoTFR7M0VeyspJsECbI2-Ow",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://nclicensing.org/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclicensing.org",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Check a Contractor's License in North Carolina",
+   "content": "How do I search for a contractor license in North Carolina? ... Go to the North Carolina Licensing Board for General Contractors website at nclbgc.org and use the\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcST-6VjoGWQS5SkvPCO9-ktBc2E-ef1mSvHfT-on3LHrioYF6yjH52AfWZC",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://checklicensed.com/blog/how-to-check-contractor-license-north-carolina",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "checklicensed.com",
+    "/blog/how-to-check-contractor-license-north-carolina",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "NC Licensing Board for General Contractors",
+   "content": "North Carolina Licensing Board for General Contractors. NCLBGC office building in Raleigh, North Carolina. 5400 Creedmoor Rd. Raleigh, NC 27612. Phone: 919-571\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSO-3YuLRXct9S5aSVK-3Tg7WjanKcXVEYhHU3OwnRbzcr1U3t_JZM-xxc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://nclbgc.org/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nclbgc.org",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractor Verification and License Look Up | Burke County, NC",
+   "content": "Contractor Verification and License Look Up \u00b7 Click on the corresponding contractor type listed on the left side. \u00b7 Type in the contractor license #, name, or\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTiOoHk-WuHX-RZopPBzbdJZvO2Velx7-LloRoPhVXzJOrNTCutLV2BeQ",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://www.burkenc.org/2591/Contractor-Verification-and-License-Look",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.burkenc.org",
+    "/2591/Contractor-Verification-and-License-Look",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Verify a Contractor License in North or South Carolina | HHM",
+   "content": "Aug 21, 2026 ... Use current official North Carolina and South Carolina records to verify contractor and trade credentials for the legal entity and project\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://hhmcustomhome.com/verify-contractor-license-north-south-carolina/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "hhmcustomhome.com",
+    "/verify-contractor-license-north-south-carolina/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "NC General Contractor License Lookup 2026: NCLBGC Guide",
+   "content": "Jun 2, 2026 ... Use the official NCLBGC Verify License/Qualifier Search. Search by license number first, then legal company name or qualifier name if needed.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://contractorsboard.org/nc-licensing-board-for-general-contractors/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "contractorsboard.org",
+    "/nc-licensing-board-for-general-contractors/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractor License Lookup by Name NC - Facebook",
+   "content": "You can look up an NC contractor license by name using the North Carolina Licensing Board for General Contractors' public search portal at...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://www.facebook.com/fb-answers/contractor-license-lookup-by-name-nc/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/fb-answers/contractor-license-lookup-by-name-nc/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractors - LLR Online",
+   "content": "When SEARCHING by license number, ENTER NUMBERS ONLY. \u00b7 IF YOUR SEARCH RETURNS \"0 Record(s)\", YOU MAY WANT TO TRY SEARCHING UNDER THE RESIDENTIAL LICENSING BOARD\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    16
+   ],
+   "score": 0.0625,
+   "category": "general",
+   "url": "https://verify.llronline.com/LicLookup/Contractors/Contractor.aspx?div=69",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "verify.llronline.com",
+    "/LicLookup/Contractors/Contractor.aspx",
+    "",
+    "div=69",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How do I check a contractor's license in North Carolina? - EarthMove",
+   "content": "Nov 24, 2026 ... 1. License at nclbgc.org. 2. Trade licenses at ncbeec.org (electrical), nclicensing.org (plumbing/HVAC). 3. Secretary\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    18
+   ],
+   "score": 0.05555555555555555,
+   "category": "general",
+   "url": "https://earthmove.io/trust/q/check-contractor-license-north-carolina",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "earthmove.io",
+    "/trust/q/check-contractor-license-north-carolina",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to verify a contractor's license in all 50 states - U-Bidit",
+   "content": "To find out if a plumbing contractor is licensed, call (502) 564-3580 or simply click on the link below to validate plumbing, electrical, HVAC or any other\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRXeLecjriEIY4PIp5FwnxUFSU7LeUMmjf1muH3zFBvtQSSd5DUUwn_fyc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    13
+   ],
+   "score": 0.07692307692307693,
+   "category": "general",
+   "url": "https://u-bidit.com/verify-contractors-licenses-in-all-50-states",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "u-bidit.com",
+    "/verify-contractors-licenses-in-all-50-states",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

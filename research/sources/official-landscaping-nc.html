@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Verify License Search - NC Landscape Contractors’ Licensing Board</title>
+
+    <link rel="icon" type="image/png" href="/images/ARLSFavicon.png">
+
+    <link href="https://fonts.googleapis.com/css?family=Nunito:300,400,400i,600" rel="stylesheet">
+        <meta name="viewport" content="width=device-width" />
+
+    <link href="/Content/bootstrap.css" rel="stylesheet"/>
+<link href="/Content/bootstrap-theme.css" rel="stylesheet"/>
+<link href="/Content/site.css" rel="stylesheet"/>
+
+    <script src="/Scripts/modernizr-2.6.2.js"></script>
+
+
+    <link href="/Content/themes/base/jquery-ui.css" rel="stylesheet"/>
+
+
+<link href="/Content/themes/NCLCLB/theme.css" rel="stylesheet"/>
+
+
+    <script src="/Scripts/jquery-3.7.1.js"></script>
+
+
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="/Scripts/respond.js"></script>
+<script src="/Scripts/html5shiv.js"></script>
+
+    <![endif]-->
+
+    <script type="text/javascript">
+
+
+        function openPrintWindow(url) {
+        window.open(url, "reportWindow", "status=1, toolbar=1, menubar=1, resizable=1, directories=0, scrollbars=1");
+    }
+
+    function openDocumentWindow(url) {
+        window.open(url, "DocumentWindow", "status=0, toolbar=1, menubar=0, width=900, resizable=1, directories=0, scrollbars=1");
+    }
+
+
+    </script>
+
+</head>
+<body>
+
+    <style>
+        .CEsubMenu {
+            padding-left: 5px;
+        }
+        .CEsubA {
+            padding: 0px 0px 0px 15px;
+            color: #333;
+        }
+
+
+    </style>
+
+    <header>
+
+        <div class="skip-nav-container">
+            <a href="#main-content" class="sr-only sr-only-focusable" style="color:black;">Skip to main content</a>
+        </div>
+
+        <div class="banner" />
+        
+        <div class="visible-print">
+            <h2>NC Landscape Contractors’ Licensing Board </h2>
+        </div>
+        <div class="navbar navbar-inverse navbar-fixed-top">
+            <div class="navbar-header">
+                <a href='https://www.nclclb.com' title="Home Page" class='navbar-brand-logo'>
+                    <img src="/Images/web NC Landscape SEAL.png" class="header-logo" alt="NC Landscape Contractors’ Licensing Board Image" />
+                </a>
+                <div class="container">
+                    <button type="button" class="navbar-toggle"
+                            data-toggle="collapse" data-target=".navbar-collapse"  title="Menu Bar Toggle">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a href='https://www.nclclb.com' title="Home Page" class='navbar-brand' style="color:white;">
+                        NC Landscape Contractors’ Licensing Board
+                    </a>
+                    
+                </div>
+            </div>
+            <div class="collapse navbar-collapse">
+                    <div class="container">
+                        <ul class="nav navbar-nav">
+
+                            
+
+
+
+
+
+
+
+
+
+                            
+
+
+
+
+
+
+
+
+
+
+
+
+                        </ul>
+
+                        
+    <ul class="nav navbar-nav navbar-right">
+        
+        <li><a href="/Home/Login" id="loginLink">Log in</a></li>
+    </ul>
+
+                    </div>
+            </div>
+        </div>
+
+    </header>
+
+
+    <div class="main-content" id="main-content" >
+
+        
+
+        <section class="container render-body" >
+            
+
+<link href="/Content/DataTables/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="/Content/DataTables/css/responsive.dataTables.min.css" rel="stylesheet" />
+<link href="/Content/themes/base/jquery-ui.css" rel="stylesheet">
+
+<script src="/Scripts/DataTables/jquery.dataTables.min.js"></script>
+<script src="/Scripts/DataTables/dataTables.responsive.min.js"></script>
+
+<div class="container">
+    <h2>Verify License Search</h2>
+
+    <div id="searchDiv">
+        <label>Note: All fields are optional, but at least one must be entered</label>
+        <form id="AccountSearch" name="AccountSearch" onsubmit="return processSearchForm(this);">
+            <div class="section-wrapper">
+                <section>
+                            <div class="flex-row">
+                                <input type="hidden" name="AccountTypeID" value="" />
+                                <div class="input-wrapper">
+                                    <label for="AccountDefinitionIdnt">License Type</label>
+                                    <div class="input-field" id="AccountDefinition">
+                                        <select id="AccountDefinitionIdnt" name="AccountDefinitionIdnt"><option selected="selected" value=""></option>
+<option value="1002">Corporate Landscape Contractor License</option>
+<option value="1001">Landscape Contractor License</option>
+</select>
+                                    </div>
+                                </div>
+                            </div>
+                                        <div class="flex-row">
+                        <div class="input-wrapper">
+                            <label for="AccountNumber">License Number</label>
+                            <div class="input-field">
+                                <input type="number" maxlength="12" class="digits" style="width: 100px" name="AccountNumber" id="AccountNumber">
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </section>
+
+                <section>
+                    <div class="flex-row">
+                        <div class="input-wrapper">
+                            <label for="CompanyName">Company Name</label>
+                            <div class="input-field">
+                                <input type="text" id="CompanyName" name="CompanyName">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-row">
+                        <div class="input-wrapper">
+                            <label for="FirstName">First Name</label>
+                            <div class="input-field">
+                                <input type="text" id="FirstName" name="FirstName" style="width: 140px">
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="LastName">Last Name</label>
+                            <div class="input-field">
+                                <input type="text" id="LastName" name="LastName" style="width: 140px">
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="PhoneNumber">Phone Number</label>
+                            <div class="input-field ">
+                                <input type="text" name="PhoneNumber" id="PhoneNumber">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input-wrapper checkbox-wrapper">
+                        <input type="checkbox" name="useSoundex" id="useSoundex" value="true" />
+                        <label for="useSoundex">Include like sounding names</label>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="flex-row">
+                        <div class="input-wrapper">
+                            <label for="streetAddress">Street Address</label>
+                            <div class="input-field ">
+                                <input type="text" name="streetAddress" id="streetAddress">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-row">
+                        <div class="input-wrapper">
+                            <label for="PostalCode">Zip</label>
+                            <div class="input-field">
+                                <input type="text" name="PostalCode" id="PostalCode" style="width: 70px" maxlength="5" onchange="processZipCodeChange(this);" />
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="City">City</label>
+                            <div class="input-field">
+                                <input type="text" name="City" id="City" style="width: 150px" maxlength="50" />
+                            </div>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="StateCode">State</label>
+                            <div class="input-field">
+                                <input type="text" name="StateCode" id="StateCode" style="width: 40px" maxlength="2" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <input type="submit" id="subBtn" name="subBtn" value="Search">
+        </form>
+
+        <br />
+
+        <div id="SearchResults"></div>
+    </div>  
+
+    <br />
+
+    <div id="dialog-form" title="ACT Details" style="display: none">
+        <div id="dialog-details"></div>
+        <div id="dialog-qualifiers"></div>
+        <div id="dialog-parents"></div>
+        <div id="dialog-matters"></div>
+        <br />
+        <input type="button" name="CloseBtn" id="CloseBtn" onclick="CloseDialogForm();" value="Close Details" class="button" title="Close Details Window" />
+    </div>
+</div>
+
+
+        </section>
+    </div>
+
+    <footer>
+            <p class="no-print">&copy; 2026 - ARL Systems, LLC.</p>
+    </footer>
+
+
+    <script src="/Scripts/bootstrap.js"></script>
+
+    
+
+    <script src="/Scripts/jquery-ui-1-14.1.js"></script>
+
+    <script>
+
+
+        function processSearchForm(form) {
+
+            var DivName = "#SearchResults";
+            var waitingHtml = "<img src='/Images/waitingSmall.gif' />";
+
+            var isvalidate = $('#AccountSearch').valid();
+            if (isvalidate) {
+                var url = '/Public/_Search/';
+                //alert('Posting ' + url);
+                $(DivName).html(waitingHtml); // find the form and load it with the html returned by ajax
+                $.post(url, $('#AccountSearch').serialize(),
+                    function (data) {
+                        $(DivName).html(data);
+                    });
+            }
+            return false;
+        }
+
+        function processZipCodeChange(zipcodeBox) {
+
+            var inZipCodeStr = zipcodeBox.value + "";
+
+            if (inZipCodeStr == '')
+                return;
+
+            if (inZipCodeStr.length != 5)
+                return;
+
+            var LookUpURL = '/home/__CityStateForZip/' + inZipCodeStr;
+
+            $.getJSON(LookUpURL,
+                function (data) {
+                    if (data.Success == true) {
+                        //alert('Success, City=' + data.City);
+                        $('#City').val(data.City);
+                        $('#StateCode').val(data.StateCode);
+                    }
+                    else {
+                        //alert('Error: ' + data.ErrorText);
+                    }
+                });
+
+        }
+
+    </script>
+
+
+
+<script>
+
+    function CloseDialogForm() {
+        $("#searchDiv").show();
+        $("#dialog-form").hide();
+
+    }
+
+    function ShowAccountDetails(AccountIdnt) {
+
+        if (AccountIdnt == null)
+            return;
+
+        AccountIdnt = "" + AccountIdnt;
+        if (AccountIdnt == '')
+            return;
+
+        var dialog;
+        $('#dialog-form').prop('title', 'Account Details');
+
+        var waitingHtml = "<img src='/Images/waitingSmall.gif' />";
+        $('#dialog-details').html('');
+        $('#dialog-qualifiers').html('');
+        $('#dialog-parents').html('');
+
+        //dialog = $("#dialog-form").dialog({
+        //    autoOpen: false,
+        //    //height: 700,
+        //    width: '90%',
+        //    modal: true,
+        //    close: function () {
+        //    }
+        //});
+
+        $("#searchDiv").hide();
+        $("#dialog-form").show();
+        $("#CloseBtn").focus();
+
+
+
+        var url = '/Public/_ShowAccountDetails/?key=' + AccountIdnt + "&Source=Search";;
+        //alert('url:' + url);
+        $.get(url, function (data) { // get the data
+            $('#dialog-details').html(data); // find the form and load it with the html returned by ajax
+            //dialog.dialog("open");
+        });
+
+             var url = '/Public/_RelationshipsListing/?key=' + AccountIdnt;
+        $.get(url, function (data) { // get the data
+            $('#dialog-qualifiers').html(data); // find the form and load it with the html returned by ajax
+            //dialog.dialog("open");
+        });
+
+                 var url = '/Public/_ShowAccountPublicMatters/?key=' + AccountIdnt;
+             $('#dialog-matters').html(waitingHtml);
+             $.get(url, function (data) { // get the data
+                 $('#dialog-matters').html(data); // find the form and load it with the html returned by ajax
+             });
+
+
+
+                //dialog.dialog("open");
+                //$("#dialog-form").dialog("option", "title", "Account Details");
+
+        }
+
+        function ShowEnforcementDetails(ContactIdnt) {
+
+            if (ContactIdnt == null)
+                return;
+
+            ContactIdnt = "" + ContactIdnt;
+            if (ContactIdnt == '')
+                return;
+
+
+            var dialog;
+            $('#dialog-form').prop('title', 'Enforcement Details');
+
+            var waitingHtml = "<img src='/Images/waitingSmall.gif' />";
+            $('#dialog-details').html('');
+            $('#dialog-qualifiers').html('');
+            $('#dialog-parents').html('');
+
+            //dialog = $("#dialog-form").dialog({
+            //    autoOpen: false,
+            //    //height: 700,
+            //    width: '90%',
+            //    modal: true,
+            //    close: function () {
+            //    }
+            //});
+
+            $("#searchDiv").hide();
+            $("#dialog-form").show();
+
+            var url = '/Public/_ShowContactdetails/?key=' + ContactIdnt + "&Source=Search";;
+            $.get(url, function (data) { // get the data
+                $('#dialog-details').html(data); // find the form and load it with the html returned by ajax
+                //dialog.dialog("open");
+            });
+
+
+                 $('#dialog-matters').html(waitingHtml);
+                 var url = '/Public/_ShowContactPublicMatters/?key=' + ContactIdnt;
+                 $.get(url, function (data) { // get the data
+                         $('#dialog-matters').html(data); // find the form and load it with the html returned by ajax
+                     });
+
+
+            //dialog.dialog("open");
+            //$("#dialog-form").dialog("option", "title", "Account Details");
+
+        }
+
+
+</script>
+    <script src="/Scripts/jquery.unobtrusive-ajax.js"></script>
+<script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+
+
+
+</body>
+</html>

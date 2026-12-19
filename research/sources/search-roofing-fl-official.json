@@ -1,0 +1,547 @@
+{
+ "query": "Florida Roofing contractor license board official",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:33Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Registered Roofing Contractor - MyFloridaLicense.com",
+   "content": "If you have any questions, please contact 850.487.1395. *Pursuant to Section 455.275(1), Florida Statutes, effective October 1, 2012, licensees licensed under\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/intentions2.asp?boardid=06&chBoard=true&professionid=0616",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/intentions2.asp",
+    "",
+    "boardid=06&chBoard=true&professionid=0616",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Certified Roofing Contractor - MyFloridaLicense.com",
+   "content": "If you have any questions, please contact 850.487.1395. *Pursuant to Section 455.275(1), Florida Statutes, effective October 1, 2012, licensees licensed under\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/intentions2.asp?boardid=06&chBoard=true&professionid=0603",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/intentions2.asp",
+    "",
+    "boardid=06&chBoard=true&professionid=0603",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Construction Industry - MyFloridaLicense.com",
+   "content": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry. The board meets regularly to consider\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www2.myfloridalicense.com/construction-industry/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www2.myfloridalicense.com",
+    "/construction-industry/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Certified Roofing Contractor as an Individual - MyFloridaLicense.com",
+   "content": "After passing a state certification examination, individuals seeking licensure as a CERTIFIED contractor must complete an initial licensure application form.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/CheckListDetail.asp",
+    "",
+    "xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Roofing Contractor Licensing Guide - RoofVista",
+   "content": "Florida regulates roofing contractors through state certification and registration requirements. The state requires all roofing contractors to hold a license\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://roofvista.com/resources/licensing/florida",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "roofvista.com",
+    "/resources/licensing/florida",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licensed Roofing Contractor Requirements: What They Are and ...",
+   "content": "Nov 1, 2024 ... According to Florida Statute 489.105(3)(e), \u201cRoofing contractor ... To assure those protections, any holder of a roofing contractor's license\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://www.floridaroof.com/FLRoofRequirements",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.floridaroof.com",
+    "/FLRoofRequirements",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How Do I Check If a Florida Roofer Is Licensed?",
+   "content": "Sep 22, 2026 ... The Construction Industry Licensing Board does, as part of the Florida Department of Business and Professional Regulation (DBPR). Roofing\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQiI4UTMC1Z6YvW94zJydlmerQp7CKPt7-Adb1e7vzvLbiM6pP5K6IZ_C2W",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://coastlineroofs.com/learn/verify-florida-roofing-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "coastlineroofs.com",
+    "/learn/verify-florida-roofing-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Contractor License Board: The CILB Explained",
+   "content": "The Florida contractor license board is the Construction Industry Licensing Board, or CILB: the board inside Florida's Department of Business and\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTSLneOLOMwNSQKWKEXeBT8CBDFEf2uhJRRtfg6oiJ83N7d1DeL4Ai_On-0",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://floridageneralcontractorlicense.com/cilb/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "floridageneralcontractorlicense.com",
+    "/cilb/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Verify a Roofing Contractor's License in Florida | Bigfoot",
+   "content": "Aug 31, 2026 ... Every Florida roofing contractor is required to hold a state license, and you can check whether theirs is real, active, and in good standing in\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSQXlAzp-fXX-5niMV4YjVsza8ERm0teElwjV0ubXmlQ4tIT0R0rpsc3-I",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.bigfootroofing.com/learning-center/how-to-verify-a-florida-roofing-contractors-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.bigfootroofing.com",
+    "/learning-center/how-to-verify-a-florida-roofing-contractors-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Roofing License Requirements (2026) | CLR",
+   "content": "Apr 8, 2026 ... Florida's Construction Industry Licensing Board (CILB) licenses Certified Roofing Contractors statewide and Registered Roofing Contractors\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSKwnFCprUVNpLS5sBECaXNqgixNL5kCJdEiXEJQzc3xGSqkJeLX8gL-hA",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://contractorlicenserequirements.com/florida/roofing-license-requirements/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "contractorlicenserequirements.com",
+    "/florida/roofing-license-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida State Contractor Licensing Board: Requirements, Verification ...",
+   "content": "The Florida Department of Business and Professional Regulation (DBPR) and its Construction Industry Licensing Board handle all state contractor licenses.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSt_h3QvXqmn0VOWhzf_UlHUe52OUJpoDUWQ5vJ3LrKsJk8ke-BcdzdTcw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://www.facebook.com/fb-answers/florida-state-contractor-licensing-board/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/fb-answers/florida-state-contractor-licensing-board/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractor Licensing | Hillsborough County, FL",
+   "content": "Jun 10, 2026 ... Need to contact us? Email licensing@hcfl.gov or call (813) 272-5600.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTskhvwfXkvCezXC6KIqfCOCbh_IYURJoL-ni1MMkV1iUvpNr3H0zCQ27M",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://hcfl.gov/businesses/hillsgovhub/contractor-licensing",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "hcfl.gov",
+    "/businesses/hillsgovhub/contractor-licensing",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida DBPR Construction Industry Licensing Board",
+   "content": "Roofing after hurricane damage: Following major storm events, roofing demand surges. Florida roofing contractor requirements under CILB mandate a separate\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuAdErRcgOOEFKQUp_C3Tai-z_VOAZD6PXcmDXSdvUetALtYpFd2bmzPHy",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    13
+   ],
+   "score": 0.07692307692307693,
+   "category": "general",
+   "url": "https://floridacommercialauthority.com/florida-dbpr-construction-industry-licensing/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "floridacommercialauthority.com",
+    "/florida-dbpr-construction-industry-licensing/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Licenses & Credentials | CGC 1521074 - First Service CGC",
+   "content": "OUR CREDENTIALS & CERTIFICATIONS \u00b7 Florida General Contractors License \u00b7 Florida General Contractors License \u00b7 Shur-Gard RoofWrap Certification \u00b7 Florida Roofing\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSnGYel0aOTzYmejTngPP8GOrBCG8DylipkjWPQcW-7TFa15BfTpTd1H0Q",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://myfirstservice.net/credentials/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "myfirstservice.net",
+    "/credentials/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractor Licensing in Florida: Which Trades Need a License (2026)",
+   "content": "Oct 30, 2026 ... General contractors, plumbers, HVAC, and roofing are licensed through the Construction Industry Licensing Board (CILB), while electricians are\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSdMiz2NepGL7i6YoxMDgUHnHIGyHf9O11rhp9P6ofHhnEUAsP0vtuiJF6P",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    15
+   ],
+   "score": 0.06666666666666667,
+   "category": "general",
+   "url": "https://www.gettradelicense.com/florida",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.gettradelicense.com",
+    "/florida",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

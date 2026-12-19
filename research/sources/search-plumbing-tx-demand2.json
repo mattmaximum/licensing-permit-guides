@@ -1,0 +1,547 @@
+{
+ "query": "Texas Plumbing contractor permit requirements",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:47Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "License Types - Texas State Board of Plumbing Examiners",
+   "content": "There are four types of plumbing licenses: Tradesman Plumber-Limited, Journeyman Plumber, Master Plumber, and Plumbing Inspector. To obtain a license, you must\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQTGGL3r6vW3B9jABtf5uNvxSAMxMB6ZFqSFnOlyhQWx42ryt5srI78_Kc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://tsbpe.texas.gov/license-types/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "tsbpe.texas.gov",
+    "/license-types/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get Your Plumbing Contractor License in Texas (2026)",
+   "content": "May 19, 2026 ... You have to be at least 16 years old. Registration requires a completed application, a small fee (check tsbpe.texas.gov for current amounts),\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ4KWrXAqc5t_KKvVviWBuj7xbeq3cPaQDnE5HFQVQ3ShRG1MGhtgGdnNGn",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://cinderblock.com/blog/plumbing-contractor-license-texas/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "cinderblock.com",
+    "/blog/plumbing-contractor-license-texas/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Tradesman Plumber-Limited",
+   "content": "you are a citizen or national of the United States or an alien or non-immigrant eligible for \u00b7 you are registered as a Plumber's Apprentice in Texas or hold a\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQEx968x4o4M4irnA5jRI6iipJZ7ICoxR7WkbIokIy4zEbkxiF-LmkypFs",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://tsbpe.texas.gov/license-types/tradesman/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "tsbpe.texas.gov",
+    "/license-types/tradesman/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Plumbing Contractor Permit Requirements in Austin, TX - StartPermit",
+   "content": "Aug 27, 2026 ... Applicants must have held a Journeyman Plumber license for at least two years (or one year plus completion of an approved apprenticeship program)\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTJ2I6YsT2adkTfKWQwh6_QR4RxRpeb5l-5hIThHXBkoPnMcNBL22MxF96X",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://startpermit.com/tx/austin/plumbing/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "startpermit.com",
+    "/tx/austin/plumbing/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas State Board of Plumbing Examiners - PHCC Texas",
+   "content": "The Plumbing License Law requires that Plumbers and Inspectors licensed in Texas must take six hours of CPE to renew their license. Apprentice plumbers are only\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQYh2AuMBNY8DQjPWycM2nqnZSfR8s2l4WPCNdPe_gcOxZcMazIWIwwuQse",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://phcc-tx.org/page/tsbpe",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "phcc-tx.org",
+    "/page/tsbpe",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Contractor Licensing Rules & Requirements - Procore",
+   "content": "Jun 19, 2024 ... To be an independent plumbing contractor, you'll need a Responsible Master Plumber's (RMP) license. To apply for an RMP license, you'll need to\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSsc6I08opIOM_zPSg7vEGJnCFhRghMZmglW0rrrN4zLIwc42bYbA2-9oJ7",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.procore.com/library/texas-contractors-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.procore.com",
+    "/library/texas-contractors-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Plumber Licensing: TSBPE License Types Guide",
+   "content": "Oct 24, 2026 ... Texas plumber CPE requirements apply at the Tradesman Plumber-Limited, Journeyman, Master, and Plumbing Inspector tiers: each must complete 6\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSrcsRjrNGEqqYd1F4UyeFcRl7ax5ktYLj1TIRE8_mvHxr4Z-xrgSS48Oc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://www.texasapprovedcourses.com/tsbpe/plumbing",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.texasapprovedcourses.com",
+    "/tsbpe/plumbing",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Plumbing Contractor Permit Requirements in Houston, TX - StartPermit",
+   "content": "Aug 27, 2026 ... Applicants must have held a Journeyman Plumber license for at least two years (or one year plus completion of an approved apprenticeship program)\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTJ2I6YsT2adkTfKWQwh6_QR4RxRpeb5l-5hIThHXBkoPnMcNBL22MxF96X",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://startpermit.com/tx/houston/plumbing/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "startpermit.com",
+    "/tx/houston/plumbing/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Plumbing License (2026): Journeyman & Master | TSBPE",
+   "content": "Apr 8, 2026 ... Applicants must be at least 16 years old. Applicants must provide a Social Security Number. No Texas residency requirement. Applicants must be\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSrS6coDyXiexH0umm5PvqA_wCV2CbTP4_cPqDhdrqG3m7bkF4187y1YvE",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://contractorlicenserequirements.com/texas/plumber-license-requirements/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "contractorlicenserequirements.com",
+    "/texas/plumber-license-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Plumbing Contractors | Universal City, TX - Official Website",
+   "content": "Plumbing Contractors \u00b7 Contractor registration is required for all plumbing contractors but an annual registration fee will not be assessed. \u00b7 A driver's license\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.universalcitytexas.gov/547/Plumbing-Contractors",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.universalcitytexas.gov",
+    "/547/Plumbing-Contractors",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Start a Plumbing Business in Texas: Licenses, Costs ...",
+   "content": "The key Texas plumbing minimum is the RMP requirement: at least $300,000 in commercial general liability, shown on TSBPE's own Certificate of Insurance form\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://startbusinessbystate.com/texas/plumbing/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "startbusinessbystate.com",
+    "/texas/plumbing/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Contractor Training - PLCTX - ICC - International Code Council",
+   "content": "Plumbing License Courses Required For Texas Plumbers \u00b7 S1: Residential Code & OSHA (18 hrs) is required for the Tradesman & Journeyman exams. \u00b7 S2: Commercial\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    16
+   ],
+   "score": 0.0625,
+   "category": "general",
+   "url": "https://www.iccsafe.org/contractor-training/plctx/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.iccsafe.org",
+    "/contractor-training/plctx/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Plumbing - City of San Antonio",
+   "content": "Government issued photo identification; State License ID card; Current insurance on file with the Texas State Plumbing Board ; Medical Gas Permits require a\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRIyU_hCcuiit4SFSPagJILEn6RvpJHmK0qSyBuc9uZz5rUALRUVhtd_g6",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://www.sa.gov/Directory/Departments/DSD/Contractor/Plumbing",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.sa.gov",
+    "/Directory/Departments/DSD/Contractor/Plumbing",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "License Requirements for Plumbing Contractors in Texas",
+   "content": "Aug 26, 2016 ... The Texas State Board of Plumbers Examinters (TSBPE) has very superior examination standards that are recognized throughout the U.S. Separate\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcT0l2mWoasJaOCNQnxRmKVo8EJX5ORY-GfegCRmrJb6Tgf2hBsBD2SQbg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    13
+   ],
+   "score": 0.07692307692307693,
+   "category": "general",
+   "url": "https://bradburybrothers.com/license-requirements-plumbing-contractors-texas-need-know/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "bradburybrothers.com",
+    "/license-requirements-plumbing-contractors-texas-need-know/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Journeyman/Master Plumbing License | ROCKETCERT",
+   "content": "Texas Plumbing Requirements Master Requirements \u00b7 Be a citizen or national of the United States or an alien or non-immigrant eligible for licensure by the State\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQLIVW_ROrSM_sedSB4LFEHU-4P4VWdm68EzK7xZ1sH4Ga-1Ikz_iB1umo",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://rocketcert.com/construction/texas/plumbing-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "rocketcert.com",
+    "/construction/texas/plumbing-license",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

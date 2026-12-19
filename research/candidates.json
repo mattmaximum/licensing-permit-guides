@@ -1,0 +1,662 @@
+[
+ {
+  "id": "hvac-fl",
+  "trade": "HVAC",
+  "place": "Florida",
+  "official": {
+   "url": "https://www.flsenate.gov/Laws/Statutes/2021/Chapter489/All",
+   "title": "Chapter 489 - 2021 Florida Statutes - The Florida Senate",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-hvac-fl-fix1.html",
+   "search_score": 5,
+   "fix_pass": 1
+  },
+  "demand": [
+   {
+    "query": "how to verify a HVAC contractor license in Florida",
+    "saved": "research/sources/search-hvac-fl-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Florida HVAC License Lookup \u2014 Verify a Contractor's License | National ...",
+      "url": "https://nationalhvacparts.com/pages/hvac-license-lookup-florida"
+     },
+     {
+      "title": "Florida DBPR contractor license search - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/wl11.asp"
+     },
+     {
+      "title": "Florida Department of Business & Professional Regulation Online Services",
+      "url": "https://www.myfloridalicense.com/wl11.asp?mode=0&SID=%00"
+     },
+     {
+      "title": "How To Verify an HVAC Contractor's License in Florida (2026)",
+      "url": "https://newhvacdeals.com/guides/verify-hvac-contractor-license-florida"
+     },
+     {
+      "title": "Licensing Portal - DBPR Online Applications - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0601"
+     }
+    ]
+   },
+   {
+    "query": "Florida HVAC contractor permit requirements",
+    "saved": "research/sources/search-hvac-fl-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Registered Air Conditioning Contractor - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317"
+     },
+     {
+      "title": "Florida HVAC License & Certification | 2026 Contractor Guide",
+      "url": "https://www.servicetitan.com/licensing/hvac/florida"
+     },
+     {
+      "title": "Florida HVAC Technician License Requirements (2026) | CLR",
+      "url": "https://contractorlicenserequirements.com/florida/hvac-license-requirements/"
+     },
+     {
+      "title": "HVAC Permits in Florida: What They Are and Why They Matter",
+      "url": "https://blumeservice.com/learn/hvac-permit-florida"
+     },
+     {
+      "title": "Licensing Portal - DBPR Online Applications",
+      "url": "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0601"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-hvac-fl-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "plumbing-nc",
+  "trade": "Plumbing",
+  "place": "North Carolina",
+  "official": {
+   "url": "https://bc.governor.nc.gov/BoardDetails/c34174ca-c50e-e811-8123-1458d04dc8c8",
+   "title": "North Carolina State Board of Examiners for Plumbing, Heating and ...",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-plumbing-nc.html",
+   "search_score": 4
+  },
+  "demand": [
+   {
+    "query": "how to verify a Plumbing contractor license in North Carolina",
+    "saved": "research/sources/search-plumbing-nc-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Verify License Search - State Board of Examiners of Plumbing ...",
+      "url": "https://public.nclicensing.org/Public/Search"
+     },
+     {
+      "title": "Verify License Search - NCLBGC",
+      "url": "https://portal.nclbgc.org/Public/Search"
+     },
+     {
+      "title": "State Board of Examiners of Plumbing, Heating & Fire Sprinkler ...",
+      "url": "https://public.nclicensing.org/"
+     },
+     {
+      "title": "Licensee Search - NCICLB",
+      "url": "https://www.nciclb.org/licensee-search/"
+     },
+     {
+      "title": "Consumer Resources",
+      "url": "https://phccnc.com/consumer-resources/"
+     }
+    ]
+   },
+   {
+    "query": "North Carolina Plumbing contractor permit requirements",
+    "saved": "research/sources/search-plumbing-nc-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "FAQ - North Carolina State Board of Examiners of Plumbing ...",
+      "url": "https://nclicensing.org/faq/"
+     },
+     {
+      "title": "How to Get Your Plumbing Contractor License in North Carolina ...",
+      "url": "https://cinderblock.com/blog/plumbing-contractor-license-north-carolina/"
+     },
+     {
+      "title": "License and Exam Info",
+      "url": "https://phccnc.com/license-and-exam-info/"
+     },
+     {
+      "title": "North Carolina Plumber License 2026: Cost, Exam & Requirements",
+      "url": "https://www.gettradelicense.com/north-carolina/plumber"
+     },
+     {
+      "title": "North Carolina Plumber Licensing FAQs",
+      "url": "https://www.plumberstraininginstitute.com/north-carolina/faq/"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-plumbing-nc-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "roofing-fl",
+  "trade": "Roofing",
+  "place": "Florida",
+  "official": {
+   "url": "https://www.myfloridalicense.com/portalsearches/VerifyLicensee",
+   "title": "Search/Verify Licensee - MyFloridaLicense.com",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-roofing-fl-fix3.html",
+   "search_score": 7,
+   "fix_pass": 2
+  },
+  "demand": [
+   {
+    "query": "how to verify a Roofing contractor license in Florida",
+    "saved": "research/sources/search-roofing-fl-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Florida DBPR contractor license search - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/wl11.asp"
+     },
+     {
+      "title": "Construction Industry \u2013 Business Information - MyFloridaLicense.com",
+      "url": "https://www2.myfloridalicense.com/construction-industry/construction-industry-business-information/"
+     },
+     {
+      "title": "Verify a Roofing Contractor's License in Florida | Bigfoot",
+      "url": "https://www.bigfootroofing.com/learning-center/how-to-verify-a-florida-roofing-contractors-license"
+     },
+     {
+      "title": "How do I verify a Contractor's license? : Support Center",
+      "url": "https://support.mysafeflhome.com/en/support/solutions/articles/156000024207-how-do-i-verify-a-contractor-s-license-"
+     },
+     {
+      "title": "How to Verify a Florida Contractor License",
+      "url": "https://customhomesvolusiacounty.com/news/verify-a-florida-contractor-license/"
+     }
+    ]
+   },
+   {
+    "query": "Florida Roofing contractor permit requirements",
+    "saved": "research/sources/search-roofing-fl-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Certified Roofing Contractor as an Individual - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022"
+     },
+     {
+      "title": "Licensed Roofing Contractor Requirements: What They Are and ...",
+      "url": "https://www.floridaroof.com/FLRoofRequirements"
+     },
+     {
+      "title": "Roof Permit - Orange County Government Florida",
+      "url": "https://www.orangecountyfl.net/PermitsLicenses/Permits/RoofPermit.aspx"
+     },
+     {
+      "title": "Certified Roofing Contractor - MyFloridaLicense.com",
+      "url": "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0603"
+     },
+     {
+      "title": "Florida Certified Roofing Contractor (CCC) License Requirements",
+      "url": "https://www.application-specialist.com/license/certified-roofing-contractor-ccc"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-roofing-fl-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "pest-ca",
+  "trade": "Pest control",
+  "place": "California",
+  "official": {
+   "url": "https://www.pestboard.ca.gov/license.shtml",
+   "title": "Search For A License - Structural Pest Control Board - CA.gov",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-pest-ca.html",
+   "search_score": 6
+  },
+  "demand": [
+   {
+    "query": "how to verify a Pest control contractor license in California",
+    "saved": "research/sources/search-pest-ca-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Search For A License - Structural Pest Control Board - CA.gov",
+      "url": "https://www.pestboard.ca.gov/license.shtml"
+     },
+     {
+      "title": "Department of Consumer Affairs Structural Pest Control ... - CA.gov",
+      "url": "https://www.pestboard.ca.gov/"
+     },
+     {
+      "title": "California Pest Control License Lookup: How to Check",
+      "url": "https://extermetro.com/blog/how-to-verify-a-california-pest-control-license/"
+     },
+     {
+      "title": "Lists of DPR Licensees - Department of Pesticide Regulation - CA.gov",
+      "url": "https://apps.cdpr.ca.gov/docs/license/currlic.cfm"
+     },
+     {
+      "title": "California Structural Pest Control Board (SPCB) - Consumer Action",
+      "url": "https://www.consumer-action.org/links/articles/california_structural_pest_control_board_spcb"
+     }
+    ]
+   },
+   {
+    "query": "California Pest control contractor permit requirements",
+    "saved": "research/sources/search-pest-ca-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Pest Control Business License Packet",
+      "url": "https://www.cdpr.ca.gov/wp-content/uploads/2024/12/pcb.pdf"
+     },
+     {
+      "title": "Contractors, Contracting & Buying Pesticides",
+      "url": "https://ipm.lacounty.gov/20-contractors-contracting-and-buying-pesticides/"
+     },
+     {
+      "title": "Pest Control License Requirements in California - Housecall Pro",
+      "url": "https://www.housecallpro.com/licensing/pest-control/california/"
+     },
+     {
+      "title": "Pest Control Permit Requirements in Los Angeles, CA - StartPermit",
+      "url": "https://startpermit.com/ca/los-angeles/pest-control/"
+     },
+     {
+      "title": "How to get Pest Control Contractor License in California - YouTube",
+      "url": "https://www.youtube.com/watch?v=9lxt84fd6Sc"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-pest-ca-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "landscaping-nc",
+  "trade": "Landscaping",
+  "place": "North Carolina",
+  "official": {
+   "url": "https://bc.governor.nc.gov/BoardDetails/6ad763c4-c50e-e811-8123-1458d04dc8c8",
+   "title": "North Carolina Landscape Contractors' Licensing Board",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-landscaping-nc-fix2.html",
+   "search_score": 8,
+   "fix_pass": 2
+  },
+  "demand": [
+   {
+    "query": "how to verify a Landscaping contractor license in North Carolina",
+    "saved": "research/sources/search-landscaping-nc-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Licensees - NC Landscape Contractors' Licensing Board",
+      "url": "https://nclclb.com/licensee-search/"
+     },
+     {
+      "title": "Lesser Known Licensures: Landscape Contractors - Coates' Canons",
+      "url": "https://canons.sog.unc.edu/blog/2024/07/16/lesser-known-licensures-landscape-contractors/"
+     },
+     {
+      "title": "FAQ - NC Landscape Contractors' Licensing Board",
+      "url": "https://nclclb.com/faq-hold/"
+     },
+     {
+      "title": "Contractors - LLR Online",
+      "url": "https://verify.llronline.com/LicLookup/Contractors/Contractor.aspx?div=69"
+     },
+     {
+      "title": "BrightView Certifications, License Numbers & Classification Details",
+      "url": "https://www.brightview.com/license-numbers"
+     }
+    ]
+   },
+   {
+    "query": "North Carolina Landscaping contractor permit requirements",
+    "saved": "research/sources/search-landscaping-nc-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "How To Become Licensed",
+      "url": "https://nclclb.com/how-to-become-licensed/"
+     },
+     {
+      "title": "Licensing - NC Landscape Contractors' Licensing Board",
+      "url": "https://nclclb.com/licensing-2/"
+     },
+     {
+      "title": "Lesser Known Licensures: Landscape Contractors - Coates' Canons",
+      "url": "https://canons.sog.unc.edu/blog/2024/07/16/lesser-known-licensures-landscape-contractors/"
+     },
+     {
+      "title": "Chapter 89D - North Carolina General Assembly",
+      "url": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_89d.html"
+     },
+     {
+      "title": "NCBOLA: Home",
+      "url": "https://www.ncbola.org/"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-landscaping-nc-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "hvac-tx",
+  "trade": "HVAC",
+  "place": "Texas",
+  "official": {
+   "url": "https://vo.licensing.tdlr.texas.gov/",
+   "title": "Online Licensing Services - TDLR - Texas.gov",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-hvac-tx-fix1.html",
+   "search_score": 10,
+   "fix_pass": 1
+  },
+  "demand": [
+   {
+    "query": "how to verify a HVAC contractor license in Texas",
+    "saved": "research/sources/search-hvac-tx-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Search / Verify Licenses or Projects",
+      "url": "https://www.tdlr.texas.gov/verify.htm"
+     },
+     {
+      "title": "Online Licensing Services - TDLR - Texas.gov",
+      "url": "https://vo.licensing.tdlr.texas.gov/"
+     },
+     {
+      "title": "Verify a Contractor's License by State - National HVAC Parts",
+      "url": "https://nationalhvacparts.com/pages/hvac-license-lookup"
+     },
+     {
+      "title": "Online Licensing Services",
+      "url": "https://vo.ras.dshs.state.tx.us/"
+     },
+     {
+      "title": "Texas Department of Licensing and Regulation - Texas.gov",
+      "url": "https://www.tdlr.texas.gov/"
+     }
+    ]
+   },
+   {
+    "query": "Texas HVAC contractor permit requirements",
+    "saved": "research/sources/search-hvac-tx-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Apply for an Air Conditioning and Refrigeration Contractor License",
+      "url": "https://www.tdlr.texas.gov/acr/contractor-apply.htm"
+     },
+     {
+      "title": "ACR License Information - Texas Air Conditioning Contractors ...",
+      "url": "https://www.tacca.org/page/ACRinfo"
+     },
+     {
+      "title": "How to Get an HVAC License in Texas | TDLR Contractor Info",
+      "url": "https://www.lumberfi.com/wiki/texas-hvac-license-requirements"
+     },
+     {
+      "title": "Texas HVAC License Requirements (2026)",
+      "url": "https://nationalhvacparts.com/pages/hvac-license-tx"
+     },
+     {
+      "title": "Do I Need an HVAC Permit in Texas? (Yes \u2014 Here's Why)",
+      "url": "https://jupitairhvac.com/texas-hvac-guide/consumer-protection/permits/"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-hvac-tx-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "plumbing-tx",
+  "trade": "Plumbing",
+  "place": "Texas",
+  "official": {
+   "url": "https://tsbpe.texas.gov/license-types/",
+   "title": "License Types - Texas State Board of Plumbing Examiners",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-plumbing-tx.html",
+   "search_score": 6
+  },
+  "demand": [
+   {
+    "query": "how to verify a Plumbing contractor license in Texas",
+    "saved": "research/sources/search-plumbing-tx-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Search / Verify Licenses or Projects",
+      "url": "https://www.tdlr.texas.gov/verify.htm"
+     },
+     {
+      "title": "Select Search Type",
+      "url": "https://vo.licensing.hpc.texas.gov/datamart/selSearchType.do"
+     },
+     {
+      "title": "Texas Plumbing License Lookup: Verify a Plumber (TSBPE) - Zabalist",
+      "url": "https://www.zabalist.com/tools/license-lookup/plumber"
+     },
+     {
+      "title": "Texas Contractor License Search - Uhire",
+      "url": "https://uhire.com/texas"
+     },
+     {
+      "title": "Online Licensing Services",
+      "url": "https://vo.ras.dshs.state.tx.us/"
+     }
+    ]
+   },
+   {
+    "query": "Texas Plumbing contractor permit requirements",
+    "saved": "research/sources/search-plumbing-tx-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "License Types - Texas State Board of Plumbing Examiners",
+      "url": "https://tsbpe.texas.gov/license-types/"
+     },
+     {
+      "title": "How to Get Your Plumbing Contractor License in Texas (2026)",
+      "url": "https://cinderblock.com/blog/plumbing-contractor-license-texas/"
+     },
+     {
+      "title": "Tradesman Plumber-Limited",
+      "url": "https://tsbpe.texas.gov/license-types/tradesman/"
+     },
+     {
+      "title": "Plumbing Contractor Permit Requirements in Austin, TX - StartPermit",
+      "url": "https://startpermit.com/tx/austin/plumbing/"
+     },
+     {
+      "title": "Texas State Board of Plumbing Examiners - PHCC Texas",
+      "url": "https://phcc-tx.org/page/tsbpe"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-plumbing-tx-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ },
+ {
+  "id": "pest-tx",
+  "trade": "Pest control",
+  "place": "Texas",
+  "official": {
+   "url": "https://texasagriculture.gov/Licenses-Registrations",
+   "title": "Licenses & Registrations - Texas Department of Agriculture",
+   "status": 200,
+   "note": "fetched (text/html)",
+   "saved": "research/sources/official-pest-tx.html",
+   "search_score": 6
+  },
+  "demand": [
+   {
+    "query": "how to verify a Pest control contractor license in Texas",
+    "saved": "research/sources/search-pest-tx-demand1.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Search / Verify Licenses or Projects",
+      "url": "https://www.tdlr.texas.gov/verify.htm"
+     },
+     {
+      "title": "Structural Pest Control Reports: Current Licenses",
+      "url": "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Reports-Current-Licenses"
+     },
+     {
+      "title": "Verify a Texas Pest Control License | Rodent Work",
+      "url": "https://templerodentcontrol.com/guides/verify-pest-control-license-texas/"
+     },
+     {
+      "title": "How to Verify a Texas Pest Control License",
+      "url": "https://killeenrodentcontrol.com/guides/verify-texas-pest-control-license/"
+     },
+     {
+      "title": "Online Licensing Services - TDLR - Texas.gov",
+      "url": "https://vo.licensing.tdlr.texas.gov/"
+     }
+    ]
+   },
+   {
+    "query": "Texas Pest control contractor permit requirements",
+    "saved": "research/sources/search-pest-tx-demand2.json",
+    "n_results": 15,
+    "top": [
+     {
+      "title": "Structural Pest Control Licensing - Texas Department of Agriculture",
+      "url": "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Licensing"
+     },
+     {
+      "title": "Structural Pest Control Business - Texas Department of Agriculture",
+      "url": "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Business"
+     },
+     {
+      "title": "How to Obtain a License - School Integrated Pest Management",
+      "url": "https://schoolipm.tamu.edu/pesticide-applicator-information/how-to-obtain-a-license/"
+     },
+     {
+      "title": "How do I get a Pest Control license in Texas?",
+      "url": "https://licensenavigator.ai/blog/pest-control-license-texas-guide"
+     },
+     {
+      "title": "SPCS Certified Applicator Licensing - Texas Department of Agriculture",
+      "url": "https://texasagriculture.gov/Regulatory-Programs/Pesticides/Structural-Pest-Control-Service/Structural-Pest-Control-Licensing/SPCS-Certified-Applicator-Licensing"
+     }
+    ]
+   },
+   {
+    "query": "official source search",
+    "saved": "research/sources/search-pest-tx-official.json",
+    "n_results": 15
+   }
+  ],
+  "page_list": [
+   "home",
+   "how to verify a license",
+   "when a permit is needed and how to pull one",
+   "what the process typically looks like",
+   "red flags and how to file a complaint",
+   "sources and FAQ"
+  ]
+ }
+]

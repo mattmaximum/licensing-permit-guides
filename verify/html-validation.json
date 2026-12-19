@@ -1,0 +1,26 @@
+{
+ "index.html": {
+  "errors": [],
+  "warnings": []
+ },
+ "verify-license.html": {
+  "errors": [],
+  "warnings": []
+ },
+ "permits.html": {
+  "errors": [],
+  "warnings": []
+ },
+ "process.html": {
+  "errors": [],
+  "warnings": []
+ },
+ "red-flags.html": {
+  "errors": [],
+  "warnings": []
+ },
+ "sources-faq.html": {
+  "errors": [],
+  "warnings": []
+ }
+}

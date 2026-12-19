@@ -1,0 +1,24 @@
+You are writing ONE page of a small static informational site: "Texas Plumbing Licensing & Permit Guide" (Texas, homeowners). Plain HTML only, no JS, no external assets.
+
+TEMPLATE (use exactly; replace {{PAGE_TITLE}} and {{MAIN_CONTENT}}):
+{{TEMPLATE}}
+
+FACTS you may use (everything below is sourced; cite the given official URL as a visible link on the claim):
+E. TSBPE (Texas State Board of Plumbing Examiners) maintains a public "File a Complaint" page: https://tsbpe.texas.gov/file-a-complaint/ (do NOT describe the form's fields — you don't have them; just say the board publishes a complaint page and link it). TSBPE contact: (512) 936-5200, Mon–Fri 7:30am–4:30pm (https://tsbpe.texas.gov/).
+A. License verification exists via TSBPE public search: https://tsbpe.texas.gov/find-a-licenseregistration/
+D. Permits are local: City of Austin example, https://www.austintexas.gov/development-services/types-permits (stand-alone plumbing trade permits; contractor registration required before applying).
+
+STRICT RULES:
+- Every licensing/permit claim must carry a visible <a href="..."> link to the official URL above, inline with the sentence.
+- Red-flag items are GENERAL GUIDANCE, not sourced legal claims: present them as "common-sense warnings homeowners report/watch for", wrap each red-flag statement in <span data-unverified="true"> EXCEPT where tied to a source (e.g. "work that requires a permit but none was pulled" ties to D).
+- No business names, no listings, no price claims, no legal advice. Do not invent URLs or phone numbers.
+
+YOUR PAGE: red-flags.html (Red flags and how to file a complaint)
+- {{PAGE_TITLE}} = "Red flags & complaints"
+- {{MAIN_CONTENT}} should contain:
+  1. <h1> about warning signs when hiring a plumbing contractor in Texas.
+  2. Section "Common red flags" — a <ul> of 5–6 general warnings (e.g. cannot or will not give a license name/number to check; pressure to pay in full before work; no written scope; proposes skipping a permit the local office requires; no local business address/registration to verify). Each wrapped per the strict rules (unverified flag unless tied to A/D with link).
+  3. Section "What to check" — verify the license via TSBPE public search (A link); confirm permit handling with the local office (D link).
+  4. Section "How to file a complaint" — TSBPE complaint page (E link) and phone/hours (E); note complaints go to the state board that issues the license.
+  5. Callout: informational only; for advice about a specific dispute, consult a licensed attorney (phrased as a limitation, not legal advice).
+Output ONLY the complete final HTML document (template placeholders filled). No markdown fences, no commentary.

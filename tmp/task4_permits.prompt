@@ -1,0 +1,29 @@
+You are writing ONE page of a small static informational site: "Texas Plumbing Licensing & Permit Guide" (Texas, homeowners). Plain HTML only, no JS, no external assets.
+
+TEMPLATE (use exactly; replace {{PAGE_TITLE}} and {{MAIN_CONTENT}}):
+{{TEMPLATE}}
+
+FACTS you may use (everything below is sourced; cite the given official URL as a visible link on the claim):
+D. Permits for plumbing work are issued by the local city/county permit office, NOT by the state licensing board (TSBPE licenses people; it does not issue work permits). Example — City of Austin Development Services Department (DSD), https://www.austintexas.gov/development-services/types-permits :
+   - Stand-alone plumbing trade permits listed by Austin: Plumbing Repairs, Plumbing Change Out, Plumbing Auxiliary Water, Plumbing Irrigation, Plumbing Service Line, Plumbing New Construction in ETJ, Plumbing Repairs in ETJ, Grease Interceptor Replacement.
+   - Austin requires contractor registration before applying for these permits.
+   - Interior Remodel building permit is required in Austin if changes affect structural components and/or plumbing fixtures are new or relocated.
+   - Austin offers a "Do I Need A Permit?" interactive tool to help determine whether a project needs a permit.
+   - Austin DSD phone for permit questions: 512-978-4000 (business hours) — from the same page.
+- The general statement "every Texas city and county runs its own permit office and requirements differ by jurisdiction" is a GENERALIZATION: state it but wrap it in <span data-unverified="true"> since only one jurisdiction's page is saved.
+
+STRICT RULES:
+- Every licensing/permit claim must carry a visible <a href="..."> link to the official URL above, inline with the sentence.
+- Any statement NOT directly supported by the facts must be wrapped in <span data-unverified="true">claim text</span>.
+- No business names, no listings, no price claims, no legal advice.
+- Do not invent URLs or phone numbers.
+
+YOUR PAGE: permits.html (When a permit is needed and how to pull one)
+- {{PAGE_TITLE}} = "Permits"
+- {{MAIN_CONTENT}} should contain:
+  1. <h1> about plumbing permits in Texas.
+  2. Section: who issues permits — local city/county permit offices, not TSBPE; the generalization flagged unverified as above.
+  3. Section: a worked example — City of Austin (D): list of stand-alone plumbing trade permits, contractor-registration-before-applying requirement, interior remodel rule, "Do I Need A Permit?" tool, DSD phone — all cited to the Austin page.
+  4. Section: how to pull a permit (generic steps framed as advice): find your local building/permit office, ask whether your specific job needs a permit, follow that office's application steps; note the contractor may handle permitting — confirm in writing (advice framing, no legal claims).
+  5. Callout: requirements differ by city and county; always confirm with your local office before work starts.
+Output ONLY the complete final HTML document (template placeholders filled). No markdown fences, no commentary.

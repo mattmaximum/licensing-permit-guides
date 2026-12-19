@@ -1,0 +1,556 @@
+{
+ "query": "Florida HVAC contractor license board official",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:30Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Licensing Portal - DBPR Online Applications - MyFloridaLicense.com",
+   "content": "Welcome to the Department of Business and Professional Regulation's Application Center. Using the links below, you can get information on licensing requirements, check the status of an existing application, apply using a printable application, or access the online application system if available for the specific business or profession.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2,
+    3,
+    1
+   ],
+   "score": 5.5,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/intentions2.asp?chBoard=true&boardid=06&professionid=0601",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/intentions2.asp",
+    "",
+    "chBoard=true&boardid=06&professionid=0601",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Construction Industry - MyFloridaLicense.com",
+   "content": "The Construction Industry Licensing Board is responsible for licensing and regulating the construction industry. The board meets regularly to consider applications for licensure, to review disciplinary cases, and to conduct informal hearings relating to licensure and discipline.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5,
+    2
+   ],
+   "score": 1.4,
+   "category": "general",
+   "url": "https://www2.myfloridalicense.com/construction-industry/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www2.myfloridalicense.com",
+    "/construction-industry/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Registered Air Conditioning Contractor - MyFloridaLicense.com",
+   "content": "Air Conditioning contractor licenses are available in two categories - Class-A and Class-B. Application Requirements: FINANCIAL/CREDIT: Applicants will need\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.myfloridalicense.com",
+    "/CheckListDetail.asp",
+    "",
+    "xactCode=1033&clientCode=0614&XACT_DEFN_ID=3317",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida HVAC Technician License Requirements (2026) | CLR",
+   "content": "Official portal: Florida Construction Industry Licensing Board Address: 2601 Blair Stone Road, Tallahassee, FL 32399-0783 Phone: (850) 487-1395 Florida HVAC Technician License Eligibility Requirements Applicants must be at least 18 years old. Applicants must provide a Social Security Number. No Florida residency requirement.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8,
+    5
+   ],
+   "score": 0.65,
+   "category": "general",
+   "url": "https://contractorlicenserequirements.com/florida/hvac-license-requirements/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "contractorlicenserequirements.com",
+    "/florida/hvac-license-requirements/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Construction Industry - Board Information - myfloridalicense.com",
+   "content": "The Construction Industry Licensing Board is comprised of eighteen members: four general contractors, three building or residential contractors (with at least one building contractor and one residential contractor), one sheet metal contractor, one pool contractor, one plumbing contractor, two building officials of a municipality or county, one ...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www2.myfloridalicense.com/construction-industry/board-information/",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "www2.myfloridalicense.com",
+    "/construction-industry/board-information/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get an HVAC Contractor License in Florida (2026 Guide)",
+   "content": "Florida hvac license requirements (2026): classes, experience, exams, fees, insurance, bonds, renewal, and reciprocity \u2014 verified against official board rules.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://contractorlicensingguide.com/hvac/fl",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "contractorlicensingguide.com",
+    "/hvac/fl",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How To Verify an HVAC Contractor's License in Florida (2026)",
+   "content": "Jun 10, 2026 ... Verify a Florida HVAC contractor before you sign: read the DBPR license type and status, match the qualifying agent to the company on your\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://newhvacdeals.com/guides/verify-hvac-contractor-license-florida",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "newhvacdeals.com",
+    "/guides/verify-hvac-contractor-license-florida",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Verify a License - flofr.gov",
+   "content": "Verify a License To verify the registration status of a particular individual or business, please identify the license type and click the appropriate link. Check Glossary of Terms for definitions of license types.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://flofr.gov/education/verify-a-license",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "flofr.gov",
+    "/education/verify-a-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Contractor Lookup",
+   "content": "Look up any Florida contractor's license and state discipline record for free. Every roofer, general contractor, plumber, HVAC and pool contractor licensed by the state.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://floridacontractorlookup.com/",
+   "engine": "duckduckgo",
+   "parsed_url": [
+    "https",
+    "floridacontractorlookup.com",
+    "/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "State Licensing Boards - Florida Contractor",
+   "content": "DBPR | Construction Industry Licensing Board Construction Candidate Bulletin Excluding PlumbingConstruction Plumbing Candidate Bulletin Excluding Division of ProfessionsConstruction Industry \u2026",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQWFd3H4RHfOldxeesuf5INtso9lDvoaCpBocXJaRRmC-FLpHMaF4tw1Uk",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "duckduckgo",
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7,
+    9
+   ],
+   "score": 0.5079365079365079,
+   "category": "general",
+   "url": "https://floridacontractor.com/state-licensing-boards/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "floridacontractor.com",
+    "/state-licensing-boards/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Class A, B and C Explained - Florida HVAC Contractor License",
+   "content": "Only a person who was registered or certified as a Class C air-conditioning contractor as of October 1, 1988, shall be so registered or certified after October\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQmnDZn_ED746jvWdkVLM1WbWc3twz9EJnlCi4guTUOq2ppH05bkqBGYEek",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://floridageneralcontractorlicense.com/trades/hvac/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "floridageneralcontractorlicense.com",
+    "/trades/hvac/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Contractor License Types Explained - License Fix",
+   "content": "Jun 25, 2026 ... To obtain an HVAC contractor license Florida, you need to pass both the business management exam and the trade-specific exam, show proof of\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR0PZieR6BqqcfComgdmxXxy4Uk2V6CVs8ZDccvWc1rIZZb3Axp1syfCsxv",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://www.licensefixschool.com/blog/florida-contractor-license/license-fix-florida-contractor-license-types-explained",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.licensefixschool.com",
+    "/blog/florida-contractor-license/license-fix-florida-contractor-license-types-explained",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida Mechanical Contractor License FAQ - 1 Exam Prep",
+   "content": "A mechanical contractor may test and evaluate central air-conditioning, refrigeration, heating, and ventilating systems, including duct work; however, a\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ2CnoPn04j7glPilNgIy6bt8yvZWTet0wLvvGMqqGQbS9lhBpbn7owiwc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://1examprep.com/pages/florida-mechanical-contractor-license-faq",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "1examprep.com",
+    "/pages/florida-mechanical-contractor-license-faq",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Florida State Contractor Licensing Board: Requirements, Verification ...",
+   "content": "The Florida Department of Business and Professional Regulation (DBPR) and its Construction Industry Licensing Board handle all state contractor licenses.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSt_h3QvXqmn0VOWhzf_UlHUe52OUJpoDUWQ5vJ3LrKsJk8ke-BcdzdTcw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://www.facebook.com/fb-answers/florida-state-contractor-licensing-board/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/fb-answers/florida-state-contractor-licensing-board/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get an HVAC License in Florida (2026 Guide) - Cinderblock",
+   "content": "Oct 28, 2026 ... Florida licenses HVAC contractors through the Department of Business and Professional Regulation (DBPR). You'll need qualifying experience,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQoxgBVrSg95BD0cV275sp8F7IIfRzRlQfuRMuOnO5VaL4IZ95YHZv4h7c",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://cinderblock.com/blog/hvac-contractor-license-florida/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "cinderblock.com",
+    "/blog/hvac-contractor-license-florida/",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "query": "city plumbing permit required building department texas official",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:07:07Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Types of Permits | Austin Development Services | AustinTexas.gov",
+   "content": "For a list of work that does not require a permit, visit Work Exempt from Building Permits. The City of Austin Permitting and Development Center (PDC) offers\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSfd6AO8cA5aQX1jETSnnmaWM9RmthNCquslM_MT0hu6yv6CrsNdiGlMqg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.austintexas.gov/development-services/types-permits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.austintexas.gov",
+    "/development-services/types-permits",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Residential Permitting - the City of Fort Worth",
+   "content": "Permits are required for new construction, as well as work that changes, moves or repairs walls, floors, ceiling, windows, doors, electrical, mechanical or\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTQE0KLEcRQ3GF2dW1F7Z4e4-W3fNaTkqaX1K3PVRieknBSfKfCGZyETzrH",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://www.fortworthtexas.gov/departments/development-services/permits/residential-information",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.fortworthtexas.gov",
+    "/departments/development-services/permits/residential-information",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Building Permits | City of College Station",
+   "content": "PLUMBING PERMITS are required to install, alter, enlarge, or repair a plumbing system. Exceptions include work required to unstop a drain line, provided,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQnTS0hP0zcgcVnfwufPn3iiRgjjd9G2NqpNoQAkQuqrx01odhxUVa8krU",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://www.cstx.gov/living-here/building-and-renovating/building-permits/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.cstx.gov",
+    "/living-here/building-and-renovating/building-permits/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Permitting & Inspections residential - City of Dallas",
+   "content": "A Residential Permit is an official approval from the City of Dallas that allows you to start construction, renovation, or major repairs on your home.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSByY-j0Wl60fRcnoXeMxF2pae-A52SeRRo9ima90C3WYDfCZJxDcUP6iT5",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://dallascityhall.com/departments/sustainabledevelopment/buildinginspection/pages/residential.aspx",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "dallascityhall.com",
+    "/departments/sustainabledevelopment/buildinginspection/pages/residential.aspx",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Plumbing | Denton, TX",
+   "content": "A plumbing permit will be required if a water or drain line is cut to make a repair or if parts are replaced. Most plumbing work does not require plans;\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSJeEiJz0V2DEFkW9IlQTAG_n5_2d0_XUGyp0--G7G35uT0Cg3zZ73s-t8",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.cityofdenton.com/700/Plumbing",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.cityofdenton.com",
+    "/700/Plumbing",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Building Permits & Inspections | Dickinson, TX - Official Website",
+   "content": "Permits are required for building construction, mechanical, electrical, plumbing, pools, signs, and many more. If you are unsure if a permit is needed, please\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQxjCKuSEigjntqLAptNdyl-dnNdX2LCKSwynRFNkRtIF1TztednxPKp4A",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://www.dickinsontexas.gov/1053/Building-Permits-Inspections",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.dickinsontexas.gov",
+    "/1053/Building-Permits-Inspections",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Building Construction, Remodel, & Additions | Buda, TX",
+   "content": "Subcontractors for building permits are not required to pull their own mechanical/electrical/plumbing permits. Instead they should be listed on the application\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRPJSUpvkm_Tqwu_jpx6Ch5ZH3nuu7NX5NfqKkOD1zzmLr7U8ZwwwUbgw",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://www.budatx.gov/296/Building-Construction-Remodel-Additions",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.budatx.gov",
+    "/296/Building-Construction-Remodel-Additions",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Residential Construction Permits - City of Waco",
+   "content": "Sub-contractors (electrical, plumbing, and heating/air conditioning) must be licensed and are required to permit their own work. Create an account, register\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQvKt1fhwtPSt5mMmA6220QBY6P7hKjtuvdzGa-ICMTKxgEKgsSXt_0-mu7",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://www.waco-texas.com/Departments/Development-Services/Inspection-Services/Residential-Construction-Permits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.waco-texas.com",
+    "/Departments/Development-Services/Inspection-Services/Residential-Construction-Permits",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Building Permits | City of Center - Texas",
+   "content": "You may need a temporary electrical permit in the case of new construction, or a remodel involving the main electrical service. Other permits which you may need\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQqlaoE5HMICR3lfgnslmMbdCBNlYs2ljoWNj9SgAVUiaBR_HSWuC6xPg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://www.centertexas.org/planning-and-zoning/building-permits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.centertexas.org",
+    "/planning-and-zoning/building-permits",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Permit & Building Services | City of Katy, TX",
+   "content": "Permits are also required for swimming pools (in-ground and above-ground) and hot tubs; storage buildings, carports, garages, and workshops; sidewalks,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://www.cityofkaty.com/residents/building-permits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.cityofkaty.com",
+    "/residents/building-permits",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Permits & Inspections | Missouri City, TX - Official Website",
+   "content": "Examples of permits include building, plumbing, electrical, mechanical and major construction improvement permits. The division also: Administers the city's\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRCMU_FqbK9RaVtsCc_zwSFtSpxP_W6eUMxQ6pRU_eT4vahbELkOMz1LWI",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://www.missouricitytx.gov/237/Permits-Inspections",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.missouricitytx.gov",
+    "/237/Permits-Inspections",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Building Codes & Permits | Livingston, TX",
+   "content": "Building permits are required for all construction within the corporate limits. State law requires all plumbing, electrical and air conditioning work to be\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSwqEQ_c40ii-e_Fix-4fQYvhay7SGh8Z8jF_XqxY-kOSIK8vHcbU5WvuIu",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://www.cityoflivingston-tx.com/151/Building-Codes-Permits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.cityoflivingston-tx.com",
+    "/151/Building-Codes-Permits",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "When is a Permit Needed? | Portland, TX - Official Website",
+   "content": "Permits are required to erect, alter, or enlarge any structure, including swimming pools and fences; and, install, alter, repair, or replace any electrical\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTv4xOEytQdvONBRF-fUhoDgqDcZqnfMQTKzElLhp1idmEJ_HKWaIw9fMk2",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    13
+   ],
+   "score": 0.07692307692307693,
+   "category": "general",
+   "url": "https://www.portlandtx.com/103/When-is-a-Permit-Needed",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.portlandtx.com",
+    "/103/When-is-a-Permit-Needed",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Permit Process - City of San Antonio",
+   "content": "Trade Permits. Once your commercial building permit has been issued, various trade permits will be required. Mechanical, Electrical and Plumbing permits are\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSwRrIOQaO47D29muJGQjqRD05KxlWo7_qkegz4xrVTYDerQBZdlkMRn7_q",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://www.sa.gov/Directory/Departments/DSD/Constructing/Business-Commercial/Permit-Process",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.sa.gov",
+    "/Directory/Departments/DSD/Constructing/Business-Commercial/Permit-Process",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Permits | New Braunfels, TX - Official Website",
+   "content": "Do I Need a Permit? \u00b7 Construct, enlarge, alter, repair, move, demolish, or change the occupancy of a building or structure or land; or \u00b7 To erect, install,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSs_Y1yaivAgTFd9GcUW90Hf3gQQerMcG2XOTS_4Uhuj021WuyqQAwl7vc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    15
+   ],
+   "score": 0.06666666666666667,
+   "category": "general",
+   "url": "https://www.newbraunfels.gov/buildingpermits",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.newbraunfels.gov",
+    "/buildingpermits",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "query": "Texas HVAC contractor permit requirements",
+ "engine": "searxng-local",
+ "fetched_at": "2026-12-19T03:03:46Z",
+ "results": [
+  {
+   "template": "default.html",
+   "title": "Apply for an Air Conditioning and Refrigeration Contractor License",
+   "content": "To apply for a new license, submit a completed Air Conditioning and Refrigeration Contractor License Application (PDF) along with the fee of $115. Licenses are\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    1
+   ],
+   "score": 1.0,
+   "category": "general",
+   "url": "https://www.tdlr.texas.gov/acr/contractor-apply.htm",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.tdlr.texas.gov",
+    "/acr/contractor-apply.htm",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "ACR License Information - Texas Air Conditioning Contractors ...",
+   "content": "1) Apply with the Texas Department of Licensing and Regulation NOTE: The license requirements are to provide 48 months of practical experience in air\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    2
+   ],
+   "score": 0.5,
+   "category": "general",
+   "url": "https://www.tacca.org/page/ACRinfo",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.tacca.org",
+    "/page/ACRinfo",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get an HVAC License in Texas | TDLR Contractor Info",
+   "content": "HVAC Licensing Requirements in Texas \u00b7 Registered Technician: \u00b7 Requirements: Must be at least 18 years old. \u00b7 Fee: $20 application fee. \u00b7 Renewal: Annually.",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    8
+   ],
+   "score": 0.125,
+   "category": "general",
+   "url": "https://www.lumberfi.com/wiki/texas-hvac-license-requirements",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.lumberfi.com",
+    "/wiki/texas-hvac-license-requirements",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas HVAC License Requirements (2026)",
+   "content": "Anyone assisting a contractor with maintenance/repair must hold a Registered Technician registration ($20, age 16+, no exam, no experience); the Certified\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    16
+   ],
+   "score": 0.0625,
+   "category": "general",
+   "url": "https://nationalhvacparts.com/pages/hvac-license-tx",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "nationalhvacparts.com",
+    "/pages/hvac-license-tx",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Do I Need an HVAC Permit in Texas? (Yes \u2014 Here's Why)",
+   "content": "Jan 14, 2026 ... Cities require permits under their own ordinances, and every North Texas city we work in requires one for a new installation or a whole-unit\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSIGiKBBZD49Al-rdzCFvHZ36o8uw5jDS-Rnbr0sohWGz90BRJb81rGWgca",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    3
+   ],
+   "score": 0.3333333333333333,
+   "category": "general",
+   "url": "https://jupitairhvac.com/texas-hvac-guide/consumer-protection/permits/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "jupitairhvac.com",
+    "/texas-hvac-guide/consumer-protection/permits/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Air Conditioning and Refrigeration Contractors Homepage",
+   "content": "Contractors who install, repair, or maintain systems related to air conditioning, refrigeration, or heating must have a TDLR license and ACR companies must\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQGK-FYWlLLc1MiLeiWKhdstcv62xtuH04kpbzNKQwlTUjEpESaHDgVITY",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    4
+   ],
+   "score": 0.25,
+   "category": "general",
+   "url": "https://www.tdlr.texas.gov/acr/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.tdlr.texas.gov",
+    "/acr/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC Codes & Permits in Texas",
+   "content": "Nov 6, 2025 ... Installation Permit: Required for new systems, replacements, and major ductwork modifications. \u00b7 Electrical Permit: Needed if wiring or circuits\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSb8FBu8t6emdKNzmGPj0siIqXzagPsWb1Elq_yStQA-XNjeJCnOgd7qcc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    5
+   ],
+   "score": 0.2,
+   "category": "general",
+   "url": "https://www.varsityzone.com/benbrook-tx/about-us/blog/categories/hvac/hvac-codes-and-permits-homeowners-should-know-in",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.varsityzone.com",
+    "/benbrook-tx/about-us/blog/categories/hvac/hvac-codes-and-permits-homeowners-should-know-in",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas HVAC Contractors License | HVAC Technicians License",
+   "content": "How do I obtain a Texas HVAC contractor license? ... To apply for your license, contact the Texas Department of Licensing and Regulation at 512-463-6599 or visit\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQLIVW_ROrSM_sedSB4LFEHU-4P4VWdm68EzK7xZ1sH4Ga-1Ikz_iB1umo",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    6
+   ],
+   "score": 0.16666666666666666,
+   "category": "general",
+   "url": "https://rocketcert.com/construction/texas/air-conditioning-refrigeration-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "rocketcert.com",
+    "/construction/texas/air-conditioning-refrigeration-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC Permits in Texas | Advanced Air",
+   "content": "In most Central Texas jurisdictions, replacing an HVAC system requires a mechanical permit and a final inspection. Cities like Cedar Park, Leander,\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRoVF8IQ0LKLQIm5ZBycx6BI1UUzSHTujxrM6Tcw1us82wbQZ-exfnDPeg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    7
+   ],
+   "score": 0.14285714285714285,
+   "category": "general",
+   "url": "https://advancedairconditioningandheating.com/learning-center/hvac-permits-in-texas",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "advancedairconditioningandheating.com",
+    "/learning-center/hvac-permits-in-texas",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Requirements to become an HVAC contractor? - Facebook",
+   "content": "Aug 9, 2025 ... \"To get an HVAC license in Texas, you need to pass the state exam and have at least 3-4 years of experience under a licensed contractor.\" \u2022. \"\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQcJzQvORtmc4TJW_RXc-qBunppbTnvYK3u2UnvkpLGk_3bssFLHxSzzlw&s=0",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    9
+   ],
+   "score": 0.1111111111111111,
+   "category": "general",
+   "url": "https://www.facebook.com/groups/hvacbusinessownerscontractors/posts/1504317117588501/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.facebook.com",
+    "/groups/hvacbusinessownerscontractors/posts/1504317117588501/",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC License Requirements by State (2026 Guide) - Fieldtics",
+   "content": "Jun 8, 2026 ... You need 48 months of practical ACR work under a licensed Texas ACR contractor within the past 72 months. A technician certification held for 12\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRT4fGIJnyDeN_pxX5Tuj2OJI8wG9V8va_SiIGnc0S43-gASfNc1w8KlUc",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    10
+   ],
+   "score": 0.1,
+   "category": "general",
+   "url": "https://fieldtics.com/blog/hvac-license-requirements-by-state",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "fieldtics.com",
+    "/blog/hvac-license-requirements-by-state",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "HVAC Certification in Texas: Requirements, Cost, Exam & Steps",
+   "content": "Aug 26, 2026 ... Register as a technician with TDLR ($20) \u00b7 Work under a licensed contractor for 48 months within the past 72 months \u00b7 Apply for contractor license\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQJ1ncJU1k0Tiq2mfd1Zw3_Ja_hazZQJrt1p0g8VyIj4rmFR1EpuzkozKmf",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    11
+   ],
+   "score": 0.09090909090909091,
+   "category": "general",
+   "url": "https://onlinetexasce.com/blog/hvac-certification-texas",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "onlinetexasce.com",
+    "/blog/hvac-certification-texas",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "Texas Contractor License Requirements - Harbor Compliance",
+   "content": "Copy of State License, if applicable; Copy of TRCC certificate, if applicable. Registration Renewal ... Form: Trade Contractor Registration \u00b7 Contractor\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSj1_OIEYgAcX15APGkSSdNplaEeYpsF6EVDLhu8U3cbfZEkzYbtE5tZEEU",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    12
+   ],
+   "score": 0.08333333333333333,
+   "category": "general",
+   "url": "https://www.harborcompliance.com/texas-construction-license",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.harborcompliance.com",
+    "/texas-construction-license",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get a Texas HVAC License - YouTube",
+   "content": "Jan 25, 2023 ... Wade will take you step by step through the process of getting your Texas HVAC license ... How to get your HVAC Contractor License | What you need\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQtTIKt5bSgYt8TZgqDGf0-XPB0trQT9yH-Sc6KslzkFcvU2Tgz4uu8hXg",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    13
+   ],
+   "score": 0.07692307692307693,
+   "category": "general",
+   "url": "https://www.youtube.com/watch?v=ktzirvKRO54",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "www.youtube.com",
+    "/watch",
+    "",
+    "v=ktzirvKRO54",
+    ""
+   ]
+  },
+  {
+   "template": "default.html",
+   "title": "How to Get Your HVAC License in Texas (2026) - Cinderblock",
+   "content": "Jun 11, 2026 ... To qualify for a Texas HVAC contractor license, you need documented field experience in air conditioning and refrigeration work. General\u00a0...",
+   "img_src": "",
+   "iframe_src": "",
+   "audio_src": "",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR4IJRYpXNnxuo_QdsoZRinQIytZMYQI1jHSELl5tTTILX8hx0T_3zzNbwt",
+   "publishedDate": null,
+   "pubdate": "",
+   "length": null,
+   "views": "",
+   "author": "",
+   "metadata": "",
+   "priority": "",
+   "engines": [
+    "google cse"
+   ],
+   "open_group": false,
+   "close_group": false,
+   "positions": [
+    14
+   ],
+   "score": 0.07142857142857142,
+   "category": "general",
+   "url": "https://cinderblock.com/blog/hvac-contractor-license-texas/",
+   "engine": "google cse",
+   "parsed_url": [
+    "https",
+    "cinderblock.com",
+    "/blog/hvac-contractor-license-texas/",
+    "",
+    "",
+    ""
+   ]
+  }
+ ]
+}

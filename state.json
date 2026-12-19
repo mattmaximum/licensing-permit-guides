@@ -119,11 +119,21 @@
    "result": "cycles/007-result.md",
    "delegations": 1,
    "ended": "2026-12-19T15:25:31Z"
+  },
+  {
+   "n": 8,
+   "type": "improve",
+   "target": "imp-a11y both sites (focus-visible fix)",
+   "delta_achieved": true,
+   "scorecard": "cycles/008-after-*.json",
+   "result": "cycles/008-result.md",
+   "delegations": 0,
+   "ended": "2026-12-19T15:44:21Z"
   }
  ],
- "improve_cycles_done": 4,
+ "improve_cycles_done": 5,
  "explore_cycles_done": 2,
- "improve_since_last_explore": 1,
+ "improve_since_last_explore": 2,
  "last_consecutive_no_delta": 0,
  "sites": {
   "site1": {
@@ -156,7 +166,7 @@
  "next_heartbeat": {
   "h1_epoch": 1797694380,
   "h2_epoch": 1797697980,
-  "h1_done": false,
+  "h1_done": true,
   "h2_done": false
  },
  "discord_channel_id": "1501029815732670494",
@@ -186,5 +196,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T15:25:31Z"
+ "updated": "2026-12-19T15:44:21Z"
 }

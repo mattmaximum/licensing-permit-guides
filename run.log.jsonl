@@ -77,3 +77,6 @@
 {"ts": "2026-12-19T15:13:30Z", "cycle": "006", "event": "result", "delta_achieved": true, "commit": "9441aee", "pages": "3->6", "served": "http://192.168.88.99:8018/", "milestone": "site 2 complete, all checks clean"}
 {"ts": "2026-12-19T15:14:05Z", "cycle": "007", "event": "orient", "elapsed_s": 2465, "elapsed_hm": "0h41m"}
 {"ts": "2026-12-19T15:25:31Z", "cycle": "007", "event": "result", "delta_achieved": true, "pages": "6->7", "note": "batch overflow probe timeout; page passes clean 390px probe"}
+{"ts": "2026-12-19T15:42:48Z", "event": "heartbeat", "which": "h1", "discord_msg_id": "1583872122533707829", "channel": "1500218527947427920", "note": "connector was pending; connect action settled -> posted ok"}
+{"ts": "2026-12-19T15:42:48Z", "cycle": "008", "event": "orient", "elapsed_s": 4188, "elapsed_hm": "1h09m"}
+{"ts": "2026-12-19T15:45:06Z", "cycle": "008", "event": "result", "delta_achieved": true, "note": "a11y: focus-visible fix both sites; contrast/heading/alt/labels pass"}

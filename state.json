@@ -152,6 +152,30 @@
    "result": "cycles/010-result.md",
    "delegations": 0,
    "ended": "2026-12-19T15:48:31Z"
+  },
+  {
+   "n": 11,
+   "type": "explore",
+   "target": "roofing-fl pages 1-3",
+   "commits": {
+    "site_repo": "878099d",
+    "workdir": "7ca712e"
+   },
+   "delta_achieved": true,
+   "scorecard": "cycles/011-after-partial.json",
+   "result": "cycles/011-result.md",
+   "delegations": 3,
+   "ended": "2026-12-19T15:55:55Z"
+  },
+  {
+   "n": 12,
+   "type": "explore",
+   "target": "roofing-fl pages 4-6 + serve 8019",
+   "delta_achieved": true,
+   "scorecard": "cycles/012-after.json",
+   "result": "cycles/012-result.md",
+   "delegations": 3,
+   "ended": "2026-12-19T16:00:52Z"
   }
  ],
  "improve_cycles_done": 6,
@@ -187,10 +211,10 @@
   "roofing-fl": {
    "dir": "sites/roofing-fl",
    "port": 8019,
-   "pages": 0,
-   "served": false,
-   "url": null,
-   "status": "scaffolded",
+   "pages": 6,
+   "served": true,
+   "url": "http://192.168.88.99:8019/",
+   "status": "complete",
    "sources": [
     "official-fl-certified-roofing-contractor",
     "official-fl-cilb5i-roofing-application",
@@ -216,7 +240,7 @@
   "endpoint": "http://192.168.88.222:8000/v1/chat/completions",
   "thinking": "disabled via chat_template_kwargs.enable_thinking=false",
   "tool": "tools/delegate.py",
-  "calls": 11,
+  "calls": 17,
   "failures": 0,
   "reworks": 2
  },
@@ -233,5 +257,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T15:48:31Z"
+ "updated": "2026-12-19T16:00:52Z"
 }

@@ -1,0 +1,74 @@
+You are writing ONE page of a static HTML site: "Florida Roofing Licensing & Permit Guide"
+(a consumer guide for Florida homeowners: verify a roofing contractor, understand roof permits).
+Return the COMPLETE page only — no markdown fences, no commentary.
+
+TEMPLATE STRUCTURE (match exactly):
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify a roofing license — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    ... content ...
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+  </footer>
+</body>
+</html>
+
+CONTENT RULES (strict):
+- Use ONLY the facts listed below. Every fact links visibly with <a href> to the exact URL
+  given next to it.
+- No business names, no dollar amounts, no price/fee claims, no legal advice.
+- Do not invent steps, fees, or legal requirements not listed.
+- Plain HTML5; classes: site-header, site-nav, callout, site-footer.
+- No <script> tags. No data-unverified attributes (everything here is sourced).
+- Escape raw ampersands in URLs as &amp;.
+
+
+FACTS FOR THIS PAGE (each tied to its source URL):
+[R1] The Florida Attorney General's consumer-protection guidance on hiring contractors
+     (myfloridalegal.com "How to Protect Yourself — Contractors") lists ways to protect
+     yourself when hiring a contractor. Use its actual guidance: verify licensing, get
+     details in writing, be cautious with payment terms, watch for pressure tactics.
+     Source: https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors
+[R2] The Florida Department of Agriculture and Consumer Services (FDACS) publishes consumer
+     resources on service-contractor scams and fraud, including warning signs and what to do.
+     Source: https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams
+[R3] Complaints about licensed contractors can be directed to DBPR (the Construction
+     Industry Licensing Board administers contractor licensing under chapter 489).
+     Source: https://www.flsenate.gov/Laws/Statutes/2024/489  and
+     https://www2.myfloridalicense.com/construction-industry/
+     (The DBPR portal page describes complaint filing; link it.)
+DO NOT invent specific red-flag lists beyond what [R1]/[R2] support; frame items as
+"consumer-protection guidance" and link the sources. No dollar amounts. No business names.
+
+PAGE STRUCTURE for red-flags.html:
+- <h1>Red flags &amp; where to complain</h1>
+- Intro: one paragraph — consumer-protection guidance from Florida sources; informational
+  only, not legal advice.
+- Section "Warning signs" — a list drawn from [R1]/[R2] guidance (e.g., no written contract,
+  pressure for large upfront payment, unverified license, cash-only demands), each item
+  linked to [R1] or [R2]. Phrase as guidance, cite the page.
+- Section "Where to complain" — DBPR/complaint route [R3], with links; mention FDACS
+  consumer resources [R2].
+- One callout: "If you think you've been scammed, report it to the sources linked above."

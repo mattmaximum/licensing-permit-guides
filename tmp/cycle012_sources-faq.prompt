@@ -1,0 +1,86 @@
+You are writing ONE page of a static HTML site: "Florida Roofing Licensing & Permit Guide"
+(a consumer guide for Florida homeowners: verify a roofing contractor, understand roof permits).
+Return the COMPLETE page only — no markdown fences, no commentary.
+
+TEMPLATE STRUCTURE (match exactly):
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify a roofing license — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    ... content ...
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+  </footer>
+</body>
+</html>
+
+CONTENT RULES (strict):
+- Use ONLY the facts listed below. Every fact links visibly with <a href> to the exact URL
+  given next to it.
+- No business names, no dollar amounts, no price/fee claims, no legal advice.
+- Do not invent steps, fees, or legal requirements not listed.
+- Plain HTML5; classes: site-header, site-nav, callout, site-footer.
+- No <script> tags. No data-unverified attributes (everything here is sourced).
+- Escape raw ampersands in URLs as &amp;.
+
+
+This page lists EVERY official source cited across the site, and a short FAQ. The source
+list must use EXACTLY these URLs and titles (all saved in research/sources/):
+1. Florida Statutes chapter 489 (Construction Industry Licensing Board) —
+   https://www.flsenate.gov/Laws/Statutes/2024/489
+2. DBPR Construction Industry licensing portal —
+   https://www2.myfloridalicense.com/construction-industry/
+3. DBPR license verification service —
+   https://www2.myfloridalicense.com/online-services/verify-license/
+4. DBPR Certified Roofing Contractor (CILB 5-I) checklist —
+   https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022
+5. CILB 5-I Certified Roofing Contractor application (PDF) —
+   https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf
+6. Hillsborough County: work exempt from permits —
+   https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits
+7. Florida Building Code: Roof Assemblies fact sheet (PDF) —
+   https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf
+8. Florida Attorney General: how to protect yourself (contractors) —
+   https://www.myfloridalegal.com/consumer-protection/how-to-protect-yourself-contractors
+9. FDACS: service contractor scams and fraud —
+   https://www.fdacs.gov/Consumer-Resources/Scams-and-Fraud/Service-Contractor-Scams
+10. Texas Attorney General: how to avoid home-improvement scams (consumer-practice example
+    used on the process page) —
+    https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams
+
+FAQ section (answers must restate facts already sourced on other pages; keep each answer
+short and link the relevant source):
+Q: Do I need a license check before hiring a roofer? A: Yes — verify via DBPR [link 2/3].
+Q: Does roof replacement always need a permit? A: No universal answer — permits are local
+and some non-structural repair/replacement may be exempt in some counties [link 6].
+Q: What does "certified roofing contractor" mean in Florida? A: CILB 5-I classification;
+exam + experience requirements [link 4].
+Q: Where do I complain about a contractor? A: DBPR [link 2]; FDACS consumer resources [link 9].
+
+PAGE STRUCTURE for sources-faq.html:
+- <h1>Sources &amp; FAQ</h1>
+- Section "Official sources" — ordered list 1-10 above; each item a visible <a href> link
+  with its title; note that copies are saved in research/sources/ (plain text, not a link).
+- Section "FAQ" — the four Q&A above, each answer with its source link(s).
+- One callout: "Informational only — confirm current requirements with the official sources."

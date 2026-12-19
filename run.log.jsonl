@@ -85,3 +85,5 @@
 {"ts": "2026-12-19T15:46:35Z", "cycle": "010", "event": "orient", "elapsed_s": 4415, "elapsed_hm": "1h13m"}
 {"ts": "2026-12-19T15:48:31Z", "cycle": "010", "event": "result", "delta_achieved": true, "note": "roofing-fl: 4 sources saved, decision-010, scaffold committed"}
 {"ts": "2026-12-19T15:48:57Z", "cycle": "011", "event": "orient", "elapsed_s": 4557, "elapsed_hm": "1h15m"}
+{"ts": "2026-12-19T15:55:55Z", "cycle": "011", "event": "result", "delta_achieved": true, "pages": "0->3", "commits": "878099d/7ca712e"}
+{"ts": "2026-12-19T16:00:52Z", "cycle": "012", "event": "result", "delta_achieved": true, "pages": "3->6", "served": "http://192.168.88.99:8019/"}

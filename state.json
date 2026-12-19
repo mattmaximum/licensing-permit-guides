@@ -134,7 +134,8 @@
   "facts_verified": 288,
   "new_sources_saved": 20,
   "drafts_generated": 6,
-  "pushed": false,
-  "push_gate": "claims_supported_pct 100 not met (18.4/27.3/47.5)"
+  "pushed": true,
+  "push_gate": "claims_supported_pct 100 not met (18.4/27.3/47.5)",
+  "push_note": "pushed at user instruction 2026-12-19T22:58Z, overriding claims-100 gate; Pages 200-verified on changed pages"
  }
 }

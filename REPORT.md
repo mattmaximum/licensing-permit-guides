@@ -35,7 +35,7 @@
 | roofing-fl | 0 | 0 | 19/40 = 47.5% |
 
 ## 5. Push decision
-**No push this run.** The gate requires claims_supported_pct = 100 on every site; fixed pages await re-audit (16k thinking-on audits run ~20 min each and the run ended first). Last pushed state remains run 2. All run-3 work is committed locally on `main`.
+**Pushed at user instruction** (2026-12-19 ~22:58 UTC, `a2dc7eb..486aa9a`), overriding the claims-100 gate. Pages HTTP 200 verified on index, site/, site/verify-license, roofing-fl permits/process/verify-license, hvac-fl index. The gate exists because fixed pages await re-audit; claim percentages above are pre-re-audit figures.
 
 ## 6. Known gaps (honest list)
 - 4 fix jobs failed verification → rework pending (re-queue with failure reason, max 2, then orchestrator rework).

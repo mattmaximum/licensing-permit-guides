@@ -38,7 +38,8 @@
   "detail": "Claim: The contractor cannot or will not give you a license name or number to check. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 14,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-002"
  },
  {
   "id": "uv-site1-05",
@@ -48,7 +49,8 @@
   "detail": "Claim: There is strong pressure to pay in full before any work begins. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 15,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-002"
  },
  {
   "id": "uv-site1-06",
@@ -58,7 +60,8 @@
   "detail": "Claim: No written scope of work, timeline, or payment schedule is offered. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 16,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-002"
  },
  {
   "id": "uv-site1-07",
@@ -68,7 +71,8 @@
   "detail": "Claim: The contractor proposes skipping a permit that the local office requires. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 17,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-002"
  },
  {
   "id": "uv-site1-08",
@@ -78,7 +82,8 @@
   "detail": "Claim: There is no local business address or registration information available to verify. | Find an official source (SearXNG + fetch + save to research/sources/ + link visibly), then remove flag. If no official source exists, soften or delete the claim. Never just remove the flag.",
   "source": "site/unverified.json",
   "priority": 18,
-  "status": "open"
+  "status": "done",
+  "resolved_in": "cycle-002"
  },
  {
   "id": "uv-site1-09",

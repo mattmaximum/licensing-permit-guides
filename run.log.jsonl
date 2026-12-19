@@ -64,3 +64,5 @@
 {"ts": "2026-12-19T03:33:19Z", "stage": "stage4", "action": "unverified extraction", "result": "ok", "note": "9 claims"}
 {"ts": "2026-12-19T03:35:55Z", "stage": "stage5", "action": "REPORT.md written", "result": "ok", "note": "outcome: done"}
 {"ts": "2026-12-19T14:39:34Z", "cycle": "001", "event": "orient", "elapsed_s": 394, "elapsed_hm": "0h06m"}
+{"ts": "2026-12-19T14:43:55Z", "cycle": "001", "event": "result", "delta_achieved": true, "commit": "0aa4e65", "unverified": "9->8", "cited_official": "6->9"}
+{"ts": "2026-12-19T14:44:12Z", "cycle": "002", "event": "orient", "elapsed_s": 672, "elapsed_hm": "0h11m"}

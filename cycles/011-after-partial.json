@@ -1,0 +1,121 @@
+{
+ "site": "/home/hermes/overnight-licensing-site/sites/roofing-fl",
+ "generated_at": "2026-12-19T15:55:23Z",
+ "sources_dir": "/home/hermes/overnight-licensing-site/research/sources",
+ "pages": 3,
+ "page_list": [
+  "permits.html",
+  "process.html",
+  "verify-license.html"
+ ],
+ "cited_official_sources": 9,
+ "cited_official_urls": [
+  "https://hcfl.gov/businesses/permits-and-records/permits/work-exempt-from-permits",
+  "https://www.floridabuilding.org/fbc/thecode/2020_7edition/Roofing_Fact_Sheet-2_column_format052820Final.pdf",
+  "https://www.flsenate.gov/Laws/Statutes/2024/489",
+  "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&amp;clientCode=0603&amp;XACT_DEFN_ID=3022",
+  "https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022",
+  "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams",
+  "https://www2.myfloridalicense.com/construction-industry/",
+  "https://www2.myfloridalicense.com/online-services/verify-license/",
+  "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf"
+ ],
+ "sources_saved": 33,
+ "cited_without_saved_copy": [],
+ "unverified_claims": 0,
+ "unverified_per_page": {},
+ "unverified_json_entries": 0,
+ "html_validation_errors": 0,
+ "html_validation_details": {
+  "permits.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "process.html": {
+   "errors": [],
+   "warnings": []
+  },
+  "verify-license.html": {
+   "errors": [],
+   "warnings": []
+  }
+ },
+ "links_checked": 36,
+ "broken_links": 12,
+ "broken_link_details": [
+  {
+   "page": "permits.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "permits.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "permits.html",
+   "href": "red-flags.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "permits.html",
+   "href": "sources-faq.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "process.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "process.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "process.html",
+   "href": "red-flags.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "process.html",
+   "href": "sources-faq.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "verify-license.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "verify-license.html",
+   "href": "index.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "verify-license.html",
+   "href": "red-flags.html",
+   "kind": "internal",
+   "ok": false
+  },
+  {
+   "page": "verify-license.html",
+   "href": "sources-faq.html",
+   "kind": "internal",
+   "ok": false
+  }
+ ],
+ "overflow_390": [],
+ "overflow_check_skipped": false
+}

@@ -127,7 +127,12 @@
   "detail": "Official source on file: https://www.myfloridalicense.com/portalsearches/VerifyLicensee (status 200). Re-score demand/buildability in research/decision-NNN.md, build 5+ page site in sites/<slug>/ as own git repo, serve on next free port 8018+.",
   "source": "research/candidates.json",
   "priority": 20,
-  "status": "open"
+  "status": "in_progress",
+  "cycles": [
+   "010",
+   "011",
+   "012"
+  ]
  },
  {
   "id": "explore-pest-ca",

@@ -139,6 +139,19 @@
    "result": "cycles/009-result.md",
    "delegations": 0,
    "ended": "2026-12-19T15:46:19Z"
+  },
+  {
+   "n": 10,
+   "type": "explore",
+   "target": "roofing-fl research + scaffold",
+   "commits": {
+    "site_repo": "d556498",
+    "workdir": "af3f308"
+   },
+   "delta_achieved": true,
+   "result": "cycles/010-result.md",
+   "delegations": 0,
+   "ended": "2026-12-19T15:48:31Z"
   }
  ],
  "improve_cycles_done": 6,
@@ -170,6 +183,20 @@
    "html_validation_errors": 0,
    "broken_links": 0,
    "overflow_390": []
+  },
+  "roofing-fl": {
+   "dir": "sites/roofing-fl",
+   "port": 8019,
+   "pages": 0,
+   "served": false,
+   "url": null,
+   "status": "scaffolded",
+   "sources": [
+    "official-fl-certified-roofing-contractor",
+    "official-fl-cilb5i-roofing-application",
+    "official-hillsborough-work-exempt-from-permits",
+    "official-fl-building-code-roofing-fact-sheet"
+   ]
   }
  },
  "next_port": 8019,
@@ -206,5 +233,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T15:46:19Z"
+ "updated": "2026-12-19T15:48:31Z"
 }

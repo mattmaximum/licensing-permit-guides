@@ -1,0 +1,90 @@
+You are writing ONE page of a static HTML site: "Florida Roofing Licensing & Permit Guide"
+(a consumer guide for Florida homeowners: verify a roofing contractor, understand roof permits).
+Return the COMPLETE page only — no markdown fences, no commentary.
+
+TEMPLATE STRUCTURE (match exactly):
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify a roofing license — Florida Roofing Guide</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Florida Roofing Licensing &amp; Permit Guide</a></h1>
+    <nav aria-label="Main navigation">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verify-license.html">Verify a license</a></li>
+        <li><a href="permits.html">Permits</a></li>
+        <li><a href="process.html">The process</a></li>
+        <li><a href="red-flags.html">Red flags &amp; complaints</a></li>
+        <li><a href="sources-faq.html">Sources &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    ... content ...
+  </main>
+  <footer class="site-footer">
+    <p>Informational only — not legal advice. Confirm details with the official source linked on each page.</p>
+    <p>Last updated: December 2026</p>
+  </footer>
+</body>
+</html>
+
+CONTENT RULES (strict):
+- Use ONLY the facts listed below. Every fact links visibly with <a href> to the exact URL
+  given next to it.
+- No business names, no dollar amounts, no price/fee claims, no legal advice.
+- Do not invent steps, fees, or legal requirements not listed.
+- Plain HTML5; classes: site-header, site-nav, callout, site-footer.
+- No <script> tags. No data-unverified attributes (everything here is sourced).
+- Escape raw ampersands in URLs as &amp;.
+
+FACTS FOR THIS PAGE (each tied to its source URL):
+[F1] In Florida, roofing contractors who perform work for hire generally must be licensed.
+     The state licensing system for contractors is established by chapter 489 of the Florida
+     Statutes and administered by the Department of Business and Professional Regulation (DBPR)
+     through the Construction Industry Licensing Board.
+     Source: https://www.flsenate.gov/Laws/Statutes/2024/489  (chapter 489)
+[F2] DBPR's Construction Industry licensing portal describes the licensed-contractor system
+     and states that licensees can be verified by name or license number.
+     Source: https://www2.myfloridalicense.com/construction-industry/
+[F3] "Certified Roofing Contractor" is DBPR classification CILB 5-I (a certified contractor
+     classification for roofing). To become one, an individual must:
+     - pass the state certification examination (except swimming-pool specialty contractors
+       are handled differently — not relevant to roofing),
+     - have four years of experience, or a combination of college and experience,
+     - obtain the license within 4 years of receiving the exam score,
+     - provide proof of financial stability (financial/credit requirements apply),
+     - out-of-state licensees who have not passed Florida's exam use the Certification by
+       Endorsement application instead.
+     After passing the exam, the individual must complete the initial licensure application
+     form (CILB 5-I).
+     Source: https://www.myfloridalicense.com/CheckListDetail.asp?xactCode=1030&clientCode=0603&XACT_DEFN_ID=3022
+     Application form (PDF): https://www2.myfloridalicense.com/pro/cilb/documents/CILB5I_Certified_Contractor_Individual_Roofing.pdf
+[F4] Florida contractor licenses come in two state-level forms relevant here: CERTIFIED
+     (passed the state exam; classification like CILB 5-I for roofing) and REGISTERED
+     (registered with DBPR under the competency requirements of the jurisdiction that
+     issued the registration; a registered contractor may contract only in jurisdictions
+     where registered).
+     Source: https://www2.myfloridalicense.com/construction-industry/  and
+     https://www.flsenate.gov/Laws/Statutes/2024/489
+[F5] Verification navigation link (do NOT present as a saved source; the verification claim
+     itself is sourced to [F2]): https://www.myfloridalicense.com/online-services/verify-license/
+
+PAGE STRUCTURE for verify-license.html:
+- <h1>Verify a roofing contractor's license</h1>
+- Intro: one paragraph — what licensing exists in Florida for roofing contractors and why
+  to verify before hiring. Informational only.
+- Section "Certified vs. registered" — explain [F4] with a small table or two callouts.
+- Section "What certified roofing (CILB 5-I) requires" — list the [F3] requirements; each
+  list item links to the checklist source; mention the exam, experience/education, 4-year
+  window, financial proof, endorsement path, and the application form (link the PDF).
+- Section "How to verify" — step list: (1) get the contractor's name/license number,
+  (2) use the DBPR verification service [link F5 as the portal, but the capability claim
+  cites [F2]], (3) confirm the classification matches roofing work.
+- One callout box: "Informational only — confirm current requirements with DBPR."

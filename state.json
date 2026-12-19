@@ -176,11 +176,22 @@
    "result": "cycles/012-result.md",
    "delegations": 3,
    "ended": "2026-12-19T16:00:52Z"
+  },
+  {
+   "n": 13,
+   "type": "improve",
+   "target": "site1 plain-language pass (imp-plain-language)",
+   "delta_achieved": true,
+   "delta_note": "long sentences 12->7 (target <=5 not fully met, recorded)",
+   "scorecard": "cycles/013-after.json",
+   "result": "cycles/013-result.md",
+   "delegations": 2,
+   "ended": "2026-12-19T16:55:08Z"
   }
  ],
- "improve_cycles_done": 6,
+ "improve_cycles_done": 7,
  "explore_cycles_done": 2,
- "improve_since_last_explore": 3,
+ "improve_since_last_explore": 4,
  "last_consecutive_no_delta": 0,
  "sites": {
   "site1": {
@@ -228,7 +239,8 @@
   "h1_epoch": 1797694380,
   "h2_epoch": 1797697980,
   "h1_done": true,
-  "h2_done": false
+  "h2_done": true,
+  "h2_msg_id": "1583889465200607273"
  },
  "discord_channel_id": "1501029815732670494",
  "vision": {
@@ -257,5 +269,5 @@
   "roofing-fl candidate had weak official source in run 1 fix passes; re-verify if chosen for EXPLORE."
  ],
  "outcome": "in-progress",
- "updated": "2026-12-19T16:00:52Z"
+ "updated": "2026-12-19T16:55:08Z"
 }

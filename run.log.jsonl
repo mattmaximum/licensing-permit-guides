@@ -87,3 +87,7 @@
 {"ts": "2026-12-19T15:48:57Z", "cycle": "011", "event": "orient", "elapsed_s": 4557, "elapsed_hm": "1h15m"}
 {"ts": "2026-12-19T15:55:55Z", "cycle": "011", "event": "result", "delta_achieved": true, "pages": "0->3", "commits": "878099d/7ca712e"}
 {"ts": "2026-12-19T16:00:52Z", "cycle": "012", "event": "result", "delta_achieved": true, "pages": "3->6", "served": "http://192.168.88.99:8019/"}
+{"ts": "2026-12-19T16:01:59Z", "cycle": "013", "event": "orient", "elapsed_s": 5339, "elapsed_hm": "1h28m"}
+{"ts": "2026-12-19T16:48:35Z", "cycle": "013", "event": "orient", "elapsed_s": 8135, "elapsed_hm": "2h15m"}
+{"ts": "2026-12-19T16:51:15Z", "event": "heartbeat", "which": "h2", "discord_msg_id": "1583889465200607273", "channel": "1500218527947427920", "note": "posted late: session truncated at 1h29m by runtime tool-iteration cap (agent.max_turns=150); cap removed, resumed on user instruction"}
+{"ts": "2026-12-19T16:55:08Z", "event": "cycle", "n": 13, "type": "improve", "delta": "long_sents 12->7", "checks": "clean"}
